@@ -1,0 +1,123 @@
+export const pengumumanWarga = [
+    {
+        id: 'PG-01',
+        urgency: 'darurat',
+        title: 'Pemadaman Listrik Terjadwal — Kamis, 18 Desember 2026',
+        body: 'PLN melakukan pemeliharaan jaringan pukul 09.00–13.00 WIB. Mohon matikan peralatan elektronik yang sensitif.',
+        scope: 'RW 05',
+        sender: 'Sekretariat RW 05',
+        time: '2 jam lalu',
+        date: '2026-12-18',
+        read: false,
+    },
+    {
+        id: 'PG-02',
+        urgency: 'penting',
+        title: 'Batas Akhir Pembayaran Iuran Desember: 31 Desember',
+        body: 'Pembayaran iuran lingkungan bulan Desember 2026 dapat dilakukan via QRIS atau transfer ke kas RT masing-masing.',
+        scope: 'RT-03',
+        sender: 'Bendahara RT-03',
+        time: 'Kemarin',
+        date: '2026-12-17',
+        read: false,
+    },
+    {
+        id: 'PG-03',
+        urgency: 'umum',
+        title: 'Pendaftaran Bantuan Sosial Tahap 1 Dibuka',
+        body: 'Warga yang memenuhi kriteria dipersilakan mengajukan usulan melalui Ketua RT sebelum 10 Januari 2027.',
+        scope: 'RW 05',
+        sender: 'Seksi Sosial RW 05',
+        time: '3 hari lalu',
+        date: '2026-12-15',
+        read: true,
+    },
+    {
+        id: 'PG-04',
+        urgency: 'umum',
+        title: 'Jadwal Posyandu Desember & Pemeriksaan Lansia',
+        body: 'Posyandu Balita & Lansia hadir kembali 20 Desember di Balai RW. Tersedia pemeriksaan tensi dan gula darah gratis.',
+        scope: 'RW 05',
+        sender: 'Koordinator Kesehatan',
+        time: '5 hari lalu',
+        date: '2026-12-13',
+        read: true,
+    },
+    {
+        id: 'PG-05',
+        urgency: 'penting',
+        title: 'Perubahan Jam Ronda Gang Mawar',
+        body: 'Mulai minggu ini shift ronda Gang Mawar dimulai pukul 22.00 WIB menyesuaikan jadwal musim hujan.',
+        scope: 'RT-03',
+        sender: 'Koordinator Keamanan RT-03',
+        time: '1 minggu lalu',
+        date: '2026-12-11',
+        read: true,
+    },
+];
+
+export const aduanList = [
+    {
+        id: 'AD-2026-045',
+        title: 'Lampu Jalan Gang Mawar Padam',
+        category: 'Penerangan',
+        location: 'Jl. Melati III, depan No. 12',
+        scope: 'RT-03',
+        status: 'diproses',
+        reportedAt: '15 Des 2026',
+        updatedAt: '16 Des 2026',
+        description: 'Lampu penerangan jalan padam sejak tiga hari terakhir sehingga gang menjadi gelap pada malam hari.',
+        handler: 'Seksi Pembangunan RT-03',
+        timeline: [
+            { label: 'Laporan diterima', at: '15 Des 2026 · 19.20', done: true },
+            { label: 'Diverifikasi pengurus RT', at: '16 Des 2026 · 07.45', done: true },
+            { label: 'Perbaikan dijadwalkan', at: 'Estimasi 20 Des 2026', done: false },
+        ],
+    },
+    {
+        id: 'AD-2026-038',
+        title: 'Saluran Air Tersumbat di Gang Melati',
+        category: 'Drainase',
+        location: 'Saluran depan pos ronda Gang Melati',
+        scope: 'RT-03',
+        status: 'selesai',
+        reportedAt: '2 Des 2026',
+        updatedAt: '7 Des 2026',
+        description: 'Air hujan tidak mengalir sehingga meninggi di depan gang saat hujan deras.',
+        handler: 'Kerja bakti RT-03',
+        timeline: [
+            { label: 'Laporan diterima', at: '2 Des 2026 · 08.10', done: true },
+            { label: 'Pengerukan dilakukan', at: '5 Des 2026 · 07.00', done: true },
+            { label: 'Selesai ditutup', at: '7 Des 2026 · 16.00', done: true },
+        ],
+    },
+    {
+        id: 'AD-2026-040',
+        title: 'Tumpukan Sampah di Ujung Gang',
+        category: 'Kebersihan',
+        location: 'Titik kumpul sampah Gang Mawar',
+        scope: 'RT-03',
+        status: 'selesai',
+        reportedAt: '8 Des 2026',
+        updatedAt: '11 Des 2026',
+        description: 'Sampah menumpuk lebih dari dua hari dan mulai menimbulkan bau.',
+        handler: 'Petugas kebersihan RT-03',
+        timeline: [
+            { label: 'Laporan diterima', at: '8 Des 2026 · 06.30', done: true },
+            { label: 'Pengangkutan tambahan', at: '9 Des 2026 · 07.00', done: true },
+            { label: 'Selesai ditutup', at: '11 Des 2026 · 09.15', done: true },
+        ],
+    },
+];
+
+export const aduanRingkas = { total: 3, diproses: 1, selesai: 2 };
+
+export const aduanKategori = ['Penerangan', 'Drainase', 'Kebersihan', 'Keamanan', 'Fasilitas Umum', 'Lainnya'];
+
+export const notifikasiWarga = [
+    { id: 'N-01', type: 'surat', title: 'Surat domisili menunggu pengesahan RW', detail: 'SP-2026-0142 · diverifikasi Ketua RT-03', time: '2 jam lalu', unread: true, href: '/warga/surat' },
+    { id: 'N-02', type: 'iuran', title: 'Tagihan iuran Desember 2026 terbit', detail: 'Total Rp 115.000 · jatuh tempo 31 Des', time: 'Kemarin', unread: true, href: '/warga/iuran' },
+    { id: 'N-03', type: 'kegiatan', title: 'Pengingat ronda malam H-1', detail: 'Minggu, 20 Des · 22.00 WIB', time: 'Kemarin', unread: true, href: '/warga/kegiatan' },
+    { id: 'N-04', type: 'aduan', title: 'Laporan lampu jalan sedang diproses', detail: 'AD-2026-045 · Seksi Pembangunan', time: '2 hari lalu', unread: false, href: '/warga/aduan' },
+    { id: 'N-05', type: 'pengumuman', title: 'Pengumuman darurat: pemadaman listrik', detail: 'Kamis, 18 Des · 09.00–13.00 WIB', time: '2 hari lalu', unread: false, href: '/warga/pengumuman' },
+];

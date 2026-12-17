@@ -1,0 +1,100 @@
+import { Link, usePage } from '@inertiajs/react';
+import { ArrowUpRight, Landmark, LifeBuoy, PhoneCall } from 'lucide-react';
+import { cn } from '@/lib/utils';
+import { wargaNavGroups, isActivePath } from '@/components/warga/layout/nav-config';
+import { warga } from '@/data/warga';
+
+function WargaSidebar({ onNavigate }) {
+    const { url } = usePage();
+
+    return (
+        <div className="flex h-full flex-col gap-6 bg-card/80 backdrop-blur-xl">
+            <div className="flex items-center gap-3 px-5 pt-5">
+                <span className="grid size-10 shrink-0 place-items-center rounded-2xl bg-brand text-brand-foreground shadow-md shadow-brand/25">
+                    <Landmark className="size-5" aria-hidden="true" />
+                </span>
+                <div className="min-w-0 leading-tight">
+                    <p className="truncate text-sm font-extrabold tracking-tight">SIWARGA</p>
+                    <p className="truncate text-[0.68rem] font-medium text-muted-foreground">
+                        {warga.rwName} · {warga.rt}
+                    </p>
+                </div>
+            </div>
+
+            <div className="mx-4 flex items-center gap-3 rounded-2xl border border-brand/20 bg-brand-soft/70 px-3 py-3">
+                <span className="grid size-9 shrink-0 place-items-center rounded-full bg-gradient-to-br from-teal-600 to-emerald-700 text-xs font-extrabold text-white">
+                    {warga.initials}
+                </span>
+                <div className="min-w-0">
+                    <p className="truncate text-xs font-extrabold">{warga.name}</p>
+                    <p className="truncate text-[0.65rem] text-muted-foreground">
+                        Warga · KK {warga.kk.slice(-4)}
+                    </p>
+                </div>
+            </div>
+
+            <nav aria-label="Navigasi portal warga" className="flex-1 overflow-y-auto px-3 pb-4">
+                {wargaNavGroups.map((group) => (
+                    <div key={group.label} className="mb-5">
+                        <p className="px-2.5 pb-1.5 text-[0.62rem] font-bold tracking-wider text-muted-foreground uppercase">
+                            {group.label}
+                        </p>
+                        <ul className="space-y-0.5">
+                            {group.items.map((item) => {
+                                const active = isActivePath(url, item.href);
+                                const Icon = item.icon;
+
+                                return (
+                                    <li key={item.href}>
+                                        <Link
+                                            href={item.href}
+                                            onClick={onNavigate}
+                                            aria-current={active ? 'page' : undefined}
+                                            className={cn(
+                                                'flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-sm font-semibold transition-colors',
+                                                active
+                                                    ? 'bg-brand text-brand-foreground shadow-sm shadow-brand/25'
+                                                    : 'text-foreground/75 hover:bg-accent hover:text-foreground',
+                                            )}
+                                        >
+                                            <Icon className="size-4 shrink-0" aria-hidden="true" />
+                                            <span className="truncate">{item.label}</span>
+                                        </Link>
+                                    </li>
+                                );
+                            })}
+                        </ul>
+                    </div>
+                ))}
+            </nav>
+
+            <div className="mx-4 mb-4 space-y-2">
+                <div className="rounded-2xl border bg-background/70 p-3">
+                    <p className="flex items-center gap-1.5 text-[0.7rem] font-extrabold">
+                        <LifeBuoy className="size-3.5 text-brand" aria-hidden="true" />
+                        Butuh bantuan?
+                    </p>
+                    <p className="mt-1 text-[0.65rem] leading-relaxed text-muted-foreground">
+                        Hubungi Sekretariat RW pada Senin–Sabtu, 08.00–16.00 WIB.
+                    </p>
+                    <a
+                        href="tel:081320001102"
+                        className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-2.5 py-1 text-[0.65rem] font-bold text-brand"
+                    >
+                        <PhoneCall className="size-3" aria-hidden="true" />
+                        0813-2000-1102
+                    </a>
+                </div>
+                <Link
+                    href="/"
+                    className="flex items-center justify-between rounded-xl px-2.5 py-2 text-[0.7rem] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+                >
+                    Kembali ke portal publik
+                    <ArrowUpRight className="size-3.5" aria-hidden="true" />
+                </Link>
+            </div>
+        </div>
+    );
+}
+
+export default WargaSidebar;

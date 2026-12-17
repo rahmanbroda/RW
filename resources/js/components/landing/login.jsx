@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { router } from '@inertiajs/react';
 import { ArrowRight, CheckCircle2, KeyRound, Loader2, Eye, EyeOff, ShieldCheck } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -52,13 +53,8 @@ function LoginCard() {
         setFeedback(null);
 
         window.setTimeout(() => {
-            setSubmitting(false);
-            setFeedback({
-                type: 'info',
-                message:
-                    'Prototipe antarmuka: autentikasi belum terhubung ke backend. Kredensial tidak dikirim ke mana pun.',
-            });
-        }, 700);
+            router.visit('/warga');
+        }, 500);
     };
 
     return (
@@ -166,21 +162,30 @@ function LoginCard() {
                 </div>
 
                 <div className="mt-5 grid grid-cols-2 gap-2">
-                    <Button variant="outline" size="sm" className="justify-start gap-2 px-3">
-                        <span className="grid size-6 place-items-center rounded-lg bg-emerald-100 text-[0.6rem] font-extrabold text-emerald-700">RT</span>
-                        <span className="text-left text-[0.7rem] leading-tight font-semibold">
-                            Pengurus RT
-                            <span className="block font-normal text-muted-foreground">Verifikasi warga</span>
-                        </span>
+                    <Button variant="outline" size="sm" className="justify-start gap-2 px-3" asChild>
+                        <a href="/warga">
+                            <span className="grid size-6 place-items-center rounded-lg bg-emerald-100 text-[0.6rem] font-extrabold text-emerald-700">RT</span>
+                            <span className="text-left text-[0.7rem] leading-tight font-semibold">
+                                Pengurus RT
+                                <span className="block font-normal text-muted-foreground">Verifikasi warga</span>
+                            </span>
+                        </a>
                     </Button>
-                    <Button variant="outline" size="sm" className="justify-start gap-2 px-3">
-                        <span className="grid size-6 place-items-center rounded-lg bg-amber-100 text-[0.6rem] font-extrabold text-amber-700">RW</span>
-                        <span className="text-left text-[0.7rem] leading-tight font-semibold">
-                            Pengurus RW
-                            <span className="block font-normal text-muted-foreground">Konsolidasi data</span>
-                        </span>
+                    <Button variant="outline" size="sm" className="justify-start gap-2 px-3" asChild>
+                        <a href="/warga">
+                            <span className="grid size-6 place-items-center rounded-lg bg-amber-100 text-[0.6rem] font-extrabold text-amber-700">RW</span>
+                            <span className="text-left text-[0.7rem] leading-tight font-semibold">
+                                Pengurus RW
+                                <span className="block font-normal text-muted-foreground">Konsolidasi data</span>
+                            </span>
+                        </a>
                     </Button>
                 </div>
+
+                <p className="mt-4 text-center text-[0.65rem] leading-relaxed text-muted-foreground">
+                    Prototipe: klik <span className="font-semibold text-foreground/80">Masuk ke Portal</span> dengan
+                    kredensial apa pun untuk membuka demo dasbor warga.
+                </p>
 
                 <p className="mt-4 flex items-center justify-center gap-1.5 text-[0.65rem] text-muted-foreground">
                     <ShieldCheck className="size-3" aria-hidden="true" />

@@ -36,3 +36,38 @@ export function scrollToSection(hash) {
     target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     window.history.replaceState(null, '', hash);
 }
+
+export function percent(part, total) {
+    if (!total) {
+        return 0;
+    }
+
+    return Math.round((part / total) * 100);
+}
+
+export function maskNik(nik) {
+    if (!nik || nik.length < 8) {
+        return nik ?? '';
+    }
+
+    return `${nik.slice(0, 4)}••••••${nik.slice(-4)}`;
+}
+
+export function initialsOf(name) {
+    return name
+        .split(' ')
+        .filter(Boolean)
+        .slice(0, 2)
+        .map((part) => part[0])
+        .join('')
+        .toUpperCase();
+}
+
+export function formatDateId(value) {
+    return new Intl.DateTimeFormat('id-ID', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+    }).format(new Date(value));
+}
+

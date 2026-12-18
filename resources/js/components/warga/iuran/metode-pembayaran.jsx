@@ -1,92 +1,90 @@
 import { useState } from 'react';
-import { BadgeCheck, Building2, CreditCard, Loader2, QrCode, Upload } from 'lucide-react';
-import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
-import { cn, formatRupiah } from '@/lib/utils';
+import { Building2, Copy, Upload } from 'lucide-react';
+import { cn } from '@/lib/utils';
 import { tagihanSaatIni, warga } from '@/data/warga';
 
-const metodeIcon = { qris: QrCode, va: CreditCard, transfer: Upload };
+function MetodePembayaran({ bukti, setBukti }) {
+    const [copied, setCopied] = useState(false);
+    const rekening = tagihanSaatIni.rekening;
 
-function MetodePembayaran({ metode, setMetode, bukti, setBukti }) {
+    const copy = async () => {
+        try {
+            await navigator.clipboard.writeText(rekening.nomor.replace(/\s/g, ''));
+            setCopied(true);
+            window.setTimeout(() => setCopied(false), 1800);
+        } catch {
+            setCopied(false);
+        }
+    };
+
     return (
         <>
             <p className="mt-4 text-[0.62rem] font-bold tracking-wide text-muted-foreground uppercase">
-                Pilih metode pembayaran
+                Instruksi pembayaran
             </p>
-            <div className="mt-1.5 grid gap-2 sm:grid-cols-3">
-                {tagihanSaatIni.metode.map((item) => {
-                    const Icon = metodeIcon[item.id] ?? CreditCard;
-                    const active = metode === item.id;
+            <div className="mt-1.5 rounded-2xl border bg-background/60 p-3">
+                <div className="flex items-start justify-between gap-2">
+                    <div className="min-w-0">
+                        <p className="flex items-center gap-1.5 text-[0.62rem] font-semibold text-muted-foreground">
+                            <Building2 className="size-3" aria-hidden="true" />
+                            Transfer ke rekening kas RT
+                        </p>
+                        <p className="mt-1 font-mono text-sm font-extrabold tracking-wide text-teal-800">
+                            {rekening.bank} {rekening.nomor}
+                        </p>
+                        <p className="text-[0.62rem] text-muted-foreground">a.n. {rekening.atasNama}</p>
+                    </div>
+                    <button
+                        type="button"
+                        onClick={copy}
+                        className="flex shrink-0 items-center gap-1 rounded-full border bg-card px-2.5 py-1 text-[0.6rem] font-bold text-brand transition-colors hover:bg-brand-soft"
+                    >
+                        <Copy className="size-3" aria-hidden="true" />
+                        {copied ? 'Tersalin' : 'Salin'}
+                    </button>
+                </div>
 
-                    return (
-                        <button
-                            key={item.id}
-                            type="button"
-                            onClick={() => setMetode(item.id)}
-                            aria-pressed={active}
-                            className={cn(
-                                'flex flex-col items-start gap-1 rounded-xl border p-2.5 text-left transition-all',
-                                active
-                                    ? 'border-brand bg-brand-soft/60 shadow-sm'
-                                    : 'bg-background/60 hover:border-brand/40',
-                            )}
-                        >
-                            <Icon
-                                className={cn('size-4', active ? 'text-brand' : 'text-muted-foreground')}
-                                aria-hidden="true"
-                            />
-                            <span className="text-[0.68rem] font-extrabold">{item.label}</span>
-                            <span className="text-[0.55rem] leading-snug text-muted-foreground">{item.hint}</span>
-                        </button>
-                    );
-                })}
+                <ol className="mt-2.5 space-y-1 border-t pt-2 text-[0.62rem] text-muted-foreground">
+                    <li>1. Transfer sesuai nominal tagihan keluarga Anda.</li>
+                    <li>2. {rekening.catatan}</li>
+                    <li>3. Unggah bukti transfer agar diverifikasi Bendahara {warga.rt}.</li>
+                </ol>
             </div>
 
-            {metode === 'qris' ? (
-                <div className="mt-3 flex items-center gap-3 rounded-2xl border bg-background/60 p-3">
-                    <div className="grid size-16 shrink-0 place-items-center rounded-xl border bg-white">
-                        <QrCode className="size-10 text-teal-800" aria-hidden="true" />
-                    </div>
-                    <div className="min-w-0 text-[0.62rem] leading-relaxed text-muted-foreground">
-                        <p className="font-bold text-foreground">Pindai QRIS</p>
-                        <p>Berlaku 15 menit · verifikasi otomatis.</p>
-                        <p className="mt-0.5">QRIS RT-03 · a.n. Kas RT 03 Sukamaju</p>
-                    </div>
-                </div>
-            ) : null}
-
-            {metode === 'va' ? (
-                <div className="mt-3 rounded-2xl border bg-background/60 p-3 text-[0.65rem]">
-                    <p className="font-bold text-foreground">Virtual Account BNI</p>
-                    <p className="mt-0.5 font-mono text-sm font-extrabold tracking-wide text-teal-800">
-                        8808 1234 5678 0301
-                    </p>
-                    <p className="mt-1 text-muted-foreground">
-                        Transfer sesuai nominal tagihan. Verifikasi otomatis dalam 1–5 menit.
-                    </p>
-                </div>
-            ) : null}
-
-            {metode === 'transfer' ? (
-                <div className="mt-3 space-y-2 rounded-2xl border bg-background/60 p-3">
-                    <p className="text-[0.65rem] text-muted-foreground">
-                        Transfer ke <span className="font-bold text-foreground">BNI 0123 456 789</span> a.n. Kas RT 03,
-                        lalu unggah bukti.
-                    </p>
-                    <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-dashed px-3 py-2 text-[0.62rem] text-muted-foreground">
-                        <Upload className="size-3.5 shrink-0 text-brand" aria-hidden="true" />
-                        {bukti ?? 'Unggah bukti transfer (JPG/PDF)'}
-                        <input
-                            type="file"
-                            className="sr-only"
-                            accept="image/*,.pdf"
-                            onChange={(event) => setBukti(event.target.files?.[0]?.name ?? null)}
-                        />
-                    </label>
-                </div>
+            <label
+                className={cn(
+                    'mt-2 flex cursor-pointer items-center gap-2 rounded-xl border border-dashed px-3 py-2.5 text-[0.62rem] transition-colors',
+                    bukti
+                        ? 'border-emerald-300 bg-emerald-50/60 text-emerald-900'
+                        : 'bg-background/60 text-muted-foreground hover:border-brand/40',
+                )}
+            >
+                <Upload
+                    className={cn('size-3.5 shrink-0', bukti ? 'text-emerald-700' : 'text-brand')}
+                    aria-hidden="true"
+                />
+                <span className="min-w-0 truncate font-semibold">
+                    {bukti ?? 'Unggah bukti transfer (JPG/PNG/PDF, maks. 2 MB)'}
+                </span>
+                <input
+                    type="file"
+                    className="sr-only"
+                    accept="image/*,.pdf"
+                    onChange={(event) => setBukti(event.target.files?.[0]?.name ?? null)}
+                />
+            </label>
+            {bukti ? (
+                <button
+                    type="button"
+                    onClick={() => setBukti(null)}
+                    className="mt-1 text-[0.6rem] font-bold text-destructive hover:underline"
+                >
+                    Hapus bukti
+                </button>
             ) : null}
         </>
     );
 }
 
-export { MetodePembayaran, metodeIcon };
+export { MetodePembayaran };
+

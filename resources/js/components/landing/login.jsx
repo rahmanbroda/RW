@@ -29,7 +29,7 @@ const faqs = [
         id: 'iuran',
         question: 'Bagaimana melihat tagihan dan riwayat bayar iuran?',
         answer:
-            'Semua tagihan tampil di dasbor warga dengan opsi QRIS, Virtual Account, atau unggah bukti transfer. Kuitansi digital terbit otomatis setelah diverifikasi bendahara.',
+            'Semua tagihan tampil di dasbor warga dengan instruksi transfer bank ke rekening kas RT dan unggah bukti transfer. Kuitansi digital terbit otomatis setelah diverifikasi bendahara.',
     },
 ];
 
@@ -217,7 +217,7 @@ function LoginSection() {
                     <ul className="mt-6 grid gap-2.5">
                         {[
                             'Ajukan dan unduh surat pengantar dengan TTE',
-                            'Bayar iuran lewat QRIS atau unggah bukti transfer',
+                            'Bayar iuran lewat transfer bank & unggah bukti',
                             'Pantau saldo kas RT & RW secara real-time',
                             'Terima pengumuman penting langsung via WhatsApp',
                         ].map((item) => (

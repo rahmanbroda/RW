@@ -53,7 +53,7 @@ Rute: `/warga` (dasbor) serta `/warga/keluarga`, `surat`, `iuran`, `keuangan`, `
 
 - **Dasbor** — kartu selamat datang, ringkasan surat/tagihan/kegiatan/aduan, progres surat berjenjang, agenda, pengumuman, dan aduan.
 - **Modul 2 — Kependudukan & Bansos** — kartu keluarga (NIK tersamar), tabel anggota, form pengajuan pembaruan data + unggah lampiran, riwayat pengajuan; halaman Bansos dengan status usulan, kuota program (PKH/BPNT/BLT), dan log distribusi.
-- **Modul 3 — Iuran & Kas** — tagihan bulanan berincian RT+RW, checkout QRIS/VA/unggah bukti dengan kuitansi digital, riwayat + unduh, jenis iuran aktif; halaman Transparansi Kas dengan buku kas RT, saldo seluruh RT, struktur pengeluaran RW, dan persentase iuran.
+- **Modul 3 — Iuran & Kas** — tagihan bulanan berincian RT+RW, pembayaran via transfer bank ke rekening kas RT + unggah bukti untuk verifikasi bendahara (tanpa payment gateway), kuitansi digital, riwayat + unduh, jenis iuran aktif; halaman Transparansi Kas dengan buku kas RT, saldo seluruh RT, struktur pengeluaran RW, dan persentase iuran.
 - **Modul 4 — Surat Pengantar** — katalog 6 jenis surat, wizard 3 langkah (data permohonan → lampiran → konfirmasi) dengan data pemohon otomatis, serta daftar pengajuan dengan timeline RT → RW dan tombol unduh PDF/verifikasi TTE.
 - **Modul 5 — Kegiatan & Ronda** — kalender agenda RT/RW dengan RSVP interaktif, jadwal ronda per hari + giliran pengguna, pengingat H-1.
 - **Modul 6 — Pengumuman & Aduan** — feed pengumuman dengan filter urgensi/wilayah dan penanda "Baru", preferensi notifikasi WhatsApp; form aduan (kategori, lokasi, foto) dan daftar laporan dengan timeline tindak lanjut.

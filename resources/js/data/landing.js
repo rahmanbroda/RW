@@ -266,7 +266,7 @@ export const announcements = [
         id: 2,
         urgency: 'penting',
         title: 'Batas Akhir Pembayaran Iuran Desember: 31 Desember',
-        body: 'Pembayaran iuran lingkungan bulan Desember 2026 dapat dilakukan via QRIS atau transfer ke kas RT masing-masing.',
+        body: 'Pembayaran iuran lingkungan bulan Desember 2026 dapat dilakukan dengan transfer bank ke rekening kas RT masing-masing, lalu unggah bukti melalui portal warga.',
         time: 'Kemarin',
     },
     {

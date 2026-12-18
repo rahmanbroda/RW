@@ -14,7 +14,7 @@ export const pengumumanWarga = [
         id: 'PG-02',
         urgency: 'penting',
         title: 'Batas Akhir Pembayaran Iuran Desember: 31 Desember',
-        body: 'Pembayaran iuran lingkungan bulan Desember 2026 dapat dilakukan via QRIS atau transfer ke kas RT masing-masing.',
+        body: 'Pembayaran iuran lingkungan bulan Desember 2026 dilakukan dengan transfer bank ke rekening kas RT 03, lalu unggah bukti transfer melalui portal warga agar diverifikasi bendahara.',
         scope: 'RT-03',
         sender: 'Bendahara RT-03',
         time: 'Kemarin',

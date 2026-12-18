@@ -19,7 +19,7 @@ function Iuran() {
                 <PageHeader
                     eyebrow="Keuangan Warga"
                     title="Bayar iuran tanpa antre"
-                    description="Bayar iuran RT maupun kontribusi RW lewat QRIS, virtual account, atau unggah bukti transfer. Kuitansi digital terbit otomatis."
+                    description="Tagihan iuran RT maupun kontribusi RW dibayar melalui transfer bank ke rekening kas RT, lalu unggah bukti transfer untuk diverifikasi bendahara. Kuitansi digital terbit otomatis."
                 />
 
                 <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">

@@ -23,7 +23,7 @@ const faqs = [
         id: 'surat',
         question: 'Berapa lama pengurusan surat pengantar?',
         answer:
-            'Setelah pengajuan, Ketua RT memverifikasi lalu diteruskan ke RW bila perlu pengesahan. Rata-rata selesai kurang dari 24 jam, dokumen PDF dengan TTE bisa diunduh langsung.',
+            'Setelah pengajuan, Ketua RT memverifikasi lalu diteruskan ke RW bila perlu pengesahan. Rata-rata selesai kurang dari 24 jam, surat siap dicetak dan ditandatangani manual.',
     },
     {
         id: 'iuran',
@@ -172,7 +172,7 @@ function LoginCard() {
                         </a>
                     </Button>
                     <Button variant="outline" size="sm" className="justify-start gap-2 px-3" asChild>
-                        <a href="/warga/keuangan">
+                        <a href="/admin-rw">
                             <span className="grid size-6 place-items-center rounded-lg bg-amber-100 text-[0.6rem] font-extrabold text-amber-700">RW</span>
                             <span className="text-left text-[0.7rem] leading-tight font-semibold">
                                 Pengurus RW
@@ -216,7 +216,7 @@ function LoginSection() {
 
                     <ul className="mt-6 grid gap-2.5">
                         {[
-                            'Ajukan dan unduh surat pengantar dengan TTE',
+                            'Ajukan dan cetak surat pengantar untuk ditandatangani',
                             'Bayar iuran lewat transfer bank & unggah bukti',
                             'Pantau saldo kas RT & RW secara real-time',
                             'Terima pengumuman penting langsung via WhatsApp',

@@ -6,7 +6,7 @@ import {
   FileCheck2,
   LockKeyhole,
   MapPin,
-  QrCode,
+  PenLine,
   ReceiptText,
   ShieldCheck,
   Users,
@@ -19,7 +19,7 @@ import { announcements, rwProfile, transparency } from '@/data/landing';
 
 const highlights = [
   { icon: FileCheck2, label: 'Surat pengantar digital berjenjang RT → RW' },
-  { icon: QrCode, label: 'TTE & QR validasi keaslian dokumen' },
+  { icon: PenLine, label: 'Surat dicetak & ditandatangani manual RT/RW' },
   { icon: Wallet, label: 'Kas RT/RW transparan & bisa diaudit warga' },
 ];
 
@@ -207,7 +207,7 @@ function Hero() {
                 <p className="text-[0.68rem] text-muted-foreground">RT 03 → RW · 6 jam</p>
               </div>
               <Badge variant="soft" className="ml-1 text-[0.62rem]">
-                TTE
+                TTD
               </Badge>
             </div>
           </div>

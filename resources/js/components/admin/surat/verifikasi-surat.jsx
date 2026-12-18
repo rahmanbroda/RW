@@ -31,8 +31,8 @@ function VerifikasiSurat() {
                           ...item,
                           status: item.requiresRw ? 'menunggu_rw' : 'selesai',
                           catatan: item.requiresRw
-                              ? 'Diverifikasi & ditandatangani Ketua RT-03, diteruskan ke Ketua RW untuk pengesahan.'
-                              : 'Diverifikasi & ditandatangani Ketua RT-03. Surat terbit dengan QR TTE.',
+                              ? 'Diverifikasi Ketua RT-03 & disiapkan untuk tanda tangan manual, diteruskan ke Ketua RW untuk pengesahan.'
+                              : 'Diverifikasi Ketua RT-03. Surat dicetak untuk ditandatangani basah oleh Ketua RT.',
                       }
                     : item,
             ),

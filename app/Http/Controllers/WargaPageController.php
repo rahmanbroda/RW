@@ -27,7 +27,7 @@ final class WargaPageController extends BaseWargaController
     {
         return Inertia::render('warga/Surat', $this->baseProps(
             'Surat Pengantar',
-            'Ajukan dan pantau surat pengantar digital berjenjang RT → RW dengan tanda tangan elektronik.',
+            'Ajukan dan pantau surat pengantar digital berjenjang RT → RW hingga siap dicetak dan ditandatangani manual.',
         ));
     }
 

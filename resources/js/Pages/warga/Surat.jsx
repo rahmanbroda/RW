@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Head } from '@inertiajs/react';
-import { Clock, FileCheck2, QrCode, ShieldCheck } from 'lucide-react';
+import { Clock, FileCheck2, FileX2, ShieldCheck } from 'lucide-react';
 import WargaLayout from '@/components/warga/layout/warga-layout';
 import { PageHeader, StatTile } from '@/components/warga/ui/dashboard-widgets';
 import KatalogSurat from '@/components/warga/surat/katalog-surat';
@@ -19,14 +19,14 @@ function Surat() {
                 <PageHeader
                     eyebrow="Layanan Persuratan Digital"
                     title="Ajukan surat pengantar tanpa antre"
-                    description="Surat pengantar diproses berjenjang: verifikasi Ketua RT lalu pengesahan RW bila diperlukan. Dokumen PDF dengan QR TTE siap diunduh setelah disetujui."
+                    description="Surat pengantar diproses berjenjang: verifikasi Ketua RT lalu pengesahan RW bila diperlukan. Dokumen siap dicetak dan ditandatangani manual setelah disetujui."
                 />
 
                 <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
                     <StatTile icon={FileCheck2} label="Total pengajuan" value={suratRingkas.total} hint="2026" tone="brand" />
                     <StatTile icon={Clock} label="Sedang diproses" value={suratRingkas.proses} hint="menunggu RW" tone="sky" />
                     <StatTile icon={ShieldCheck} label="Selesai" value={suratRingkas.selesai} hint="siap unduh" tone="emerald" />
-                    <StatTile icon={QrCode} label="Ditolak" value={suratRingkas.ditolak} hint="perlu revisi" tone="rose" />
+                    <StatTile icon={FileX2} label="Ditolak" value={suratRingkas.ditolak} hint="perlu revisi" tone="rose" />
                 </div>
 
                 <div className="grid gap-4 lg:grid-cols-[1.25fr_1fr] lg:items-start">

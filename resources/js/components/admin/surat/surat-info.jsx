@@ -1,4 +1,4 @@
-import { Clock, Download, FileSignature, QrCode, ShieldCheck } from 'lucide-react';
+import { Clock, Download, FileSignature, PenLine, ShieldCheck } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { InfoNote } from '@/components/admin/ui/admin-widgets';
@@ -75,16 +75,16 @@ function SuratInfoPanel() {
 
             <section className="rounded-3xl border border-violet-200 bg-violet-50 p-4">
                 <p className="flex items-center gap-1.5 text-[0.72rem] font-extrabold text-violet-900">
-                    <QrCode className="size-3.5" aria-hidden="true" />
-                    Tanda tangan elektronik
+                    <PenLine className="size-3.5" aria-hidden="true" />
+                    Tanda tangan manual
                 </p>
                 <p className="mt-1 text-[0.62rem] leading-relaxed text-violet-900/85">
-                    Setiap surat yang ditandatangani RT memperoleh nomor otomatis dan QR TTE. Kelurahan dapat memindai
-                    QR untuk memverifikasi keaslian dokumen.
+                    Surat dicetak dengan kop RT, diberi nomor otomatis, lalu ditandatangani basah oleh Ketua RT.
+                    Pengurus mengunggah hasil scan sebagai arsip digital.
                 </p>
                 <p className="mt-2 flex items-center gap-1.5 text-[0.6rem] font-bold text-violet-800">
                     <ShieldCheck className="size-3" aria-hidden="true" />
-                    Prototipe: tanda tangan disimulasikan di sisi klien.
+                    Prototipe: proses tanda tangan & unggah scan disimulasikan di sisi klien.
                 </p>
             </section>
 

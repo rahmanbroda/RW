@@ -44,7 +44,7 @@ function Surat() {
                         icon={CheckCheck}
                         label="Selesai bulan ini"
                         value={suratAdminRingkas.selesaiBulanIni}
-                        hint="terbit TTE"
+                        hint="siap TTD"
                         tone="emerald"
                     />
                     <StatTile

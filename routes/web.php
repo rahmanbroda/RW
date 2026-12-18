@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\AdminPageController;
+use App\Http\Controllers\AdminRwPageController;
 use App\Http\Controllers\LandingPageController;
 use App\Http\Controllers\WargaPageController;
 use Illuminate\Support\Facades\Route;
@@ -31,6 +32,20 @@ Route::prefix('admin')->name('admin.')->group(function () {
     Route::get('/pengumuman', [AdminPageController::class, 'pengumuman'])->name('pengumuman');
     Route::get('/aduan', [AdminPageController::class, 'aduan'])->name('aduan');
     Route::get('/pengaturan', [AdminPageController::class, 'pengaturan'])->name('pengaturan');
+});
+
+Route::prefix('admin-rw')->name('admin-rw.')->group(function () {
+    Route::get('/', [AdminRwPageController::class, 'dashboard'])->name('dashboard');
+    Route::get('/rt', [AdminRwPageController::class, 'rt'])->name('rt');
+    Route::get('/kependudukan', [AdminRwPageController::class, 'kependudukan'])->name('kependudukan');
+    Route::get('/surat', [AdminRwPageController::class, 'surat'])->name('surat');
+    Route::get('/iuran', [AdminRwPageController::class, 'iuran'])->name('iuran');
+    Route::get('/kas', [AdminRwPageController::class, 'kas'])->name('kas');
+    Route::get('/bansos', [AdminRwPageController::class, 'bansos'])->name('bansos');
+    Route::get('/kegiatan', [AdminRwPageController::class, 'kegiatan'])->name('kegiatan');
+    Route::get('/pengumuman', [AdminRwPageController::class, 'pengumuman'])->name('pengumuman');
+    Route::get('/aduan', [AdminRwPageController::class, 'aduan'])->name('aduan');
+    Route::get('/pengaturan', [AdminRwPageController::class, 'pengaturan'])->name('pengaturan');
 });
 
 Route::fallback(fn () => redirect()->route('landing'));

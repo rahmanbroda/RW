@@ -94,6 +94,12 @@ function Navbar({ rw }) {
                             Masuk Warga
                         </a>
                     </Button>
+                    <Button asChild size="sm" variant="outline" className="hidden md:inline-flex">
+                        <a href="/admin-rw">
+                            <ShieldCheck aria-hidden="true" />
+                            Portal RW
+                        </a>
+                    </Button>
                     <Button
                         variant="outline"
                         size="icon"
@@ -129,12 +135,18 @@ function Navbar({ rw }) {
                                 </a>
                             </Button>
                             <Button variant="outline" asChild>
-                                <a href="#masuk" onClick={(event) => go(event, '#masuk')}>
+                                <a href="/admin-rw">
                                     <ShieldCheck aria-hidden="true" />
-                                    Pengurus
+                                    Pengurus RW
                                 </a>
                             </Button>
                         </div>
+                        <Button variant="ghost" size="sm" className="mt-1 justify-start text-xs" asChild>
+                            <a href="/admin">
+                                <LayoutDashboard aria-hidden="true" />
+                                Masuk portal pengurus RT
+                            </a>
+                        </Button>
                     </nav>
                 </div>
             ) : null}

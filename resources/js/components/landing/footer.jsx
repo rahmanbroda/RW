@@ -118,10 +118,18 @@ function LandingFooter() {
                     <p>
                         © {new Date().getFullYear()} {rwProfile.name}. Dikelola oleh Sekretariat RW bersama seluruh RT.
                     </p>
-                    <div className="flex flex-wrap gap-x-4 gap-y-1">
+                    <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+                        <a href="/admin-rw" className="font-semibold text-brand hover:underline">
+                            Portal Pengurus RW
+                        </a>
+                        <a href="/admin" className="font-semibold text-brand hover:underline">
+                            Portal Pengurus RT
+                        </a>
+                        <a href="/warga" className="font-semibold text-brand hover:underline">
+                            Portal Warga
+                        </a>
                         <a href="#" className="hover:text-foreground">Kebijakan Privasi</a>
                         <a href="#" className="hover:text-foreground">Ketentuan Layanan</a>
-                        <a href="#" className="hover:text-foreground">Panduan Pengguna</a>
                     </div>
                 </div>
                 <p className="mt-3 text-[0.62rem] text-muted-foreground/70">

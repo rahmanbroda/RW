@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ChevronDown, Download, FileText, QrCode } from 'lucide-react';
+import { ChevronDown, Download, FileText, Printer } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { StatusBadge } from '@/components/warga/ui/dashboard-widgets';
 import { cn } from '@/lib/utils';
@@ -91,8 +91,8 @@ function SuratItem({ surat, defaultOpen = false }) {
                                 Unduh PDF
                             </Button>
                             <Button size="sm" variant="outline" className="h-8 text-[0.65rem]">
-                                <QrCode aria-hidden="true" />
-                                Verifikasi TTE
+                                <Printer aria-hidden="true" />
+                                Cetak surat
                             </Button>
                         </div>
                     ) : null}

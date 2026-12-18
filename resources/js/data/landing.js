@@ -292,7 +292,7 @@ export const faqs = [
     {
         question: 'Bagaimana cara mengajukan surat pengantar domisili?',
         answer:
-            'Setelah login, pilih menu Surat Pengantar, tentukan jenis surat, dan lengkapi keperluan. Pengajuan diteruskan ke Ketua RT untuk verifikasi, lalu ke RW bila diperlukan pengesahan. Dokumen PDF bertanda tangan elektronik siap diunduh saat disetujui.',
+            'Setelah login, pilih menu Surat Pengantar, tentukan jenis surat, dan lengkapi keperluan. Pengajuan diteruskan ke Ketua RT untuk verifikasi, lalu ke RW bila diperlukan pengesahan. Surat siap dicetak dan ditandatangani manual saat disetujui.',
     },
     {
         question: 'Bisakah saya melihat rincian kas lingkungan?',

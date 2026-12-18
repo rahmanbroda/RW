@@ -1,4 +1,4 @@
-import { Check, Download, FileText, QrCode, Stamp, X } from 'lucide-react';
+import { Check, Download, FileText, ImagePlus, Printer, Stamp, X } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { AdminStatusPill, InfoNote, Timeline } from '@/components/admin/ui/admin-widgets';
@@ -100,8 +100,8 @@ function SuratDetail({ surat, catatan, onCatatan, onVerifikasi, onTolak }) {
                         done: surat.requiresRw ? surat.status === 'selesai' : surat.status !== 'menunggu_rt',
                     },
                     {
-                        label: 'Terbit dengan QR TTE',
-                        at: surat.status === 'selesai' ? 'PDF siap diunduh' : '—',
+                        label: 'Terbit & ditandatangani manual',
+                        at: surat.status === 'selesai' ? 'PDF siap dicetak' : '—',
                         done: surat.status === 'selesai',
                     },
                 ]}
@@ -134,7 +134,7 @@ function SuratDetail({ surat, catatan, onCatatan, onVerifikasi, onTolak }) {
                     <div className="mt-2 grid gap-1.5 sm:grid-cols-2">
                         <Button size="sm" className="h-8 text-[0.62rem]" onClick={() => onVerifikasi(surat.id)}>
                             <Stamp aria-hidden="true" />
-                            Verifikasi & TTD
+                            Verifikasi & siapkan TTD
                         </Button>
                         <Button
                             size="sm"
@@ -159,10 +159,16 @@ function SuratDetail({ surat, catatan, onCatatan, onVerifikasi, onTolak }) {
             ) : null}
 
             {surat.status === 'selesai' ? (
-                <Button size="sm" variant="outline" className="mt-3 h-8 w-full text-[0.62rem]">
-                    <QrCode aria-hidden="true" />
-                    Lihat dokumen bertanda tangan elektronik
-                </Button>
+                <div className="mt-3 grid gap-1.5 sm:grid-cols-2">
+                    <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                        <Printer aria-hidden="true" />
+                        Cetak untuk TTD
+                    </Button>
+                    <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                        <ImagePlus aria-hidden="true" />
+                        Unggah scan bertanda tangan
+                    </Button>
+                </div>
             ) : null}
         </div>
     );

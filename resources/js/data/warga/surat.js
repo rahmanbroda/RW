@@ -68,7 +68,7 @@ export const suratList = [
             { stage: 'Diajukan warga', at: '14 Des 2026 · 08.12', done: true },
             { stage: 'Diverifikasi Ketua RT-03', at: '14 Des 2026 · 10.45', done: true, note: 'Data KK sesuai.' },
             { stage: 'Menunggu pengesahan RW', at: 'Antrean Ketua RW', done: false },
-            { stage: 'Terbit dengan TTE', at: 'Estimasi hari ini', done: false },
+            { stage: 'Terbit & ditandatangani manual', at: 'Estimasi hari ini', done: false },
         ],
     },
     {
@@ -82,7 +82,7 @@ export const suratList = [
         timeline: [
             { stage: 'Diajukan warga', at: '28 Nov 2026 · 09.30', done: true },
             { stage: 'Diverifikasi Ketua RT-03', at: '28 Nov 2026 · 15.10', done: true },
-            { stage: 'Terbit dengan TTE', at: '29 Nov 2026 · 07.50', done: true, note: 'Dokumen siap diunduh.' },
+            { stage: 'Terbit & ditandatangani manual', at: '29 Nov 2026 · 07.50', done: true, note: 'Dokumen siap diambil/dicetak.' },
         ],
     },
     {
@@ -96,7 +96,7 @@ export const suratList = [
         timeline: [
             { stage: 'Diajukan warga', at: '2 Nov 2026 · 06.05', done: true },
             { stage: 'Diverifikasi Ketua RT-03', at: '2 Nov 2026 · 08.40', done: true },
-            { stage: 'Terbit dengan TTE', at: '2 Nov 2026 · 10.20', done: true },
+            { stage: 'Terbit & ditandatangani manual', at: '2 Nov 2026 · 10.20', done: true },
         ],
     },
     {

@@ -1,0 +1,105 @@
+export const iuranAdminRingkas = {
+    periode: 'Desember 2026',
+    terbit: 176,
+    lunas: 141,
+    menungguVerifikasi: 5,
+    belumBayar: 35,
+    target: 20240000,
+    terkumpul: 16215000,
+};
+
+export const verifikasiPembayaran = [
+    {
+        id: 'BY-1201',
+        kk: 'KK-0304',
+        nama: 'Bayu Nugroho',
+        periode: 'Desember 2026',
+        amount: 115000,
+        method: 'Transfer BNI',
+        uploaded: '18 Des 2026 · 07.15',
+        bukti: 'bukti-transfer-bni.jpg',
+        status: 'menunggu',
+    },
+    {
+        id: 'BY-1202',
+        kk: 'KK-0308',
+        nama: 'Siti Aminah',
+        periode: 'Desember 2026',
+        amount: 115000,
+        method: 'Transfer BNI',
+        uploaded: '18 Des 2026 · 06.48',
+        bukti: 'bukti-transfer-bni.jpg',
+        status: 'menunggu',
+    },
+    {
+        id: 'BY-1203',
+        kk: 'KK-0311',
+        nama: 'Hendra Gunawan',
+        periode: 'Desember 2026',
+        amount: 115000,
+        method: 'QRIS',
+        uploaded: '17 Des 2026 · 20.10',
+        bukti: 'bukti-qris.jpg',
+        status: 'menunggu',
+    },
+    {
+        id: 'BY-1204',
+        kk: 'KK-0312',
+        nama: 'Rizky Ramadhan',
+        periode: 'Desember 2026',
+        amount: 115000,
+        method: 'Transfer BNI',
+        uploaded: '17 Des 2026 · 18.32',
+        bukti: 'bukti-transfer-bni.jpg',
+        status: 'menunggu',
+    },
+    {
+        id: 'BY-1205',
+        kk: 'KK-0315',
+        nama: 'Siti Saudah',
+        periode: 'Desember 2026',
+        amount: 115000,
+        method: 'Transfer BNI',
+        uploaded: '17 Des 2026 · 16.05',
+        bukti: 'bukti-transfer-bni.jpg',
+        status: 'menunggu',
+    },
+    {
+        id: 'BY-1198',
+        kk: 'KK-0301',
+        nama: 'Ahmad Rizky Pratama',
+        periode: 'November 2026',
+        amount: 115000,
+        method: 'Transfer BNI',
+        uploaded: '4 Nov 2026 · 09.20',
+        bukti: 'bukti-transfer-bni.jpg',
+        status: 'terverifikasi',
+    },
+];
+
+export const tagihanBelumBayar = [
+    { id: 'TG-0302', kk: 'KK-0302', nama: 'Sutardi', amount: 115000, jatuhTempo: '31 Des 2026', kontak: '6281234567804' },
+    { id: 'TG-0304', kk: 'KK-0304', nama: 'Bayu Nugroho', amount: 115000, jatuhTempo: '31 Des 2026', kontak: '6281234567806' },
+    { id: 'TG-0308', kk: 'KK-0308', nama: 'Siti Aminah', amount: 115000, jatuhTempo: '31 Des 2026', kontak: '6281234567810' },
+    { id: 'TG-0313', kk: 'KK-0313', nama: 'Wahyu Saputra', amount: 115000, jatuhTempo: '31 Des 2026', kontak: '6281234567816' },
+    { id: 'TG-0316', kk: 'KK-0316', nama: 'Endang Suryani', amount: 115000, jatuhTempo: '31 Des 2026', kontak: '6281234567819' },
+    { id: 'TG-0320', kk: 'KK-0320', nama: 'Tono Wijaya', amount: 115000, jatuhTempo: '31 Des 2026', kontak: '6281234567821' },
+];
+
+export const jenisIuran = [
+    { id: 'kebersihan', label: 'Iuran Kebersihan', amount: 35000, type: 'wajib', active: true, description: 'Petugas angkut sampah 3x/minggu.' },
+    { id: 'keamanan', label: 'Iuran Keamanan', amount: 40000, type: 'wajib', active: true, description: 'Honor satpam & operasional pos ronda.' },
+    { id: 'kas', label: 'Kas RT', amount: 25000, type: 'wajib', active: true, description: 'Kas darurat sosial dan perbaikan ringan.' },
+    { id: 'rw', label: 'Iuran Terpadu RW', amount: 15000, type: 'kolektif', active: true, description: 'Setoran ke kas RW 05 setiap bulan.' },
+    { id: 'agustusan', label: 'Dana 17 Agustus', amount: 0, type: 'insidental', active: false, description: 'Insidental setiap Juli–Agustus.' },
+    { id: 'kematian', label: 'Dana Kematian', amount: 10000, type: 'insidental', active: true, description: 'Santunan warga yang meninggal.' },
+];
+
+export const iuranTrend = [
+    { month: 'Jul', collected: 15200000, target: 18000000 },
+    { month: 'Agu', collected: 16800000, target: 19000000 },
+    { month: 'Sep', collected: 16100000, target: 18800000 },
+    { month: 'Okt', collected: 17400000, target: 19300000 },
+    { month: 'Nov', collected: 16900000, target: 19600000 },
+    { month: 'Des', collected: 16215000, target: 20240000 },
+];

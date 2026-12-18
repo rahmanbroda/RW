@@ -1,9 +1,10 @@
-# SIWARGA — Prototype Portal RW (Publik + Warga)
+# SIWARGA — Prototype Portal RW (Publik + Warga + Pengurus RT)
 
 Prototipe aplikasi manajemen terpadu RW & RT sesuai `prd.md`:
 
 - **Landing page publik** (Modul 1) — sudah ada sejak awal.
 - **Portal Warga** — prototipe dasbor dan 9 halaman layanan warga (Modul 2–6).
+- **Portal Pengurus RT** — dasbor dan 9 halaman kerja admin RT (Modul 2–6, sisi verifikasi & pengelolaan).
 
 Dibangun dengan **Laravel 11 + Inertia.js + React 19 + shadcn-style UI + Tailwind CSS v4 + vite-plugin-pwa**.
 
@@ -23,14 +24,19 @@ Buka `http://127.0.0.1:8000`.
 
 ## Struktur
 
-- `routes/web.php` → `LandingPageController` (route `/`) dan grup `warga.*` untuk portal warga; fallback redirect ke landing.
+- `routes/web.php` → `LandingPageController` (route `/`), grup `warga.*` untuk portal warga, dan grup `admin.*` untuk portal pengurus RT; fallback redirect ke landing.
 - `app/Http/Controllers/WargaPageController.php` → 10 aksi Inertia untuk halaman warga (`BaseWargaController` menyediakan meta).
+- `app/Http/Controllers/AdminPageController.php` → 10 aksi Inertia untuk portal pengurus RT (`BaseAdminController` menyediakan meta).
 - `resources/js/Pages/Landing.jsx` → halaman utama (komponen Inertia).
 - `resources/js/Pages/warga/*.jsx` → Dashboard, Keluarga, Surat, Iuran, Keuangan, Kegiatan, Pengumuman, Aduan, Bansos, Profil.
-- `resources/js/components/warga/layout/*` → shell portal: sidebar, topbar (breadcrumb, notifikasi, profil), bottom nav mobile, `nav-config.js`.
-- `resources/js/components/warga/{dashboard,keluarga,surat,iuran,keuangan,kegiatan,pengumuman,aduan,bansos,profil}/*` → komponen per halaman.
+- `resources/js/Pages/admin/*.jsx` → Dashboard, Kependudukan, Surat, Iuran, Kas, Bansos, Kegiatan, Pengumuman, Aduan, Pengaturan.
+- `resources/js/components/warga/layout/*` → shell portal warga: sidebar, topbar (breadcrumb, notifikasi, profil), bottom nav mobile, `nav-config.js`.
+- `resources/js/components/admin/layout/*` → shell portal pengurus RT (pola sama dengan warga, teks & peran berbeda).
+- `resources/js/components/{warga,admin}/{dashboard,keluarga|kependudukan,surat,iuran,keuangan|kas,kegiatan,pengumuman,aduan,bansos,profil|pengaturan}/*` → komponen per halaman.
 - `resources/js/components/warga/ui/dashboard-widgets.jsx` → primitif bersama (`PageHeader`, `StatTile`, `Progress`, `StatusBadge`).
+- `resources/js/components/admin/ui/admin-widgets.jsx` → primitif khusus admin (`AdminStatusPill`, `UrgencyPill`, `SectionCard`, `Timeline`, `BarMeter`, `InfoNote`, `EmptyState`).
 - `resources/js/data/warga/*` → data contoh per domain (profil, keuangan, surat, kegiatan, bansos, komunikasi, ringkasan), diekspor lewat `data/warga/index.js`.
+- `resources/js/data/admin/*` → data contoh portal pengurus RT (pengurus, kependudukan, surat, iuran, kas, bansos, kegiatan, komunikasi), diekspor lewat `data/admin/index.js`.
 - `resources/js/components/landing/*` → navbar, hero, profil & peta wilayah, daftar RT, transparansi kas, berita, pengumuman, kegiatan/RSVP, kontak darurat, gerbang login, footer.
 - `resources/js/components/ui/*` → primitif UI bergaya shadcn (button, badge, card, tabs, accordion, input, avatar, separator).
 - `resources/js/data/landing.js` → data contoh (profil RW, 8 RT, kas, berita, agenda, kontak darurat).
@@ -43,7 +49,7 @@ Buka `http://127.0.0.1:8000`.
 - Portal berita dengan filter kategori.
 - Ringkasan transparansi publik (saldo kas, tren 6 bulan, saldo per RT, demografi per RT — data agregat).
 - Direktori nomor darurat dengan tombol click-to-call & WhatsApp.
-- Gerbang masuk (NIK/Email + kata sandi) — prototipe; tombol masuk mengarah ke `/warga` (belum ada backend auth).
+- Gerbang masuk (NIK/Email + kata sandi) — prototipe; tombol masuk mengarah ke `/warga`, tombol "Pengurus RT" mengarah ke `/admin` (belum ada backend auth).
 - Pengumuman terarah bertingkat urgensi (Info Umum / Penting / Darurat).
 - Kalender kegiatan & RSVP, dukungan PWA (manifest, ikon, service worker).
 
@@ -59,4 +65,21 @@ Rute: `/warga` (dasbor) serta `/warga/keluarga`, `surat`, `iuran`, `keuangan`, `
 - **Modul 6 — Pengumuman & Aduan** — feed pengumuman dengan filter urgensi/wilayah dan penanda "Baru", preferensi notifikasi WhatsApp; form aduan (kategori, lokasi, foto) dan daftar laporan dengan timeline tindak lanjut.
 
 Seluruh data halaman warga bersifat ilustratif (statis di `resources/js/data/warga/`). Belum ada autentikasi, penyimpanan basis data, payment gateway, atau WhatsApp gateway — aksi form hanya mensimulasikan respons di sisi klien.
+
+## Cakupan Portal Pengurus RT (PRD Modul 2–6, sisi admin)
+
+Rute: `/admin` (dasbor) serta `/admin/kependudukan`, `surat`, `iuran`, `kas`, `bansos`, `kegiatan`, `pengumuman`, `aduan`, `pengaturan`. Wilayah contoh: **RT-03** dari RW 05 Sukamaju (menunjukkan isolasi data per RT).
+
+- **Dasbor** — kartu sapaan pengurus, statistik antrean (surat, bukti transfer, pembaruan kependudukan, kandidat bansos), kesehatan iuran, saldo kas, agenda, antrean verifikasi surat dengan aksi *Verifikasi & TTD* / *Minta revisi*, bukti transfer masuk, demografi, pengumuman, dan aduan.
+- **Modul 2 — Kependudukan** — tabel KK dengan pencarian + filter (belum bayar, penerima bansos, kontrak/kos), NIK tersamar, panel detail KK terpilih, pengajuan pembaruan data warga (setujui/tolak + timeline + lampiran), dan panel demografi (gender, usia, sebaran per gang, status tempat tinggal).
+- **Modul 2 — Bansos** — kuota & alokasi program (PKH/BPNT/BLT) dari RW, daftar kandidat dengan skor & indikator kelayakan (setujui/tolak), log distribusi digital, dan daftar kriteria pendataan.
+- **Modul 3 — Iuran** — tren realisasi vs target 6 bulan, verifikasi bukti transfer (terima/tolak), daftar tunggakan dengan pengingat WhatsApp, dan konfigurasi jenis iuran (wajib/kolektif/insidental).
+- **Modul 3 — Kas** — buku kas RT dengan filter masuk/keluar, form catat transaksi (kategori + unggah nota), ringkasan saldo, struktur pengeluaran, dan arus kas 6 bulan.
+- **Modul 4 — Surat** — antrean berjenjang (perlu verifikasi RT → menunggu RW → selesai → ditolak), detail pemohon + lampiran, catatan verifikasi, aksi TTD digital / minta revisi, katalog template, dan info QR TTE.
+- **Modul 5 — Kegiatan & Ronda** — kalender agenda RT/RW dengan progres RSVP, form agenda baru, regu ronda per wilayah, jadwal mingguan, dan tombol pengingat H-1.
+- **Modul 6 — Pengumuman** — form siaran (urgensi, target, WhatsApp), riwayat siaran dengan rasio baca, filter urgensi/draft, dan statistik penerima.
+- **Modul 6 — Aduan** — papan aduan dengan filter status, prioritas, detail laporan, timeline tindak lanjut, dan aksi verifikasi/selesai/buka kembali.
+- **Pengaturan RT** — profil wilayah, susunan pengurus + kontak WhatsApp, akun pengurus, preferensi notifikasi WhatsApp pengurus, dan tombol ekspor (kependudukan/bansos/keuangan).
+
+Data portal admin bersifat ilustratif (statis di `resources/js/data/admin/`); aksi tombol hanya mensimulasikan perubahan status di sisi klien.
 

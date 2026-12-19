@@ -11,16 +11,16 @@ function HasilPengajuan({ surat, tujuan, keperluan, lampiran, onReset }) {
                     <CheckCircle2 className="size-6" aria-hidden="true" />
                 </span>
                 <p className="text-sm font-extrabold text-emerald-900">Pengajuan terkirim</p>
-                <p className="text-[0.65rem] leading-relaxed text-emerald-800">
+                <p className="text-[0.8125rem] leading-relaxed text-emerald-800">
                     Permohonan {surat.label} diteruskan ke Ketua {warga.rt} untuk verifikasi
                     {surat.requiresRw ? ', lalu disahkan Ketua RW.' : '.'}
                 </p>
-                <Badge className="border-transparent bg-white text-[0.6rem] text-emerald-800">
+                <Badge className="border-transparent bg-white text-[0.8125rem] text-emerald-800">
                     No. antrean SP-2026-0166
                 </Badge>
             </div>
 
-            <div className="rounded-xl border bg-background/60 p-3 text-[0.65rem]">
+            <div className="rounded-xl border bg-background/60 p-3 text-[0.8125rem]">
                 <p className="font-bold">Ringkasan</p>
                 <p className="mt-1 text-muted-foreground">Tujuan: {tujuan}</p>
                 <p className="text-muted-foreground">Keperluan: {keperluan}</p>

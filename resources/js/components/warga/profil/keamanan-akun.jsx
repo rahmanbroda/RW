@@ -22,8 +22,8 @@ function KeamananAkun() {
                             className="flex w-full items-center gap-2.5 py-2.5 text-left transition-colors hover:text-brand"
                         >
                             <row.icon className="size-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
-                            <span className="flex-1 text-[0.68rem] font-bold">{row.label}</span>
-                            <span className="text-[0.58rem] text-muted-foreground">{row.hint}</span>
+                            <span className="flex-1 text-[0.875rem] font-bold">{row.label}</span>
+                            <span className="text-[0.75rem] text-muted-foreground">{row.hint}</span>
                         </button>
                     </li>
                 ))}

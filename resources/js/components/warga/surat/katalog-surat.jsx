@@ -34,11 +34,11 @@ function KatalogSurat({ onPilih }) {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Katalog template surat</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Pilih jenis surat, data diri terisi otomatis dari profil kependudukan.
                     </p>
                 </div>
-                <Badge variant="secondary" className="text-[0.62rem]">
+                <Badge variant="secondary" className="text-[0.8125rem]">
                     {suratKatalog.length} jenis surat
                 </Badge>
             </div>
@@ -59,25 +59,25 @@ function KatalogSurat({ onPilih }) {
                                     <Icon className="size-4" aria-hidden="true" />
                                 </span>
                                 <div className="flex flex-col items-end gap-1">
-                                    <Badge variant="secondary" className="font-mono text-[0.55rem]">
+                                    <Badge variant="secondary" className="font-mono text-[0.75rem]">
                                         {surat.code}
                                     </Badge>
                                     {surat.requiresRw ? (
-                                        <span className="text-[0.55rem] font-bold text-violet-700">Perlu RW</span>
+                                        <span className="text-[0.75rem] font-bold text-violet-700">Perlu RW</span>
                                     ) : (
-                                        <span className="text-[0.55rem] font-bold text-emerald-700">Cukup RT</span>
+                                        <span className="text-[0.75rem] font-bold text-emerald-700">Cukup RT</span>
                                     )}
                                 </div>
                             </div>
                             <div>
-                                <p className="text-[0.75rem] leading-snug font-extrabold">{surat.label}</p>
-                                <p className="mt-1 text-[0.62rem] leading-relaxed text-muted-foreground">
+                                <p className="text-[0.875rem] leading-snug font-extrabold">{surat.label}</p>
+                                <p className="mt-1 text-[0.8125rem] leading-relaxed text-muted-foreground">
                                     {surat.description}
                                 </p>
                             </div>
                             <div className="mt-auto flex items-center justify-between gap-2 border-t pt-2">
-                                <span className="text-[0.6rem] font-semibold text-muted-foreground">SLA {surat.sla}</span>
-                                <span className="flex items-center gap-1 text-[0.62rem] font-bold text-brand">
+                                <span className="text-[0.8125rem] font-semibold text-muted-foreground">SLA {surat.sla}</span>
+                                <span className="flex items-center gap-1 text-[0.8125rem] font-bold text-brand">
                                     Ajukan
                                     <ArrowRight className="size-3 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                                 </span>

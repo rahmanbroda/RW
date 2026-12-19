@@ -25,13 +25,13 @@ function FormAduan() {
     return (
         <section className="rounded-3xl border bg-card p-5 shadow-xs">
             <p className="text-sm font-extrabold">Buat aduan baru</p>
-            <p className="mt-0.5 text-[0.68rem] text-muted-foreground">
+            <p className="mt-0.5 text-[0.875rem] text-muted-foreground">
                 Laporan diteruskan ke pengurus {warga.rt} atau RW sesuai kewenangan wilayah.
             </p>
 
             <form className="mt-4 space-y-3" onSubmit={submit}>
                 <div className="space-y-1">
-                    <label htmlFor="aduan-kategori" className="text-[0.65rem] font-bold text-foreground/80">
+                    <label htmlFor="aduan-kategori" className="text-[0.8125rem] font-bold text-foreground/80">
                         Kategori masalah
                     </label>
                     <select
@@ -47,7 +47,7 @@ function FormAduan() {
                 </div>
 
                 <div className="space-y-1">
-                    <label htmlFor="aduan-judul" className="text-[0.65rem] font-bold text-foreground/80">
+                    <label htmlFor="aduan-judul" className="text-[0.8125rem] font-bold text-foreground/80">
                         Judul laporan
                     </label>
                     <input
@@ -60,7 +60,7 @@ function FormAduan() {
                 </div>
 
                 <div className="space-y-1">
-                    <label htmlFor="aduan-lokasi" className="text-[0.65rem] font-bold text-foreground/80">
+                    <label htmlFor="aduan-lokasi" className="text-[0.8125rem] font-bold text-foreground/80">
                         Titik lokasi
                     </label>
                     <div className="relative">

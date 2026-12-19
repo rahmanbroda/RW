@@ -9,9 +9,9 @@ function KartuKeluarga() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Kartu Keluarga</p>
-                    <p className="font-mono text-[0.68rem] text-muted-foreground">No. KK {maskNik(warga.kk)}</p>
+                    <p className="font-mono text-[0.875rem] text-muted-foreground">No. KK {maskNik(warga.kk)}</p>
                 </div>
-                <Badge className="border-transparent bg-emerald-100 text-[0.62rem] text-emerald-700">
+                <Badge className="border-transparent bg-emerald-100 text-[0.8125rem] text-emerald-700">
                     <CheckCircle2 className="size-3" aria-hidden="true" />
                     Terverifikasi {warga.rt}
                 </Badge>
@@ -27,7 +27,7 @@ function KartuKeluarga() {
                     { label: 'Jumlah Anggota', value: `${keluargaRingkas.totalJiwa} jiwa` },
                 ].map((item) => (
                     <div key={item.label} className="rounded-xl border bg-background/60 px-3 py-2">
-                        <dt className="text-[0.62rem] font-semibold text-muted-foreground">{item.label}</dt>
+                        <dt className="text-[0.8125rem] font-semibold text-muted-foreground">{item.label}</dt>
                         <dd className="mt-0.5 text-xs font-bold">{item.value}</dd>
                     </div>
                 ))}

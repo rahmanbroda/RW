@@ -12,7 +12,7 @@ function AgregatPanel() {
     return (
         <section className="rounded-3xl border bg-card p-5 shadow-xs">
             <p className="text-sm font-extrabold">Demografi agregat {demografiMultiRt.length} RT</p>
-            <p className="text-[0.68rem] text-muted-foreground">
+            <p className="text-[0.875rem] text-muted-foreground">
                 {formatNumber(demografiAgregat.totalKk)} KK · {formatNumber(total)} jiwa
             </p>
 
@@ -26,7 +26,7 @@ function AgregatPanel() {
                     />
                 ))}
             </div>
-            <div className="mt-1.5 flex justify-between text-[0.6rem] text-muted-foreground">
+            <div className="mt-1.5 flex justify-between text-[0.8125rem] text-muted-foreground">
                 {genderAgregat.map((item) => (
                     <span key={item.label}>
                         <span className="font-bold text-foreground">{formatNumber(item.value)}</span> {item.label}
@@ -49,14 +49,14 @@ function AgregatPanel() {
 
             <div className="mt-3 grid grid-cols-2 gap-2 border-t pt-3">
                 <div className="rounded-xl border bg-background/60 p-2.5">
-                    <p className="text-[0.58rem] text-muted-foreground">Rumah kontrak</p>
-                    <p className="text-[0.78rem] font-extrabold tabular-nums">
+                    <p className="text-[0.75rem] text-muted-foreground">Rumah kontrak</p>
+                    <p className="text-[0.875rem] font-extrabold tabular-nums">
                         {formatNumber(demografiAgregat.totalKontrak)}
                     </p>
                 </div>
                 <div className="rounded-xl border bg-background/60 p-2.5">
-                    <p className="text-[0.58rem] text-muted-foreground">Kamar kos</p>
-                    <p className="text-[0.78rem] font-extrabold tabular-nums">
+                    <p className="text-[0.75rem] text-muted-foreground">Kamar kos</p>
+                    <p className="text-[0.875rem] font-extrabold tabular-nums">
                         {formatNumber(demografiAgregat.totalKos)}
                     </p>
                 </div>
@@ -75,9 +75,9 @@ function PerRtPanel() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Demografi per RT</p>
-                    <p className="text-[0.68rem] text-muted-foreground">Klik RT untuk melihat rincian</p>
+                    <p className="text-[0.875rem] text-muted-foreground">Klik RT untuk melihat rincian</p>
                 </div>
-                <Badge variant="secondary" className="text-[0.6rem]">
+                <Badge variant="secondary" className="text-[0.8125rem]">
                     {demografiMultiRt.length} RT
                 </Badge>
             </div>
@@ -93,7 +93,7 @@ function PerRtPanel() {
                                 aktif === rt.code ? 'bg-brand-soft/70' : 'hover:bg-accent/50',
                             )}
                         >
-                            <div className="flex items-center justify-between gap-2 text-[0.68rem]">
+                            <div className="flex items-center justify-between gap-2 text-[0.875rem]">
                                 <span className="font-bold">{rt.code}</span>
                                 <span className="text-muted-foreground tabular-nums">
                                     {formatNumber(rt.jiwa)} jiwa · {rt.kk} KK
@@ -111,11 +111,11 @@ function PerRtPanel() {
             </ul>
 
             <div className="mt-3 rounded-2xl border bg-background/60 p-3">
-                <p className="flex items-center gap-1.5 text-[0.7rem] font-extrabold">
+                <p className="flex items-center gap-1.5 text-[0.875rem] font-extrabold">
                     <MapPin className="size-3.5 text-brand" aria-hidden="true" />
                     {terpilih.code} · Ketua {terpilih.head}
                 </p>
-                <ul className="mt-2 grid grid-cols-2 gap-1.5 text-[0.6rem]">
+                <ul className="mt-2 grid grid-cols-2 gap-1.5 text-[0.8125rem]">
                     {[
                         ['Jiwa', formatNumber(terpilih.jiwa)],
                         ['KK', terpilih.kk],
@@ -132,7 +132,7 @@ function PerRtPanel() {
                         </li>
                     ))}
                 </ul>
-                <p className="mt-2 text-[0.56rem] text-muted-foreground">
+                <p className="mt-2 text-[0.75rem] text-muted-foreground">
                     Rasio tanggungan {terpilih.rasioTanggungan}% (balita + anak + lansia terhadap usia produktif).
                 </p>
             </div>
@@ -143,18 +143,18 @@ function PerRtPanel() {
 function KependudukanInfo() {
     return (
         <section className="rounded-3xl border border-sky-200 bg-sky-50 p-4">
-            <p className="flex items-center gap-1.5 text-[0.72rem] font-extrabold text-sky-900">
+            <p className="flex items-center gap-1.5 text-[0.875rem] font-extrabold text-sky-900">
                 <Building2 className="size-3.5" aria-hidden="true" />
                 Batas akses Admin RW
             </p>
-            <p className="mt-1 text-[0.62rem] leading-relaxed text-sky-900/85">
+            <p className="mt-1 text-[0.8125rem] leading-relaxed text-sky-900/85">
                 Admin RW melihat <span className="font-bold">data agregat</span> seluruh RT. Data pribadi warga
                 (NIK/KK) hanya tampil pada tingkat RT melalui Admin RT masing-masing, sesuai isolasi data dan UU PDP.
             </p>
             <InfoNote tone="emerald" className="mt-2">
                 Ekspor demografi tersedia dalam Excel &amp; PDF untuk laporan ke Kelurahan Sukamaju.
             </InfoNote>
-            <Button size="sm" variant="outline" className="mt-2 h-8 w-full text-[0.62rem]">
+            <Button size="sm" variant="outline" className="mt-2 h-8 w-full text-[0.8125rem]">
                 <Download aria-hidden="true" />
                 Ekspor demografi multi-RT
             </Button>

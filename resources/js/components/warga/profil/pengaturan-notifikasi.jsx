@@ -37,7 +37,7 @@ function PengaturanNotifikasi() {
                         Simpan
                     </Button>
                 </div>
-                <p className="mt-1.5 text-[0.6rem] text-muted-foreground">
+                <p className="mt-1.5 text-[0.8125rem] text-muted-foreground">
                     Nomor diverifikasi melalui kode OTP WhatsApp saat diubah.
                 </p>
             </section>
@@ -54,8 +54,8 @@ function PengaturanNotifikasi() {
                             className="flex items-start justify-between gap-3 rounded-xl border bg-background/60 px-3 py-2"
                         >
                             <div className="min-w-0">
-                                <p className="text-[0.68rem] font-bold">{item.label}</p>
-                                <p className="text-[0.58rem] leading-snug text-muted-foreground">{item.description}</p>
+                                <p className="text-[0.875rem] font-bold">{item.label}</p>
+                                <p className="text-[0.75rem] leading-snug text-muted-foreground">{item.description}</p>
                             </div>
                             <Toggle active={item.active} onToggle={() => toggle(item.id)} label={item.label} />
                         </li>
@@ -64,7 +64,7 @@ function PengaturanNotifikasi() {
                 {saved ? (
                     <p
                         role="status"
-                        className="mt-2 flex items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-[0.62rem] text-emerald-900"
+                        className="mt-2 flex items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-[0.8125rem] text-emerald-900"
                     >
                         <CheckCircle2 className="size-3.5 shrink-0" aria-hidden="true" />
                         Prototipe: preferensi tersimpan lokal dan belum dikirim ke server.

@@ -63,7 +63,7 @@ function GreetingCard() {
                             key={action.label}
                             asChild
                             variant="outline"
-                            className="h-auto justify-start gap-2 border-white/20 bg-white/10 px-3 py-2.5 text-left text-[0.7rem] font-bold text-white hover:bg-white/20 hover:text-white"
+                            className="h-auto justify-start gap-2 border-white/20 bg-white/10 px-3 py-2.5 text-left text-[0.875rem] font-bold text-white hover:bg-white/20 hover:text-white"
                         >
                             <Link href={action.href}>
                                 <action.icon className="size-4 shrink-0" aria-hidden="true" />
@@ -120,20 +120,20 @@ function TagihanCard() {
             <div className="flex items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Tagihan {tagihanSaatIni.periode}</p>
-                    <p className="text-[0.68rem] text-muted-foreground">Jatuh tempo {tagihanSaatIni.jatuhTempo}</p>
+                    <p className="text-[0.875rem] text-muted-foreground">Jatuh tempo {tagihanSaatIni.jatuhTempo}</p>
                 </div>
-                <Badge className="border-transparent bg-amber-100 text-[0.62rem] text-amber-800">Belum bayar</Badge>
+                <Badge className="border-transparent bg-amber-100 text-[0.8125rem] text-amber-800">Belum bayar</Badge>
             </div>
 
             <p className="mt-4 font-display text-2xl font-extrabold tracking-tight tabular-nums">
                 {formatRupiah(tagihanSaatIni.total)}
             </p>
             <Progress value={paidPercent} className="mt-2" tone="amber" />
-            <p className="mt-1.5 text-[0.65rem] text-muted-foreground">
+            <p className="mt-1.5 text-[0.8125rem] text-muted-foreground">
                 {formatRupiah(tagihanSaatIni.dibayar)} dari {formatRupiah(tagihanSaatIni.total)} terbayar
             </p>
 
-            <ul className="mt-3 space-y-1.5 border-t pt-3 text-[0.7rem]">
+            <ul className="mt-3 space-y-1.5 border-t pt-3 text-[0.875rem]">
                 {tagihanSaatIni.rincian.map((item) => (
                     <li key={item.label} className="flex items-center justify-between gap-2">
                         <span className="text-muted-foreground">{item.label}</span>
@@ -161,9 +161,9 @@ function KasCard() {
             <div className="flex items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Kas warga</p>
-                    <p className="text-[0.68rem] text-muted-foreground">Terbuka & bisa diaudit</p>
+                    <p className="text-[0.875rem] text-muted-foreground">Terbuka & bisa diaudit</p>
                 </div>
-                <Button asChild variant="ghost" size="sm" className="h-7 px-2 text-[0.65rem]">
+                <Button asChild variant="ghost" size="sm" className="h-7 px-2 text-[0.8125rem]">
                     <Link href="/warga/keuangan">
                         Rincian
                         <ChevronRight aria-hidden="true" />
@@ -173,13 +173,13 @@ function KasCard() {
 
             <div className="mt-3 grid grid-cols-2 gap-2">
                 <div className="rounded-xl border bg-background/60 p-3">
-                    <p className="text-[0.62rem] font-semibold text-muted-foreground">Saldo kas {rt.code}</p>
+                    <p className="text-[0.8125rem] font-semibold text-muted-foreground">Saldo kas {rt.code}</p>
                     <p className="mt-0.5 font-display text-base font-extrabold tabular-nums">
                         {formatCompactRupiah(rt.balance)}
                     </p>
                 </div>
                 <div className="rounded-xl border bg-background/60 p-3">
-                    <p className="text-[0.62rem] font-semibold text-muted-foreground">Saldo kas RW</p>
+                    <p className="text-[0.8125rem] font-semibold text-muted-foreground">Saldo kas RW</p>
                     <p className="mt-0.5 font-display text-base font-extrabold tabular-nums">
                         {formatCompactRupiah(kasSummary.rw.balance)}
                     </p>
@@ -187,25 +187,25 @@ function KasCard() {
             </div>
 
             <div className="mt-3">
-                <div className="flex items-center justify-between text-[0.68rem]">
+                <div className="flex items-center justify-between text-[0.875rem]">
                     <span className="font-semibold text-muted-foreground">Iuran lunas {rt.code}</span>
                     <span className="font-extrabold text-emerald-700">{paidPercent}%</span>
                 </div>
                 <Progress value={paidPercent} className="mt-1.5" tone="emerald" />
-                <p className="mt-1.5 text-[0.65rem] text-muted-foreground">
+                <p className="mt-1.5 text-[0.8125rem] text-muted-foreground">
                     {formatNumber(rt.paid)} dari {formatNumber(rt.total)} KK sudah membayar
                 </p>
             </div>
 
             <div className="mt-3 grid grid-cols-2 gap-2 border-t pt-3">
                 <div>
-                    <p className="text-[0.62rem] text-muted-foreground">Masuk Des</p>
+                    <p className="text-[0.8125rem] text-muted-foreground">Masuk Des</p>
                     <p className="text-xs font-bold text-emerald-700 tabular-nums">
                         {formatCompactRupiah(kasSummary.rw.inflow)}
                     </p>
                 </div>
                 <div>
-                    <p className="text-[0.62rem] text-muted-foreground">Keluar Des</p>
+                    <p className="text-[0.8125rem] text-muted-foreground">Keluar Des</p>
                     <p className="text-xs font-bold text-amber-700 tabular-nums">
                         {formatCompactRupiah(kasSummary.rw.outflow)}
                     </p>
@@ -221,9 +221,9 @@ function AgendaCard() {
             <div className="flex items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Agenda terdekat</p>
-                    <p className="text-[0.68rem] text-muted-foreground">RT & RW dalam satu kalender</p>
+                    <p className="text-[0.875rem] text-muted-foreground">RT & RW dalam satu kalender</p>
                 </div>
-                <Button asChild variant="ghost" size="sm" className="h-7 px-2 text-[0.65rem]">
+                <Button asChild variant="ghost" size="sm" className="h-7 px-2 text-[0.8125rem]">
                     <Link href="/warga/kegiatan">
                         Semua
                         <ArrowRight aria-hidden="true" />
@@ -236,19 +236,19 @@ function AgendaCard() {
                     <li key={event.id} className="flex gap-3 rounded-2xl border bg-background/60 p-2.5">
                         <div className="flex h-12 w-11 shrink-0 flex-col items-center justify-center rounded-xl bg-gradient-to-b from-brand to-teal-800 text-brand-foreground">
                             <span className="text-sm leading-none font-extrabold">{event.day}</span>
-                            <span className="text-[0.55rem] font-semibold tracking-wide uppercase">{event.month}</span>
+                            <span className="text-[0.75rem] font-semibold tracking-wide uppercase">{event.month}</span>
                         </div>
                         <div className="min-w-0 flex-1">
                             <div className="flex items-center gap-1.5">
-                                <Badge variant="secondary" className="text-[0.55rem]">
+                                <Badge variant="secondary" className="text-[0.75rem]">
                                     {event.scope}
                                 </Badge>
                                 {event.attending ? (
-                                    <span className="text-[0.58rem] font-bold text-emerald-700">✓ Hadir</span>
+                                    <span className="text-[0.75rem] font-bold text-emerald-700">✓ Hadir</span>
                                 ) : null}
                             </div>
-                            <p className="mt-0.5 truncate text-[0.72rem] font-bold">{event.title}</p>
-                            <p className="truncate text-[0.62rem] text-muted-foreground">{event.time}</p>
+                            <p className="mt-0.5 truncate text-[0.875rem] font-bold">{event.title}</p>
+                            <p className="truncate text-[0.8125rem] text-muted-foreground">{event.time}</p>
                         </div>
                     </li>
                 ))}
@@ -256,7 +256,7 @@ function AgendaCard() {
 
             <div className="mt-3 flex items-start gap-2 rounded-xl border border-amber-200 bg-amber-50 p-2.5">
                 <CalendarDays className="mt-0.5 size-3.5 shrink-0 text-amber-700" aria-hidden="true" />
-                <p className="text-[0.65rem] leading-relaxed text-amber-900">
+                <p className="text-[0.8125rem] leading-relaxed text-amber-900">
                     <span className="font-bold">Jadwal ronda Anda:</span> {ringkasanWarga.myRondaShift}
                 </p>
             </div>

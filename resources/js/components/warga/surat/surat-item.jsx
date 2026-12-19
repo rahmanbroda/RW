@@ -20,13 +20,13 @@ function SuratItem({ surat, defaultOpen = false }) {
                 </span>
                 <span className="min-w-0 flex-1">
                     <span className="flex flex-wrap items-center gap-1.5">
-                        <span className="text-[0.75rem] font-extrabold">{surat.title}</span>
+                        <span className="text-[0.875rem] font-extrabold">{surat.title}</span>
                         <StatusBadge status={surat.status} />
                     </span>
-                    <span className="mt-0.5 block truncate text-[0.62rem] text-muted-foreground">
+                    <span className="mt-0.5 block truncate text-[0.8125rem] text-muted-foreground">
                         {surat.id} · diajukan {surat.submitted}
                     </span>
-                    <span className="block truncate text-[0.62rem] text-muted-foreground">{surat.purpose}</span>
+                    <span className="block truncate text-[0.8125rem] text-muted-foreground">{surat.purpose}</span>
                 </span>
                 <ChevronDown
                     className={cn(
@@ -40,7 +40,7 @@ function SuratItem({ surat, defaultOpen = false }) {
             {open ? (
                 <div className="border-t bg-card px-3 py-3">
                     {surat.number ? (
-                        <p className="mb-2 font-mono text-[0.6rem] text-muted-foreground">No. {surat.number}</p>
+                        <p className="mb-2 font-mono text-[0.8125rem] text-muted-foreground">No. {surat.number}</p>
                     ) : null}
 
                     <ol>
@@ -68,15 +68,15 @@ function SuratItem({ surat, defaultOpen = false }) {
                                     <div className="-mt-0.5 min-w-0">
                                         <p
                                             className={cn(
-                                                'text-[0.68rem] font-bold',
+                                                'text-[0.875rem] font-bold',
                                                 step.done ? 'text-foreground' : 'text-muted-foreground',
                                             )}
                                         >
                                             {step.stage}
                                         </p>
-                                        <p className="text-[0.6rem] text-muted-foreground">{step.at}</p>
+                                        <p className="text-[0.8125rem] text-muted-foreground">{step.at}</p>
                                         {step.note ? (
-                                            <p className="text-[0.6rem] text-emerald-700">{step.note}</p>
+                                            <p className="text-[0.8125rem] text-emerald-700">{step.note}</p>
                                         ) : null}
                                     </div>
                                 </li>
@@ -86,11 +86,11 @@ function SuratItem({ surat, defaultOpen = false }) {
 
                     {surat.status === 'selesai' ? (
                         <div className="mt-2 flex flex-wrap gap-2 border-t pt-2.5">
-                            <Button size="sm" className="h-8 text-[0.65rem]">
+                            <Button size="sm" className="h-8 text-[0.8125rem]">
                                 <Download aria-hidden="true" />
                                 Unduh PDF
                             </Button>
-                            <Button size="sm" variant="outline" className="h-8 text-[0.65rem]">
+                            <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                                 <Printer aria-hidden="true" />
                                 Cetak surat
                             </Button>

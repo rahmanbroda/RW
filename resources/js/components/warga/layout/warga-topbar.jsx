@@ -34,7 +34,7 @@ function WargaTopbar({ title, subtitle, onOpenMenu }) {
                 <div className="min-w-0 flex-1">
                     <nav
                         aria-label="Breadcrumb"
-                        className="flex items-center gap-1 text-[0.68rem] font-semibold text-muted-foreground"
+                        className="flex items-center gap-1 text-[0.875rem] font-semibold text-muted-foreground"
                     >
                         <Link href="/warga" className="hover:text-foreground">
                             Portal Warga
@@ -43,7 +43,7 @@ function WargaTopbar({ title, subtitle, onOpenMenu }) {
                         <span className="truncate text-brand">{active?.label ?? title}</span>
                     </nav>
                     <h1 className="truncate text-base leading-tight font-extrabold sm:text-lg">{title}</h1>
-                    {subtitle ? <p className="truncate text-[0.68rem] text-muted-foreground">{subtitle}</p> : null}
+                    {subtitle ? <p className="truncate text-[0.875rem] text-muted-foreground">{subtitle}</p> : null}
                 </div>
 
                 <label className="relative hidden xl:block">
@@ -73,7 +73,7 @@ function WargaTopbar({ title, subtitle, onOpenMenu }) {
                     >
                         <Bell className="size-5" />
                         {unread > 0 ? (
-                            <span className="absolute top-1.5 right-1.5 grid size-4 place-items-center rounded-full bg-destructive text-[0.55rem] font-extrabold text-white">
+                            <span className="absolute top-1.5 right-1.5 grid size-4 place-items-center rounded-full bg-destructive text-[0.75rem] font-extrabold text-white">
                                 {unread}
                             </span>
                         ) : null}
@@ -87,7 +87,7 @@ function WargaTopbar({ title, subtitle, onOpenMenu }) {
                     </span>
                     <div className="hidden leading-tight md:block">
                         <p className="max-w-32 truncate text-xs font-extrabold">{warga.name}</p>
-                        <p className="text-[0.62rem] text-muted-foreground">{warga.rt} · Warga</p>
+                        <p className="text-[0.8125rem] text-muted-foreground">{warga.rt} · Warga</p>
                     </div>
                 </div>
             </div>
@@ -117,7 +117,7 @@ function NotificationPanel({ onClose }) {
                     <p className="text-xs font-extrabold">Notifikasi</p>
                     <button
                         type="button"
-                        className="text-[0.65rem] font-semibold text-brand hover:underline"
+                        className="text-[0.8125rem] font-semibold text-brand hover:underline"
                         onClick={onClose}
                     >
                         Tutup
@@ -130,7 +130,7 @@ function NotificationPanel({ onClose }) {
                         </li>
                     ))}
                 </ul>
-                <div className="border-t bg-muted/40 px-4 py-2.5 text-[0.65rem] text-muted-foreground">
+                <div className="border-t bg-muted/40 px-4 py-2.5 text-[0.8125rem] text-muted-foreground">
                     Ringkasan juga dikirim ke WhatsApp {warga.phone}.
                 </div>
             </div>

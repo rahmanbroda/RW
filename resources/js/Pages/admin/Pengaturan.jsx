@@ -29,7 +29,7 @@ function Pengaturan() {
                         <AkunPengurus />
                         <NotifikasiPanel />
                         <EksporPanel />
-                        <section className="rounded-3xl border border-dashed bg-muted/30 p-4 text-[0.6rem] leading-relaxed text-muted-foreground">
+                        <section className="rounded-3xl border border-dashed bg-muted/30 p-4 text-[0.8125rem] leading-relaxed text-muted-foreground">
                             Prototipe SIWARGA: seluruh pengaturan pada halaman ini bersifat ilustratif. Data contoh
                             tersimpan di <code className="font-mono">resources/js/data/admin/</code> dan belum
                             terhubung ke basis data. Wilayah RT-03 dipakai sebagai contoh isolasi data antar-RT.
@@ -50,13 +50,13 @@ function AkunPengurus() {
                     {adminPengurus.initials}
                 </span>
                 <div className="min-w-0">
-                    <p className="truncate text-[0.78rem] font-extrabold">{adminPengurus.name}</p>
-                    <p className="truncate text-[0.6rem] text-muted-foreground">
+                    <p className="truncate text-[0.875rem] font-extrabold">{adminPengurus.name}</p>
+                    <p className="truncate text-[0.8125rem] text-muted-foreground">
                         {adminPengurus.role} {adminPengurus.rt} · {adminPengurus.email}
                     </p>
                 </div>
             </div>
-            <ul className="mt-3 space-y-1 text-[0.62rem]">
+            <ul className="mt-3 space-y-1 text-[0.8125rem]">
                 <li className="flex items-center justify-between gap-2">
                     <span className="text-muted-foreground">Login terakhir</span>
                     <span className="font-semibold">{adminPengurus.lastLogin}</span>
@@ -71,10 +71,10 @@ function AkunPengurus() {
                 </li>
             </ul>
             <div className="mt-3 grid gap-1.5 sm:grid-cols-2">
-                <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                     Ubah kata sandi
                 </Button>
-                <Button size="sm" variant="ghost" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="ghost" className="h-8 text-[0.8125rem]">
                     Kelola sesi perangkat
                 </Button>
             </div>
@@ -86,15 +86,15 @@ function EksporPanel() {
     return (
         <SectionCard title="Ekspor & pencadangan" description="Persyaratan laporan fisik ke kelurahan">
             <div className="grid gap-1.5">
-                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.8125rem]">
                     <FileSpreadsheet aria-hidden="true" />
                     Ekspor kependudukan (Excel)
                 </Button>
-                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.8125rem]">
                     <Database aria-hidden="true" />
                     Ekspor rekap bansos (Excel)
                 </Button>
-                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.8125rem]">
                     <FileSpreadsheet aria-hidden="true" />
                     Laporan keuangan (PDF)
                 </Button>

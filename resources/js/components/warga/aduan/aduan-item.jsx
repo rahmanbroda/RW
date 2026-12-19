@@ -8,8 +8,8 @@ function AduanItem({ item }) {
         <li className="rounded-2xl border bg-background/60 p-3.5">
             <div className="flex items-start justify-between gap-2">
                 <div className="min-w-0">
-                    <p className="text-[0.75rem] font-extrabold leading-snug">{item.title}</p>
-                    <p className="mt-0.5 flex items-center gap-1 text-[0.62rem] text-muted-foreground">
+                    <p className="text-[0.875rem] font-extrabold leading-snug">{item.title}</p>
+                    <p className="mt-0.5 flex items-center gap-1 text-[0.8125rem] text-muted-foreground">
                         <MapPin className="size-3 shrink-0" aria-hidden="true" />
                         <span className="truncate">{item.location}</span>
                     </p>
@@ -17,16 +17,16 @@ function AduanItem({ item }) {
                 <StatusBadge status={item.status} />
             </div>
 
-            <p className="mt-1.5 text-[0.65rem] leading-relaxed text-muted-foreground">{item.description}</p>
+            <p className="mt-1.5 text-[0.8125rem] leading-relaxed text-muted-foreground">{item.description}</p>
 
-            <div className="mt-2 flex flex-wrap gap-1.5 text-[0.55rem]">
-                <Badge variant="secondary" className="text-[0.55rem]">
+            <div className="mt-2 flex flex-wrap gap-1.5 text-[0.75rem]">
+                <Badge variant="secondary" className="text-[0.75rem]">
                     {item.category}
                 </Badge>
-                <Badge variant="secondary" className="text-[0.55rem]">
+                <Badge variant="secondary" className="text-[0.75rem]">
                     {item.id}
                 </Badge>
-                <Badge variant="secondary" className="text-[0.55rem]">
+                <Badge variant="secondary" className="text-[0.75rem]">
                     {item.scope}
                 </Badge>
                 <span className="ml-auto text-muted-foreground">Diperbarui {item.updatedAt}</span>
@@ -57,20 +57,20 @@ function AduanItem({ item }) {
                             <div className="-mt-0.5">
                                 <p
                                     className={cn(
-                                        'text-[0.65rem] font-bold',
+                                        'text-[0.8125rem] font-bold',
                                         step.done ? 'text-foreground' : 'text-muted-foreground',
                                     )}
                                 >
                                     {step.label}
                                 </p>
-                                <p className="text-[0.58rem] text-muted-foreground">{step.at}</p>
+                                <p className="text-[0.75rem] text-muted-foreground">{step.at}</p>
                             </div>
                         </li>
                     );
                 })}
             </ol>
 
-            <p className="mt-1 rounded-lg bg-muted/60 px-2 py-1 text-[0.58rem] text-muted-foreground">
+            <p className="mt-1 rounded-lg bg-muted/60 px-2 py-1 text-[0.75rem] text-muted-foreground">
                 Penanggung jawab: {item.handler}
             </p>
         </li>

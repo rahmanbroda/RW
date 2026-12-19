@@ -21,7 +21,7 @@ function AdminMobileNav() {
                                 href={item.href}
                                 aria-current={active ? 'page' : undefined}
                                 className={cn(
-                                    'flex flex-col items-center gap-0.5 px-1 py-2 text-[0.6rem] font-bold transition-colors',
+                                    'flex flex-col items-center gap-0.5 px-1 py-2 text-[0.8125rem] font-bold transition-colors',
                                     active ? 'text-brand' : 'text-muted-foreground',
                                 )}
                             >

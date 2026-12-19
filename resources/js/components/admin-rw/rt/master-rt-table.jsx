@@ -39,11 +39,11 @@ function MasterRtTable({ selected, onSelect }) {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Master data RT</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         {masterRtRingkas.layananAktif} dari {masterRtRingkas.totalRt} RT dengan layanan aktif
                     </p>
                 </div>
-                <Button size="sm" className="h-8 text-[0.62rem]">
+                <Button size="sm" className="h-8 text-[0.8125rem]">
                     <Plus aria-hidden="true" />
                     Tambah RT
                 </Button>
@@ -70,7 +70,7 @@ function MasterRtTable({ selected, onSelect }) {
                             key={item.id}
                             size="sm"
                             variant={filter === item.id ? 'default' : 'outline'}
-                            className="h-8 px-2.5 text-[0.62rem]"
+                            className="h-8 px-2.5 text-[0.8125rem]"
                             onClick={() => setFilter(item.id)}
                         >
                             {item.label}
@@ -83,7 +83,7 @@ function MasterRtTable({ selected, onSelect }) {
                 <div className="mt-3 -mx-1 overflow-x-auto">
                     <table className="w-full min-w-[40rem] border-separate border-spacing-y-1 px-1 text-left">
                         <thead>
-                            <tr className="text-[0.56rem] font-bold tracking-wide text-muted-foreground uppercase">
+                            <tr className="text-[0.75rem] font-bold tracking-wide text-muted-foreground uppercase">
                                 <th className="px-2 pb-1">RT &amp; Ketua</th>
                                 <th className="px-2 pb-1">KK / Jiwa</th>
                                 <th className="px-2 pb-1">Iuran</th>
@@ -103,14 +103,14 @@ function MasterRtTable({ selected, onSelect }) {
                                     )}
                                 >
                                     <td className="rounded-l-xl px-2 py-2">
-                                        <p className="text-[0.72rem] font-bold">{rt.code}</p>
-                                        <p className="truncate text-[0.58rem] text-muted-foreground">{rt.head}</p>
+                                        <p className="text-[0.875rem] font-bold">{rt.code}</p>
+                                        <p className="truncate text-[0.75rem] text-muted-foreground">{rt.head}</p>
                                     </td>
-                                    <td className="px-2 py-2 text-[0.65rem] font-semibold tabular-nums">
+                                    <td className="px-2 py-2 text-[0.8125rem] font-semibold tabular-nums">
                                         {rt.families} / {rt.households}
                                     </td>
-                                    <td className="px-2 py-2 text-[0.62rem] tabular-nums">{rt.iuranCollection}%</td>
-                                    <td className="px-2 py-2 text-[0.62rem] tabular-nums">{rt.bansosUsulan} usulan</td>
+                                    <td className="px-2 py-2 text-[0.8125rem] tabular-nums">{rt.iuranCollection}%</td>
+                                    <td className="px-2 py-2 text-[0.8125rem] tabular-nums">{rt.bansosUsulan} usulan</td>
                                     <td className="px-2 py-2">
                                         <RwStatusPill status={rt.setoran} />
                                     </td>

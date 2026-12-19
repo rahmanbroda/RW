@@ -42,7 +42,7 @@ function LevelLabel({ children }) {
     return (
         <div className="mb-3 flex items-center gap-2">
             <span className="h-px flex-1 bg-border" />
-            <span className="rounded-full border bg-card px-3 py-1 text-[0.65rem] font-bold tracking-wide text-muted-foreground uppercase">
+            <span className="rounded-full border bg-card px-3 py-1 text-[0.8125rem] font-bold tracking-wide text-muted-foreground uppercase">
                 {children}
             </span>
             <span className="h-px flex-1 bg-border" />
@@ -78,7 +78,7 @@ function RwLevel() {
                             }
                         />
                         <div className="min-w-0">
-                            <p className="text-[0.68rem] font-bold tracking-wide text-brand uppercase">
+                            <p className="text-[0.875rem] font-bold tracking-wide text-brand uppercase">
                                 {officer.role}
                             </p>
                             <p className="truncate text-sm font-extrabold">{officer.name}</p>
@@ -110,7 +110,7 @@ function RtLevel() {
                             <Building2 className="size-5" />
                         </span>
                         <div>
-                            <p className="text-[0.68rem] font-bold tracking-wide text-sky-700 uppercase">
+                            <p className="text-[0.875rem] font-bold tracking-wide text-sky-700 uppercase">
                                 {role} RT
                             </p>
                             <p className="text-sm font-extrabold">Di setiap RT 01 – 08</p>
@@ -120,7 +120,7 @@ function RtLevel() {
             </div>
             <div className="mt-3 flex flex-wrap gap-1.5">
                 {rtList.map((rt) => (
-                    <Badge key={rt.code} variant="secondary" className="text-[0.65rem]">
+                    <Badge key={rt.code} variant="secondary" className="text-[0.8125rem]">
                         {rt.name}
                     </Badge>
                 ))}
@@ -147,14 +147,14 @@ function SectionsLevel() {
                             </span>
                             <div className="min-w-0">
                                 <p className="text-xs leading-snug font-extrabold">{section.name}</p>
-                                <p className="mt-0.5 text-[0.68rem] text-muted-foreground">
+                                <p className="mt-0.5 text-[0.875rem] text-muted-foreground">
                                     Koordinator: {section.coordinator}
                                 </p>
                             </div>
                         </div>
                     );
                 })}
-                <div className="flex items-center justify-center rounded-2xl border border-dashed p-3.5 text-center text-[0.68rem] text-muted-foreground">
+                <div className="flex items-center justify-center rounded-2xl border border-dashed p-3.5 text-center text-[0.875rem] text-muted-foreground">
                     Seksi lain dibentuk melalui musyawarah warga
                 </div>
             </div>

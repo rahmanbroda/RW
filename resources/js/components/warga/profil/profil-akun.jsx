@@ -12,10 +12,10 @@ function ProfilAkun() {
                 </span>
                 <div className="min-w-0">
                     <p className="truncate text-sm font-extrabold">{warga.name}</p>
-                    <p className="text-[0.65rem] text-muted-foreground">
+                    <p className="text-[0.8125rem] text-muted-foreground">
                         {warga.role} · {warga.rt}
                     </p>
-                    <Badge className="mt-1 border-transparent bg-emerald-100 text-[0.55rem] text-emerald-700">
+                    <Badge className="mt-1 border-transparent bg-emerald-100 text-[0.75rem] text-emerald-700">
                         <BadgeCheck className="size-2.5" aria-hidden="true" />
                         Terverifikasi Ketua {warga.rt}
                     </Badge>
@@ -36,7 +36,7 @@ function ProfilAkun() {
                 ].map((item) => (
                     <div
                         key={item.label}
-                        className="flex items-start justify-between gap-2 rounded-lg border bg-background/60 px-2.5 py-1.5 text-[0.65rem]"
+                        className="flex items-start justify-between gap-2 rounded-lg border bg-background/60 px-2.5 py-1.5 text-[0.8125rem]"
                     >
                         <dt className="shrink-0 text-muted-foreground">{item.label}</dt>
                         <dd className="text-right font-bold">{item.value}</dd>
@@ -44,7 +44,7 @@ function ProfilAkun() {
                 ))}
             </dl>
 
-            <div className="mt-3 rounded-xl bg-brand-soft/60 p-3 text-[0.62rem] leading-relaxed text-brand">
+            <div className="mt-3 rounded-xl bg-brand-soft/60 p-3 text-[0.8125rem] leading-relaxed text-brand">
                 <p className="flex items-center gap-1.5 font-extrabold">
                     <MapPin className="size-3" aria-hidden="true" />
                     {warga.address}
@@ -54,7 +54,7 @@ function ProfilAkun() {
                 </p>
             </div>
 
-            <p className="mt-3 flex items-center gap-1.5 text-[0.6rem] text-muted-foreground">
+            <p className="mt-3 flex items-center gap-1.5 text-[0.8125rem] text-muted-foreground">
                 <Phone className="size-3" aria-hidden="true" />
                 Akun aktif sejak {warga.joined}
             </p>

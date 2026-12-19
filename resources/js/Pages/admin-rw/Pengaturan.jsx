@@ -37,7 +37,7 @@ function Pengaturan() {
                         <AkunPengurus />
                         <NotifikasiRw preferensi={preferensi} onToggle={toggle} />
                         <EksporPanel />
-                        <section className="rounded-3xl border border-dashed bg-muted/30 p-4 text-[0.6rem] leading-relaxed text-muted-foreground">
+                        <section className="rounded-3xl border border-dashed bg-muted/30 p-4 text-[0.8125rem] leading-relaxed text-muted-foreground">
                             Prototipe SIWARGA: seluruh pengaturan pada halaman ini bersifat ilustratif. Data contoh
                             tersimpan di <code className="font-mono">resources/js/data/admin-rw/</code> dan belum
                             terhubung ke basis data.
@@ -58,13 +58,13 @@ function AkunPengurus() {
                     {adminRwPengurus.initials}
                 </span>
                 <div className="min-w-0">
-                    <p className="truncate text-[0.78rem] font-extrabold">{adminRwPengurus.name}</p>
-                    <p className="truncate text-[0.6rem] text-muted-foreground">
+                    <p className="truncate text-[0.875rem] font-extrabold">{adminRwPengurus.name}</p>
+                    <p className="truncate text-[0.8125rem] text-muted-foreground">
                         {adminRwPengurus.role} · {adminRwPengurus.email}
                     </p>
                 </div>
             </div>
-            <ul className="mt-3 space-y-1 text-[0.62rem]">
+            <ul className="mt-3 space-y-1 text-[0.8125rem]">
                 <li className="flex items-center justify-between gap-2">
                     <span className="text-muted-foreground">Login terakhir</span>
                     <span className="font-semibold">{adminRwPengurus.lastLogin}</span>
@@ -79,10 +79,10 @@ function AkunPengurus() {
                 </li>
             </ul>
             <div className="mt-3 grid gap-1.5 sm:grid-cols-2">
-                <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                     Ubah kata sandi
                 </Button>
-                <Button size="sm" variant="ghost" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="ghost" className="h-8 text-[0.8125rem]">
                     Kelola sesi perangkat
                 </Button>
             </div>
@@ -100,15 +100,15 @@ function NotifikasiRw({ preferensi, onToggle }) {
                         className="flex items-start justify-between gap-2 rounded-xl border bg-background/60 px-2.5 py-2"
                     >
                         <div className="min-w-0">
-                            <p className="text-[0.66rem] font-bold">{item.label}</p>
-                            <p className="text-[0.58rem] text-muted-foreground">{item.description}</p>
+                            <p className="text-[0.8125rem] font-bold">{item.label}</p>
+                            <p className="text-[0.75rem] text-muted-foreground">{item.description}</p>
                         </div>
                         <Toggle active={item.active} label={item.label} onToggle={() => onToggle(item.id)} />
                     </li>
                 ))}
             </ul>
 
-            <Button size="sm" className="mt-3 h-8 w-full text-[0.62rem]">
+            <Button size="sm" className="mt-3 h-8 w-full text-[0.8125rem]">
                 <Save aria-hidden="true" />
                 Simpan pengaturan
             </Button>
@@ -120,15 +120,15 @@ function EksporPanel() {
     return (
         <SectionCard title="Ekspor & pencadangan" description="Laporan fisik ke Kelurahan Sukamaju">
             <div className="grid gap-1.5">
-                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.8125rem]">
                     <FileSpreadsheet aria-hidden="true" />
                     Demografi multi-RT (Excel)
                 </Button>
-                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.8125rem]">
                     <Database aria-hidden="true" />
                     Rekap bansos konsolidasi (Excel)
                 </Button>
-                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 justify-start text-[0.8125rem]">
                     <FileSpreadsheet aria-hidden="true" />
                     Laporan kas RW (PDF)
                 </Button>

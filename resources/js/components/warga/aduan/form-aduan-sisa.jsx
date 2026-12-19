@@ -5,7 +5,7 @@ function FormAduanSisa({ uraian, setUraian, foto, setFoto, valid, terkirim }) {
     return (
         <>
             <div className="space-y-1">
-                <label htmlFor="aduan-uraian" className="text-[0.65rem] font-bold text-foreground/80">
+                <label htmlFor="aduan-uraian" className="text-[0.8125rem] font-bold text-foreground/80">
                     Uraian
                 </label>
                 <textarea
@@ -18,7 +18,7 @@ function FormAduanSisa({ uraian, setUraian, foto, setFoto, valid, terkirim }) {
                 />
             </div>
 
-            <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-dashed bg-background/60 px-3 py-2.5 text-[0.65rem] text-muted-foreground">
+            <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-dashed bg-background/60 px-3 py-2.5 text-[0.8125rem] text-muted-foreground">
                 <Camera className="size-3.5 shrink-0 text-brand" aria-hidden="true" />
                 {foto ?? 'Lampirkan foto kondisi (opsional)'}
                 <input
@@ -37,7 +37,7 @@ function FormAduanSisa({ uraian, setUraian, foto, setFoto, valid, terkirim }) {
             {terkirim ? (
                 <p
                     role="status"
-                    className="flex items-start gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-[0.65rem] leading-relaxed text-emerald-900"
+                    className="flex items-start gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-[0.8125rem] leading-relaxed text-emerald-900"
                 >
                     <CheckCircle2 className="mt-0.5 size-3.5 shrink-0" aria-hidden="true" />
                     Prototipe: laporan tercatat lokal. Sistem nyata menerbitkan nomor AD dan meneruskan ke pengurus

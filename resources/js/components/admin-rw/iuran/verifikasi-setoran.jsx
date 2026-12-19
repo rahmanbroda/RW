@@ -54,11 +54,11 @@ function VerifikasiSetoran() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Setoran iuran kolektif</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Iuran terpadu ditagihkan per KK, disetor kolektif oleh kas RT
                     </p>
                 </div>
-                <Badge variant="secondary" className="text-[0.6rem]">
+                <Badge variant="secondary" className="text-[0.8125rem]">
                     {rows.filter((rt) => rt.status !== 'lunas').length} RT belum lunas
                 </Badge>
             </div>
@@ -69,7 +69,7 @@ function VerifikasiSetoran() {
                         key={item.id}
                         size="sm"
                         variant={filter === item.id ? 'default' : 'outline'}
-                        className="h-7 px-2.5 text-[0.62rem]"
+                        className="h-7 px-2.5 text-[0.8125rem]"
                         onClick={() => setFilter(item.id)}
                     >
                         {item.label}
@@ -83,9 +83,9 @@ function VerifikasiSetoran() {
                         <li key={rt.rt} className="py-2.5">
                             <div className="flex flex-wrap items-center gap-2">
                                 <RtTag>{rt.rt}</RtTag>
-                                <span className="text-[0.6rem] text-muted-foreground">{rt.kk} KK</span>
+                                <span className="text-[0.8125rem] text-muted-foreground">{rt.kk} KK</span>
                                 <RwStatusPill status={rt.status} />
-                                <span className="ml-auto text-[0.68rem] font-extrabold tabular-nums">
+                                <span className="ml-auto text-[0.875rem] font-extrabold tabular-nums">
                                     {formatRupiah(rt.dibayar)}
                                     <span className="font-normal text-muted-foreground">
                                         {' '}
@@ -107,20 +107,20 @@ function VerifikasiSetoran() {
                                 />
                             </div>
                             <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-                                <span className="text-[0.58rem] text-muted-foreground">
+                                <span className="text-[0.75rem] text-muted-foreground">
                                     {rt.bukti ? `${rt.bukti} · ${rt.tanggal}` : 'Belum ada bukti setor'}
                                 </span>
                                 {rt.status !== 'lunas' ? (
                                     <>
                                         <Button
                                             size="sm"
-                                            className="ml-auto h-6 px-2 text-[0.56rem]"
+                                            className="ml-auto h-6 px-2 text-[0.75rem]"
                                             onClick={() => terima(rt.rt)}
                                         >
                                             <Check aria-hidden="true" />
                                             Verifikasi setoran
                                         </Button>
-                                        <Button asChild size="sm" variant="outline" className="h-6 px-2 text-[0.56rem]">
+                                        <Button asChild size="sm" variant="outline" className="h-6 px-2 text-[0.75rem]">
                                             <a
                                                 href={`https://wa.me/6281320001102?text=${encodeURIComponent(
                                                     `Pengingat setoran iuran terpadu RW Desember 2026 untuk ${rt.rt}. Mohon diselesaikan sebelum 10 Desember. Terima kasih.`,
@@ -138,15 +138,20 @@ function VerifikasiSetoran() {
                                         <Button
                                             size="sm"
                                             variant="ghost"
-                                            className="ml-auto h-6 px-2 text-[0.56rem]"
+                                            className="ml-auto h-6 px-2 text-[0.75rem]"
                                             onClick={() => batalkan(rt.rt)}
                                         >
                                             <X aria-hidden="true" />
                                             Batalkan
                                         </Button>
-                                        <Button size="sm" variant="ghost" className="h-6 px-2 text-[0.56rem]">
+                                        <Button
+                                            size="sm"
+                                            variant="ghost"
+                                            className="h-6 px-2 text-[0.75rem]"
+                                            title="Kuitansi digital tersedia pada Fase 2"
+                                        >
                                             <ReceiptText aria-hidden="true" />
-                                            Kuitansi
+                                            Kuitansi (Fase 2)
                                         </Button>
                                     </>
                                 )}

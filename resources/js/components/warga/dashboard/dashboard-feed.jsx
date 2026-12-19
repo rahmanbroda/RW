@@ -19,11 +19,11 @@ function SuratProgressWidget() {
             <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">
                     <p className="text-sm font-extrabold">Progres surat pengantar</p>
-                    <p className="truncate text-[0.68rem] text-muted-foreground">
+                    <p className="truncate text-[0.875rem] text-muted-foreground">
                         {active.id} · {active.title}
                     </p>
                 </div>
-                <Button asChild variant="ghost" size="sm" className="h-7 shrink-0 px-2 text-[0.65rem]">
+                <Button asChild variant="ghost" size="sm" className="h-7 shrink-0 px-2 text-[0.8125rem]">
                     <Link href="/warga/surat">
                         Detail
                         <ChevronRight aria-hidden="true" />
@@ -56,15 +56,15 @@ function SuratProgressWidget() {
                             <div className="-mt-1 min-w-0">
                                 <p
                                     className={cn(
-                                        'text-[0.72rem] leading-snug font-bold',
+                                        'text-[0.875rem] leading-snug font-bold',
                                         step.done ? 'text-foreground' : 'text-muted-foreground',
                                     )}
                                 >
                                     {step.stage}
                                 </p>
-                                <p className="text-[0.62rem] text-muted-foreground">{step.at}</p>
+                                <p className="text-[0.8125rem] text-muted-foreground">{step.at}</p>
                                 {step.note ? (
-                                    <p className="mt-0.5 text-[0.62rem] text-emerald-700">{step.note}</p>
+                                    <p className="mt-0.5 text-[0.8125rem] text-emerald-700">{step.note}</p>
                                 ) : null}
                             </div>
                         </li>
@@ -72,7 +72,7 @@ function SuratProgressWidget() {
                 })}
             </ol>
 
-            <div className="mt-3 rounded-xl bg-brand-soft/60 px-3 py-2 text-[0.65rem] font-semibold text-brand">
+            <div className="mt-3 rounded-xl bg-brand-soft/60 px-3 py-2 text-[0.8125rem] font-semibold text-brand">
                 Nomor surat terbit setelah pengesahan RW
             </div>
         </section>
@@ -85,9 +85,9 @@ function PengumumanWidget() {
             <div className="flex items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Pengumuman terbaru</p>
-                    <p className="text-[0.68rem] text-muted-foreground">Dari RW dan RT Anda</p>
+                    <p className="text-[0.875rem] text-muted-foreground">Dari RW dan RT Anda</p>
                 </div>
-                <Button asChild variant="ghost" size="sm" className="h-7 px-2 text-[0.65rem]">
+                <Button asChild variant="ghost" size="sm" className="h-7 px-2 text-[0.8125rem]">
                     <Link href="/warga/pengumuman">
                         Semua
                         <ArrowRight aria-hidden="true" />
@@ -102,17 +102,17 @@ function PengumumanWidget() {
                     return (
                         <li key={item.id} className="rounded-2xl border bg-background/60 p-3">
                             <div className="flex flex-wrap items-center gap-1.5">
-                                <Badge className={cn('border-transparent text-[0.55rem]', style.badge)}>
+                                <Badge className={cn('border-transparent text-[0.75rem]', style.badge)}>
                                     {style.label}
                                 </Badge>
-                                <span className="text-[0.6rem] font-semibold text-muted-foreground">{item.scope}</span>
-                                <span className="flex items-center gap-1 text-[0.6rem] text-muted-foreground">
+                                <span className="text-[0.8125rem] font-semibold text-muted-foreground">{item.scope}</span>
+                                <span className="flex items-center gap-1 text-[0.8125rem] text-muted-foreground">
                                     <Clock className="size-2.5" aria-hidden="true" />
                                     {item.time}
                                 </span>
                             </div>
-                            <p className="mt-1 text-[0.72rem] leading-snug font-bold">{item.title}</p>
-                            <p className="mt-0.5 line-clamp-2 text-[0.62rem] leading-relaxed text-muted-foreground">
+                            <p className="mt-1 text-[0.875rem] leading-snug font-bold">{item.title}</p>
+                            <p className="mt-0.5 line-clamp-2 text-[0.8125rem] leading-relaxed text-muted-foreground">
                                 {item.body}
                             </p>
                         </li>
@@ -129,9 +129,9 @@ function AduanWidget() {
             <div className="flex items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Aduan & laporan lingkungan</p>
-                    <p className="text-[0.68rem] text-muted-foreground">Status laporan yang Anda kirim</p>
+                    <p className="text-[0.875rem] text-muted-foreground">Status laporan yang Anda kirim</p>
                 </div>
-                <Button asChild variant="outline" size="sm" className="h-8 text-[0.65rem]">
+                <Button asChild variant="outline" size="sm" className="h-8 text-[0.8125rem]">
                     <Link href="/warga/aduan">
                         <Megaphone aria-hidden="true" />
                         Buat aduan
@@ -143,14 +143,14 @@ function AduanWidget() {
                 {aduanList.map((item) => (
                     <li key={item.id} className="flex flex-wrap items-center gap-2 py-2.5">
                         <div className="min-w-0 flex-1">
-                            <p className="truncate text-[0.72rem] font-bold">{item.title}</p>
-                            <p className="truncate text-[0.62rem] text-muted-foreground">
+                            <p className="truncate text-[0.875rem] font-bold">{item.title}</p>
+                            <p className="truncate text-[0.8125rem] text-muted-foreground">
                                 {item.id} · {item.location}
                             </p>
                         </div>
                         <Badge
                             className={cn(
-                                'border-transparent text-[0.55rem]',
+                                'border-transparent text-[0.75rem]',
                                 item.status === 'selesai'
                                     ? 'bg-emerald-100 text-emerald-700'
                                     : 'bg-sky-100 text-sky-700',
@@ -158,7 +158,7 @@ function AduanWidget() {
                         >
                             {item.status === 'selesai' ? 'Selesai' : 'Diproses'}
                         </Badge>
-                        <span className="text-[0.6rem] text-muted-foreground">{item.updatedAt}</span>
+                        <span className="text-[0.8125rem] text-muted-foreground">{item.updatedAt}</span>
                     </li>
                 ))}
             </ul>

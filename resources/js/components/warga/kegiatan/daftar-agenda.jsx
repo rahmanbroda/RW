@@ -32,9 +32,9 @@ function DaftarAgenda() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Kalender kegiatan</p>
-                    <p className="text-[0.68rem] text-muted-foreground">Agenda RT dan RW dalam satu tampilan</p>
+                    <p className="text-[0.875rem] text-muted-foreground">Agenda RT dan RW dalam satu tampilan</p>
                 </div>
-                <Badge variant="secondary" className="text-[0.62rem]">
+                <Badge variant="secondary" className="text-[0.8125rem]">
                     {items.filter((item) => item.attending).length} dikonfirmasi
                 </Badge>
             </div>
@@ -45,24 +45,24 @@ function DaftarAgenda() {
                         <div className="flex gap-3">
                             <div className="flex h-14 w-12 shrink-0 flex-col items-center justify-center rounded-xl bg-gradient-to-b from-brand to-teal-800 text-brand-foreground">
                                 <span className="text-base leading-none font-extrabold">{event.day}</span>
-                                <span className="text-[0.55rem] font-semibold tracking-wide uppercase">
+                                <span className="text-[0.75rem] font-semibold tracking-wide uppercase">
                                     {event.month}
                                 </span>
                             </div>
                             <div className="min-w-0 flex-1">
                                 <div className="flex flex-wrap items-center gap-1.5">
-                                    <Badge className={cn('border-transparent text-[0.55rem]', scopeTone[event.scope])}>
+                                    <Badge className={cn('border-transparent text-[0.75rem]', scopeTone[event.scope])}>
                                         {event.scope}
                                     </Badge>
-                                    <Badge variant="secondary" className={cn('text-[0.55rem]', categoryTone[event.category])}>
+                                    <Badge variant="secondary" className={cn('text-[0.75rem]', categoryTone[event.category])}>
                                         {event.category}
                                     </Badge>
                                     {event.reminder ? (
-                                        <span className="text-[0.55rem] font-bold text-amber-700">{event.reminder}</span>
+                                        <span className="text-[0.75rem] font-bold text-amber-700">{event.reminder}</span>
                                     ) : null}
                                 </div>
-                                <p className="mt-1 text-[0.78rem] font-extrabold">{event.title}</p>
-                                <div className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-[0.62rem] text-muted-foreground">
+                                <p className="mt-1 text-[0.875rem] font-extrabold">{event.title}</p>
+                                <div className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-[0.8125rem] text-muted-foreground">
                                     <span className="flex items-center gap-1">
                                         <Clock className="size-3" aria-hidden="true" />
                                         {event.time}
@@ -73,7 +73,7 @@ function DaftarAgenda() {
                                     </span>
                                 </div>
                                 <div className="mt-2 flex flex-wrap items-center gap-2">
-                                    <span className="text-[0.6rem] font-semibold text-muted-foreground">
+                                    <span className="text-[0.8125rem] font-semibold text-muted-foreground">
                                         {event.rsvp}/{event.capacity} konfirmasi
                                     </span>
                                     <div className="h-1 w-20 overflow-hidden rounded-full bg-muted">
@@ -85,7 +85,7 @@ function DaftarAgenda() {
                                     <Button
                                         size="sm"
                                         variant={event.attending ? 'default' : 'outline'}
-                                        className="ml-auto h-7 px-3 text-[0.62rem]"
+                                        className="ml-auto h-7 px-3 text-[0.8125rem]"
                                         onClick={() => toggle(event.id)}
                                         aria-pressed={Boolean(event.attending)}
                                     >

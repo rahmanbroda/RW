@@ -31,7 +31,7 @@ function AdminStatusPill({ status, className }) {
     const config = pillConfig[status] ?? { label: status, className: 'bg-muted text-muted-foreground' };
 
     return (
-        <Badge className={cn('border-transparent text-[0.6rem] font-bold', config.className, className)}>
+        <Badge className={cn('border-transparent text-[0.8125rem] font-bold', config.className, className)}>
             {config.label}
         </Badge>
     );
@@ -47,7 +47,7 @@ function UrgencyPill({ urgency, className }) {
     const config = urgencyConfig[urgency] ?? urgencyConfig.umum;
 
     return (
-        <Badge className={cn('border-transparent text-[0.6rem] font-bold', config.className, className)}>
+        <Badge className={cn('border-transparent text-[0.8125rem] font-bold', config.className, className)}>
             {config.label}
         </Badge>
     );
@@ -59,7 +59,7 @@ function SectionCard({ title, description, action, children, className, bodyClas
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div className="min-w-0">
                     <p className="text-sm font-extrabold">{title}</p>
-                    {description ? <p className="text-[0.68rem] text-muted-foreground">{description}</p> : null}
+                    {description ? <p className="text-[0.875rem] text-muted-foreground">{description}</p> : null}
                 </div>
                 {action ? <div className="flex shrink-0 flex-wrap gap-1.5">{action}</div> : null}
             </div>
@@ -77,7 +77,7 @@ function InfoNote({ children, tone = 'sky', className }) {
     };
 
     return (
-        <div className={cn('rounded-xl border p-2.5 text-[0.63rem] leading-relaxed', tones[tone], className)}>
+        <div className={cn('rounded-xl border p-2.5 text-[0.8125rem] leading-relaxed', tones[tone], className)}>
             {children}
         </div>
     );
@@ -87,8 +87,8 @@ function EmptyState({ icon: Icon, title, description }) {
     return (
         <div className="grid place-items-center rounded-2xl border border-dashed bg-background/60 px-4 py-8 text-center">
             {Icon ? <Icon className="size-6 text-muted-foreground" aria-hidden="true" /> : null}
-            <p className="mt-2 text-[0.75rem] font-extrabold">{title}</p>
-            {description ? <p className="mt-0.5 max-w-xs text-[0.65rem] text-muted-foreground">{description}</p> : null}
+            <p className="mt-2 text-[0.875rem] font-extrabold">{title}</p>
+            {description ? <p className="mt-0.5 max-w-xs text-[0.8125rem] text-muted-foreground">{description}</p> : null}
         </div>
     );
 }
@@ -120,13 +120,13 @@ function Timeline({ steps, className }) {
                         <div className="-mt-1 min-w-0">
                             <p
                                 className={cn(
-                                    'text-[0.7rem] leading-snug font-bold',
+                                    'text-[0.875rem] leading-snug font-bold',
                                     step.done ? 'text-foreground' : 'text-muted-foreground',
                                 )}
                             >
                                 {step.label}
                             </p>
-                            <p className="text-[0.6rem] text-muted-foreground">{step.at}</p>
+                            <p className="text-[0.8125rem] text-muted-foreground">{step.at}</p>
                         </div>
                     </li>
                 );
@@ -140,7 +140,7 @@ function BarMeter({ label, value, max, hint, tone = 'bg-teal-600' }) {
 
     return (
         <li>
-            <div className="flex items-center justify-between gap-2 text-[0.68rem]">
+            <div className="flex items-center justify-between gap-2 text-[0.875rem]">
                 <span className="truncate font-semibold text-foreground/80">{label}</span>
                 <span className="shrink-0 font-extrabold tabular-nums">{hint ?? value}</span>
             </div>

@@ -8,11 +8,11 @@ function StatusUsulan() {
             <section className="rounded-3xl border bg-card p-5 shadow-xs">
                 <p className="text-sm font-extrabold">Status usulan</p>
                 <div className="mt-3 rounded-2xl bg-gradient-to-br from-violet-50 to-indigo-50 p-3 ring-1 ring-violet-200">
-                    <p className="text-[0.6rem] font-bold tracking-wide text-violet-800 uppercase">
+                    <p className="text-[0.8125rem] font-bold tracking-wide text-violet-800 uppercase">
                         {bansosStatus.kategori}
                     </p>
                     <StatusBadge status={bansosStatus.status} className="mt-1" />
-                    <p className="mt-2 text-[0.65rem] leading-relaxed text-violet-900/85">{bansosStatus.note}</p>
+                    <p className="mt-2 text-[0.8125rem] leading-relaxed text-violet-900/85">{bansosStatus.note}</p>
                 </div>
 
                 <ul className="mt-3 space-y-2">
@@ -22,11 +22,11 @@ function StatusUsulan() {
                             className="flex items-center justify-between gap-2 rounded-xl border bg-background/60 px-3 py-2"
                         >
                             <div className="min-w-0">
-                                <p className="text-[0.7rem] font-extrabold">{program.label}</p>
-                                <p className="truncate text-[0.58rem] text-muted-foreground">{program.full}</p>
+                                <p className="text-[0.875rem] font-extrabold">{program.label}</p>
+                                <p className="truncate text-[0.75rem] text-muted-foreground">{program.full}</p>
                             </div>
                             <div className="flex shrink-0 items-center gap-1.5">
-                                <Badge variant="secondary" className="text-[0.55rem]">
+                                <Badge variant="secondary" className="text-[0.75rem]">
                                     kuota {program.quota}
                                 </Badge>
                                 <StatusBadge status={program.status} />
@@ -37,8 +37,8 @@ function StatusUsulan() {
             </section>
 
             <section className="rounded-3xl border border-sky-200 bg-sky-50 p-4">
-                <p className="text-[0.72rem] font-extrabold text-sky-900">Indikator pendukung</p>
-                <ul className="mt-1.5 space-y-1 text-[0.62rem] text-sky-900/85">
+                <p className="text-[0.875rem] font-extrabold text-sky-900">Indikator pendukung</p>
+                <ul className="mt-1.5 space-y-1 text-[0.8125rem] text-sky-900/85">
                     {[
                         'Foto kondisi rumah & tanggungan keluarga',
                         'Status pekerjaan kepala keluarga',

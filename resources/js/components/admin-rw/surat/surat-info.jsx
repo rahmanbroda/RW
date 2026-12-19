@@ -13,7 +13,7 @@ function SuratRwInfo() {
                 title="Distribusi surat per RT"
                 description="Bulan berjalan · 8 RT"
                 action={
-                    <Badge variant="secondary" className="text-[0.58rem]">
+                    <Badge variant="secondary" className="text-[0.75rem]">
                         {distribusiSuratPerRt.reduce((total, rt) => total + rt.total, 0)} surat
                     </Badge>
                 }
@@ -33,11 +33,11 @@ function SuratRwInfo() {
             </SectionCard>
 
             <section className="rounded-3xl border border-violet-200 bg-violet-50 p-4">
-                <p className="flex items-center gap-1.5 text-[0.72rem] font-extrabold text-violet-900">
+                <p className="flex items-center gap-1.5 text-[0.875rem] font-extrabold text-violet-900">
                     <PenLine className="size-3.5" aria-hidden="true" />
                     Alur berjenjang RT → RW
                 </p>
-                <ol className="mt-2 space-y-1.5 text-[0.62rem] text-violet-900/85">
+                <ol className="mt-2 space-y-1.5 text-[0.8125rem] text-violet-900/85">
                     {[
                         'Warga mengajukan surat melalui portal warga.',
                         'Ketua RT memverifikasi data & menyiapkan surat untuk tanda tangan manual.',
@@ -45,7 +45,7 @@ function SuratRwInfo() {
                         'Surat dicetak, ditandatangani basah, lalu diarsipkan hasil scan-nya.',
                     ].map((line, index) => (
                         <li key={line} className="flex items-start gap-1.5">
-                            <span className="grid size-4 shrink-0 place-items-center rounded-full bg-violet-200 text-[0.5rem] font-extrabold">
+                            <span className="grid size-4 shrink-0 place-items-center rounded-full bg-violet-200 text-[0.75rem] font-extrabold">
                                 {index + 1}
                             </span>
                             {line}
@@ -63,15 +63,15 @@ function SuratRwInfo() {
             </InfoNote>
 
             <div className="rounded-3xl border bg-card p-4">
-                <p className="flex items-center gap-1.5 text-[0.7rem] font-extrabold">
+                <p className="flex items-center gap-1.5 text-[0.875rem] font-extrabold">
                     <ShieldCheck className="size-3.5 text-emerald-600" aria-hidden="true" />
                     Keabsahan dokumen
                 </p>
-                <p className="mt-1 text-[0.6rem] leading-relaxed text-muted-foreground">
+                <p className="mt-1 text-[0.8125rem] leading-relaxed text-muted-foreground">
                     Keaslian surat dibuktikan melalui tanda tangan basah Ketua RT/RW beserta cap resmi. Nomor surat dan
                     arsip scan menjadi rujukan verifikasi di Kelurahan.
                 </p>
-                <Button size="sm" variant="outline" className="mt-2 h-8 w-full text-[0.62rem]">
+                <Button size="sm" variant="outline" className="mt-2 h-8 w-full text-[0.8125rem]">
                     Buka arsip scan surat
                 </Button>
             </div>

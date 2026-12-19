@@ -38,9 +38,9 @@ function PengajuanSurat({ surat, onBatal }) {
             <div className="flex items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Formulir pengajuan</p>
-                    <p className="text-[0.68rem] font-semibold text-brand">{surat.label}</p>
+                    <p className="text-[0.875rem] font-semibold text-brand">{surat.label}</p>
                 </div>
-                <Button variant="ghost" size="sm" className="h-7 px-2 text-[0.65rem]" onClick={onBatal}>
+                <Button variant="ghost" size="sm" className="h-7 px-2 text-[0.8125rem]" onClick={onBatal}>
                     <ArrowLeft aria-hidden="true" />
                     Ganti
                 </Button>
@@ -51,7 +51,7 @@ function PengajuanSurat({ surat, onBatal }) {
                     <li key={item.id} className="flex flex-1 items-center gap-1.5">
                         <span
                             className={cn(
-                                'grid size-6 shrink-0 place-items-center rounded-full text-[0.6rem] font-extrabold',
+                                'grid size-6 shrink-0 place-items-center rounded-full text-[0.8125rem] font-extrabold',
                                 step >= item.id ? 'bg-brand text-brand-foreground' : 'bg-muted text-muted-foreground',
                             )}
                         >
@@ -59,7 +59,7 @@ function PengajuanSurat({ surat, onBatal }) {
                         </span>
                         <span
                             className={cn(
-                                'hidden text-[0.62rem] font-bold sm:block',
+                                'hidden text-[0.8125rem] font-bold sm:block',
                                 step >= item.id ? 'text-foreground' : 'text-muted-foreground',
                             )}
                         >

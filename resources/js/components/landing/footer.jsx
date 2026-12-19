@@ -44,7 +44,7 @@ function LandingFooter() {
                             </span>
                             <div className="leading-tight">
                                 <p className="text-sm font-extrabold">{rwProfile.name}</p>
-                                <p className="text-[0.7rem] text-muted-foreground">{rwProfile.kelurahan}</p>
+                                <p className="text-[0.875rem] text-muted-foreground">{rwProfile.kelurahan}</p>
                             </div>
                         </div>
                         <p className="mt-4 max-w-sm text-xs leading-relaxed text-muted-foreground">
@@ -114,7 +114,7 @@ function LandingFooter() {
 
                 <Separator className="my-8" />
 
-                <div className="flex flex-col gap-3 text-[0.7rem] text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex flex-col gap-3 text-[0.875rem] text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
                     <p>
                         © {new Date().getFullYear()} {rwProfile.name}. Dikelola oleh Sekretariat RW bersama seluruh RT.
                     </p>
@@ -132,7 +132,7 @@ function LandingFooter() {
                         <a href="#" className="hover:text-foreground">Ketentuan Layanan</a>
                     </div>
                 </div>
-                <p className="mt-3 text-[0.62rem] text-muted-foreground/70">
+                <p className="mt-3 text-[0.8125rem] text-muted-foreground/70">
                     Prototipe antarmuka — data pada halaman ini bersifat ilustratif.
                 </p>
             </div>

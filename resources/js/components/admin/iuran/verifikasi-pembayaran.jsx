@@ -24,11 +24,11 @@ function VerifikasiPembayaran() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Verifikasi bukti pembayaran</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Cocokkan nominal dengan mutasi rekening kas RT-03
                     </p>
                 </div>
-                <Badge variant="secondary" className="text-[0.6rem]">
+                <Badge variant="secondary" className="text-[0.8125rem]">
                     {rows.filter((item) => item.status === 'menunggu').length} menunggu
                 </Badge>
             </div>
@@ -43,7 +43,7 @@ function VerifikasiPembayaran() {
                         key={item.id}
                         size="sm"
                         variant={filter === item.id ? 'default' : 'outline'}
-                        className="h-8 px-2.5 text-[0.62rem]"
+                        className="h-8 px-2.5 text-[0.8125rem]"
                         onClick={() => setFilter(item.id)}
                     >
                         {item.label}
@@ -63,16 +63,16 @@ function VerifikasiPembayaran() {
                         >
                             <div className="flex flex-wrap items-start justify-between gap-2">
                                 <div className="min-w-0">
-                                    <p className="truncate text-[0.75rem] font-extrabold">{item.nama}</p>
-                                    <p className="truncate text-[0.6rem] text-muted-foreground">
+                                    <p className="truncate text-[0.875rem] font-extrabold">{item.nama}</p>
+                                    <p className="truncate text-[0.8125rem] text-muted-foreground">
                                         {item.kk} · {item.periode} · {item.method}
                                     </p>
-                                    <p className="truncate text-[0.58rem] text-muted-foreground">
+                                    <p className="truncate text-[0.75rem] text-muted-foreground">
                                         Unggah {item.uploaded} · {item.bukti}
                                     </p>
                                 </div>
                                 <div className="flex shrink-0 flex-col items-end gap-1">
-                                    <span className="text-[0.75rem] font-extrabold tabular-nums">
+                                    <span className="text-[0.875rem] font-extrabold tabular-nums">
                                         {formatRupiah(item.amount)}
                                     </span>
                                     <AdminStatusPill status={item.status} />
@@ -83,7 +83,7 @@ function VerifikasiPembayaran() {
                                 <div className="mt-2 flex flex-wrap gap-1.5">
                                     <Button
                                         size="sm"
-                                        className="h-7 px-2.5 text-[0.6rem]"
+                                        className="h-7 px-2.5 text-[0.8125rem]"
                                         onClick={() => putuskan(item.id, 'terverifikasi')}
                                     >
                                         <Check aria-hidden="true" />
@@ -92,24 +92,24 @@ function VerifikasiPembayaran() {
                                     <Button
                                         size="sm"
                                         variant="outline"
-                                        className="h-7 px-2.5 text-[0.6rem]"
+                                        className="h-7 px-2.5 text-[0.8125rem]"
                                         onClick={() => putuskan(item.id, 'ditolak')}
                                     >
                                         <X aria-hidden="true" />
                                         Tolak bukti
                                     </Button>
-                                    <Button size="sm" variant="ghost" className="h-7 px-2.5 text-[0.6rem]">
+                                    <Button size="sm" variant="ghost" className="h-7 px-2.5 text-[0.8125rem]">
                                         <Eye aria-hidden="true" />
                                         Lihat bukti
                                     </Button>
                                 </div>
                             ) : (
                                 <div className="mt-2 flex flex-wrap gap-1.5">
-                                    <Button size="sm" variant="ghost" className="h-7 px-2.5 text-[0.6rem]">
+                                    <Button size="sm" variant="ghost" className="h-7 px-2.5 text-[0.8125rem]">
                                         <Download aria-hidden="true" />
                                         Unduh kuitansi
                                     </Button>
-                                    <Button size="sm" variant="ghost" className="h-7 px-2.5 text-[0.6rem]">
+                                    <Button size="sm" variant="ghost" className="h-7 px-2.5 text-[0.8125rem]">
                                         <MessageCircle aria-hidden="true" />
                                         Chat warga
                                     </Button>

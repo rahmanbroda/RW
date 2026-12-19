@@ -37,7 +37,7 @@ function Dashboard() {
 
                 <section className="rounded-3xl border border-emerald-200 bg-emerald-50 p-5">
                     <p className="text-sm font-extrabold text-emerald-900">Prinsip tata kelola RW</p>
-                    <ul className="mt-2 grid gap-1.5 text-[0.65rem] text-emerald-900/85 sm:grid-cols-2">
+                    <ul className="mt-2 grid gap-1.5 text-[0.8125rem] text-emerald-900/85 sm:grid-cols-2">
                         {[
                             'Kas RW dan kas RT dibukukan terpisah tanpa pencampuran.',
                             'Admin RW melihat agregat 8 RT, bukan data pribadi warga RT lain tanpa kewenangan.',

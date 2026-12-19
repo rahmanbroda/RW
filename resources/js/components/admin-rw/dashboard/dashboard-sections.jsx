@@ -51,7 +51,7 @@ function RwGreeting() {
                             key={action.label}
                             asChild
                             variant="outline"
-                            className="h-auto justify-start gap-2 border-white/20 bg-white/10 px-3 py-2.5 text-left text-[0.7rem] font-bold text-white hover:bg-white/20 hover:text-white"
+                            className="h-auto justify-start gap-2 border-white/20 bg-white/10 px-3 py-2.5 text-left text-[0.875rem] font-bold text-white hover:bg-white/20 hover:text-white"
                         >
                             <Link href={action.href}>
                                 <action.icon className="size-4 shrink-0" aria-hidden="true" />

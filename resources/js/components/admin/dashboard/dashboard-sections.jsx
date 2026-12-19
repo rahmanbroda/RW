@@ -52,7 +52,7 @@ function AdminGreeting() {
                             key={action.label}
                             asChild
                             variant="outline"
-                            className="h-auto justify-start gap-2 border-white/20 bg-white/10 px-3 py-2.5 text-left text-[0.7rem] font-bold text-white hover:bg-white/20 hover:text-white"
+                            className="h-auto justify-start gap-2 border-white/20 bg-white/10 px-3 py-2.5 text-left text-[0.875rem] font-bold text-white hover:bg-white/20 hover:text-white"
                         >
                             <Link href={action.href}>
                                 <action.icon className="size-4 shrink-0" aria-hidden="true" />
@@ -116,11 +116,11 @@ function AdminAntreanSurat() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Antrean verifikasi surat</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Periksa keabsahan warga sebelum diteruskan ke RW
                     </p>
                 </div>
-                <Button asChild variant="ghost" size="sm" className="h-7 px-2 text-[0.65rem]">
+                <Button asChild variant="ghost" size="sm" className="h-7 px-2 text-[0.8125rem]">
                     <Link href="/admin/surat">
                         Semua antrean
                         <ChevronRight aria-hidden="true" />
@@ -134,26 +134,26 @@ function AdminAntreanSurat() {
                         <li key={item.id} className="py-3 first:pt-0 last:pb-0">
                             <div className="flex flex-wrap items-start justify-between gap-2">
                                 <div className="min-w-0">
-                                    <p className="flex flex-wrap items-center gap-1.5 text-[0.75rem] font-bold">
+                                    <p className="flex flex-wrap items-center gap-1.5 text-[0.875rem] font-bold">
                                         <span className="truncate">{item.title}</span>
-                                        <Badge variant="secondary" className="font-mono text-[0.55rem]">
+                                        <Badge variant="secondary" className="font-mono text-[0.75rem]">
                                             {item.code}
                                         </Badge>
                                     </p>
-                                    <p className="truncate text-[0.65rem] text-muted-foreground">
+                                    <p className="truncate text-[0.8125rem] text-muted-foreground">
                                         {item.pemohon} · {item.alamat}
                                     </p>
-                                    <p className="truncate text-[0.62rem] text-muted-foreground">
+                                    <p className="truncate text-[0.8125rem] text-muted-foreground">
                                         {item.id} · diajukan {item.submitted}
                                     </p>
                                 </div>
                                 <div className="flex shrink-0 items-center gap-1.5">
                                     {item.requiresRw ? (
-                                        <Badge className="border-transparent bg-violet-100 text-[0.55rem] text-violet-700">
+                                        <Badge className="border-transparent bg-violet-100 text-[0.75rem] text-violet-700">
                                             Lanjut RW
                                         </Badge>
                                     ) : null}
-                                    <Badge variant="secondary" className="text-[0.55rem]">
+                                    <Badge variant="secondary" className="text-[0.75rem]">
                                         SLA {item.sla}
                                     </Badge>
                                 </div>
@@ -161,7 +161,7 @@ function AdminAntreanSurat() {
                             <div className="mt-2 flex flex-wrap gap-1.5">
                                 <Button
                                     size="sm"
-                                    className="h-7 px-2.5 text-[0.62rem]"
+                                    className="h-7 px-2.5 text-[0.8125rem]"
                                     onClick={() => putuskan(item.id, 'setuju')}
                                 >
                                     Verifikasi & TTD
@@ -169,12 +169,12 @@ function AdminAntreanSurat() {
                                 <Button
                                     size="sm"
                                     variant="outline"
-                                    className="h-7 px-2.5 text-[0.62rem]"
+                                    className="h-7 px-2.5 text-[0.8125rem]"
                                     onClick={() => putuskan(item.id, 'tolak')}
                                 >
                                     Minta revisi
                                 </Button>
-                                <Button asChild size="sm" variant="ghost" className="h-7 px-2.5 text-[0.62rem]">
+                                <Button asChild size="sm" variant="ghost" className="h-7 px-2.5 text-[0.8125rem]">
                                     <Link href="/admin/surat">Lihat detail</Link>
                                 </Button>
                             </div>
@@ -183,8 +183,8 @@ function AdminAntreanSurat() {
                 </ul>
             ) : (
                 <div className="mt-3 rounded-2xl border border-dashed bg-emerald-50/60 px-4 py-6 text-center">
-                    <p className="text-[0.75rem] font-extrabold text-emerald-900">Antrean bersih 🎉</p>
-                    <p className="mt-0.5 text-[0.65rem] text-emerald-800/80">
+                    <p className="text-[0.875rem] font-extrabold text-emerald-900">Antrean bersih 🎉</p>
+                    <p className="mt-0.5 text-[0.8125rem] text-emerald-800/80">
                         Semua pengajuan surat hari ini sudah diputuskan.
                     </p>
                 </div>

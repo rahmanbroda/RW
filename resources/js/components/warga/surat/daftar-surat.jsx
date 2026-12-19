@@ -10,21 +10,21 @@ function DaftarSurat() {
             <div className="flex items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Pengajuan saya</p>
-                    <p className="text-[0.68rem] text-muted-foreground">Klik untuk melihat alur berjenjang</p>
+                    <p className="text-[0.875rem] text-muted-foreground">Klik untuk melihat alur berjenjang</p>
                 </div>
-                <span className="rounded-full bg-muted px-2 py-0.5 text-[0.6rem] font-bold text-muted-foreground">
+                <span className="rounded-full bg-muted px-2 py-0.5 text-[0.8125rem] font-bold text-muted-foreground">
                     {suratList.length} pengajuan
                 </span>
             </div>
 
-            <p className="mt-4 text-[0.6rem] font-bold tracking-wide text-muted-foreground uppercase">Sedang diproses</p>
+            <p className="mt-4 text-[0.8125rem] font-bold tracking-wide text-muted-foreground uppercase">Sedang diproses</p>
             <ul className="mt-1.5 space-y-2">
                 {proses.map((surat) => (
                     <SuratItem key={surat.id} surat={surat} defaultOpen />
                 ))}
             </ul>
 
-            <p className="mt-4 text-[0.6rem] font-bold tracking-wide text-muted-foreground uppercase">Riwayat</p>
+            <p className="mt-4 text-[0.8125rem] font-bold tracking-wide text-muted-foreground uppercase">Riwayat</p>
             <ul className="mt-1.5 space-y-2">
                 {riwayat.map((surat) => (
                     <SuratItem key={surat.id} surat={surat} />

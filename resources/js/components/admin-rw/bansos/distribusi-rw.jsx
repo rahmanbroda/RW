@@ -11,7 +11,7 @@ function DistribusiRw() {
             title="Log distribusi lintas RT"
             description="Riwayat penyaluran yang dikonsolidasi RW"
             action={
-                <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                     <Download aria-hidden="true" />
                     Ekspor log
                 </Button>
@@ -25,10 +25,10 @@ function DistribusiRw() {
                         </span>
                         <RtTag>{item.rt}</RtTag>
                         <div className="min-w-0 flex-1">
-                            <p className="truncate text-[0.72rem] font-bold">
+                            <p className="truncate text-[0.875rem] font-bold">
                                 {item.nama} · {item.jenis}
                             </p>
-                            <p className="truncate text-[0.6rem] text-muted-foreground">
+                            <p className="truncate text-[0.8125rem] text-muted-foreground">
                                 {item.program} · {item.kk} · {item.tanggal}
                             </p>
                         </div>
@@ -48,8 +48,8 @@ function DistribusiRw() {
 function AlokasiCatatan() {
     return (
         <section className="rounded-3xl border border-violet-200 bg-violet-50 p-4">
-            <p className="text-[0.72rem] font-extrabold text-violet-900">Kewenangan RW vs RT</p>
-            <ul className="mt-1.5 space-y-1 text-[0.62rem] text-violet-900/85">
+            <p className="text-[0.875rem] font-extrabold text-violet-900">Kewenangan RW vs RT</p>
+            <ul className="mt-1.5 space-y-1 text-[0.8125rem] text-violet-900/85">
                 {[
                     'Admin RT mendata kandidat & indikator kelayakan.',
                     'Admin RW menetapkan kuota, alokasi, dan pemeriksaan duplikat.',
@@ -62,7 +62,7 @@ function AlokasiCatatan() {
                     </li>
                 ))}
             </ul>
-            <Badge className="mt-2 border-transparent bg-white/70 text-[0.55rem] text-violet-800">
+            <Badge className="mt-2 border-transparent bg-white/70 text-[0.75rem] text-violet-800">
                 Data bansos terenkripsi · UU PDP
             </Badge>
         </section>

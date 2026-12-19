@@ -60,11 +60,11 @@ function VerifikasiSurat() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Antrean surat pengantar</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Verifikasi keabsahan warga, lalu tandatangani digital
                     </p>
                 </div>
-                <Badge variant="secondary" className="text-[0.6rem]">
+                <Badge variant="secondary" className="text-[0.8125rem]">
                     {rows.filter((item) => item.status === 'menunggu_rt').length} menunggu RT
                 </Badge>
             </div>
@@ -75,11 +75,11 @@ function VerifikasiSurat() {
                         key={item.id}
                         size="sm"
                         variant={tab === item.id ? 'default' : 'outline'}
-                        className="h-8 px-2.5 text-[0.62rem]"
+                        className="h-8 px-2.5 text-[0.8125rem]"
                         onClick={() => setTab(item.id)}
                     >
                         {item.label}
-                        <span className="font-mono text-[0.58rem] opacity-70">
+                        <span className="font-mono text-[0.75rem] opacity-70">
                             {rows.filter((row) => row.status === item.id).length}
                         </span>
                     </Button>
@@ -104,19 +104,19 @@ function VerifikasiSurat() {
                                     >
                                         <div className="flex items-center justify-between gap-2">
                                             <span className="flex min-w-0 items-center gap-1.5">
-                                                <span className="truncate text-[0.7rem] font-extrabold">
+                                                <span className="truncate text-[0.875rem] font-extrabold">
                                                     {item.title}
                                                 </span>
-                                                <Badge variant="secondary" className="font-mono text-[0.5rem]">
+                                                <Badge variant="secondary" className="font-mono text-[0.75rem]">
                                                     {item.code}
                                                 </Badge>
                                             </span>
                                             <AdminStatusPill status={item.status} />
                                         </div>
-                                        <p className="truncate text-[0.62rem] text-muted-foreground">
+                                        <p className="truncate text-[0.8125rem] text-muted-foreground">
                                             {item.pemohon} · {item.id}
                                         </p>
-                                        <p className="truncate text-[0.58rem] text-muted-foreground">
+                                        <p className="truncate text-[0.75rem] text-muted-foreground">
                                             {item.submitted} · SLA {item.sla}
                                         </p>
                                     </button>

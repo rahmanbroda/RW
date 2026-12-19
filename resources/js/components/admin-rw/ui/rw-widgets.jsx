@@ -34,7 +34,7 @@ function RwStatusPill({ status, className }) {
     const config = rwPillConfig[status] ?? { label: status, className: 'bg-muted text-muted-foreground' };
 
     return (
-        <Badge className={cn('border-transparent text-[0.6rem] font-bold', config.className, className)}>
+        <Badge className={cn('border-transparent text-[0.8125rem] font-bold', config.className, className)}>
             {config.label}
         </Badge>
     );
@@ -42,7 +42,7 @@ function RwStatusPill({ status, className }) {
 
 function RtTag({ children, className }) {
     return (
-        <Badge variant="secondary" className={cn('font-mono text-[0.55rem] tracking-tight', className)}>
+        <Badge variant="secondary" className={cn('font-mono text-[0.75rem] tracking-tight', className)}>
             {children}
         </Badge>
     );
@@ -57,7 +57,7 @@ function TargetScopeTag({ scope }) {
     const config = map[scope] ?? map.semua_warga;
 
     return (
-        <Badge className={cn('border-transparent text-[0.55rem] font-bold', config.className)}>
+        <Badge className={cn('border-transparent text-[0.75rem] font-bold', config.className)}>
             {config.label}
         </Badge>
     );
@@ -68,10 +68,10 @@ function KpiRow({ items, className }) {
         <ul className={cn('grid gap-2 sm:grid-cols-2 lg:grid-cols-4', className)}>
             {items.map((item) => (
                 <li key={item.label} className="rounded-2xl border bg-background/60 p-3">
-                    <p className="text-[0.58rem] font-semibold text-muted-foreground">{item.label}</p>
+                    <p className="text-[0.75rem] font-semibold text-muted-foreground">{item.label}</p>
                     <p className="mt-0.5 font-display text-lg font-extrabold tabular-nums">{item.value}</p>
                     {item.hint ? (
-                        <p className="text-[0.56rem] text-muted-foreground">{item.hint}</p>
+                        <p className="text-[0.75rem] text-muted-foreground">{item.hint}</p>
                     ) : null}
                 </li>
             ))}

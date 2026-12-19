@@ -12,7 +12,7 @@ function TrenIuran() {
             title="Tren penerimaan iuran"
             description="Realisasi vs target 6 bulan terakhir"
             action={
-                <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                     <Download aria-hidden="true" />
                     Ekspor
                 </Button>
@@ -25,7 +25,7 @@ function TrenIuran() {
 
                     return (
                         <div key={item.month} className="flex min-w-0 flex-1 flex-col items-center gap-1">
-                            <span className="text-[0.55rem] font-bold text-muted-foreground tabular-nums">
+                            <span className="text-[0.75rem] font-bold text-muted-foreground tabular-nums">
                                 {realized}%
                             </span>
                             <div className="relative flex h-28 w-full items-end justify-center gap-0.5 rounded-lg bg-muted/40 p-0.5">
@@ -47,8 +47,8 @@ function TrenIuran() {
                             <span
                                 className={
                                     isCurrent
-                                        ? 'text-[0.6rem] font-extrabold text-brand'
-                                        : 'text-[0.6rem] font-semibold text-muted-foreground'
+                                        ? 'text-[0.8125rem] font-extrabold text-brand'
+                                        : 'text-[0.8125rem] font-semibold text-muted-foreground'
                                 }
                             >
                                 {item.month}
@@ -58,7 +58,7 @@ function TrenIuran() {
                 })}
             </div>
 
-            <div className="mt-3 flex flex-wrap items-center gap-3 text-[0.58rem] text-muted-foreground">
+            <div className="mt-3 flex flex-wrap items-center gap-3 text-[0.75rem] text-muted-foreground">
                 <span className="flex items-center gap-1.5">
                     <span className="size-2 rounded-sm bg-border" aria-hidden="true" />
                     Target
@@ -99,8 +99,8 @@ function RingkasanIuran() {
                 ].map((item) => (
                     <div key={item.label} className="rounded-xl border bg-background/60 p-2.5">
                         <item.icon className={`size-4 ${item.tone}`} aria-hidden="true" />
-                        <p className="mt-1 text-[0.72rem] font-extrabold tabular-nums">{item.value}</p>
-                        <p className="text-[0.58rem] text-muted-foreground">{item.label}</p>
+                        <p className="mt-1 text-[0.875rem] font-extrabold tabular-nums">{item.value}</p>
+                        <p className="text-[0.75rem] text-muted-foreground">{item.label}</p>
                     </div>
                 ))}
             </div>

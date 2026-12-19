@@ -32,7 +32,7 @@ function Aduan() {
                         <div className="flex items-start justify-between gap-3">
                             <div>
                                 <p className="text-sm font-extrabold">Laporan saya</p>
-                                <p className="text-[0.68rem] text-muted-foreground">
+                                <p className="text-[0.875rem] text-muted-foreground">
                                     Klik nomor laporan pada pengurus untuk minta pembaruan
                                 </p>
                             </div>

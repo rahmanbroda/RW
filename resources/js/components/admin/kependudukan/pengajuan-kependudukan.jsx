@@ -33,11 +33,11 @@ function PengajuanKependudukan() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Pengajuan pembaruan data</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Perubahan aktif setelah diverifikasi Ketua RT
                     </p>
                 </div>
-                <Badge variant="secondary" className="text-[0.6rem]">
+                <Badge variant="secondary" className="text-[0.8125rem]">
                     {rows.filter((item) => item.status === 'menunggu').length} menunggu
                 </Badge>
             </div>
@@ -57,13 +57,13 @@ function PengajuanKependudukan() {
                                 )}
                             >
                                 <div className="flex items-center justify-between gap-2">
-                                    <span className="truncate text-[0.7rem] font-extrabold">{item.jenis}</span>
+                                    <span className="truncate text-[0.875rem] font-extrabold">{item.jenis}</span>
                                     <AdminStatusPill status={item.status} />
                                 </div>
-                                <p className="truncate text-[0.62rem] text-muted-foreground">
+                                <p className="truncate text-[0.8125rem] text-muted-foreground">
                                     {item.subjek} · {item.kk}
                                 </p>
-                                <p className="truncate text-[0.58rem] text-muted-foreground">
+                                <p className="truncate text-[0.75rem] text-muted-foreground">
                                     {item.id} · {item.diajukan}
                                 </p>
                             </button>
@@ -80,7 +80,7 @@ function PengajuanKependudukan() {
 function PengajuanDetail({ terpilih, onPutuskan }) {
     if (!terpilih) {
         return (
-            <div className="rounded-2xl border border-dashed bg-background/60 p-4 text-[0.65rem] text-muted-foreground">
+            <div className="rounded-2xl border border-dashed bg-background/60 p-4 text-[0.8125rem] text-muted-foreground">
                 Pilih salah satu pengajuan untuk melihat lampiran dan memutuskan verifikasi.
             </div>
         );
@@ -90,22 +90,22 @@ function PengajuanDetail({ terpilih, onPutuskan }) {
         <div className="rounded-2xl border bg-background/60 p-3">
             <div className="flex items-start justify-between gap-2">
                 <div className="min-w-0">
-                    <p className="truncate text-[0.75rem] font-extrabold">{terpilih.jenis}</p>
-                    <p className="truncate text-[0.62rem] text-muted-foreground">
+                    <p className="truncate text-[0.875rem] font-extrabold">{terpilih.jenis}</p>
+                    <p className="truncate text-[0.8125rem] text-muted-foreground">
                         {terpilih.subjek} · KK {terpilih.head}
                     </p>
                 </div>
                 <AdminStatusPill status={terpilih.status} />
             </div>
 
-            <p className="mt-2 text-[0.63rem] leading-relaxed text-muted-foreground">{terpilih.catatan}</p>
+            <p className="mt-2 text-[0.8125rem] leading-relaxed text-muted-foreground">{terpilih.catatan}</p>
 
-            <p className="mt-2 text-[0.58rem] font-bold tracking-wide text-muted-foreground uppercase">Lampiran</p>
+            <p className="mt-2 text-[0.75rem] font-bold tracking-wide text-muted-foreground uppercase">Lampiran</p>
             <ul className="mt-1 space-y-1">
                 {terpilih.lampiran.map((file) => (
                     <li
                         key={file}
-                        className="flex items-center justify-between gap-2 rounded-lg border bg-card px-2 py-1.5 text-[0.6rem]"
+                        className="flex items-center justify-between gap-2 rounded-lg border bg-card px-2 py-1.5 text-[0.8125rem]"
                     >
                         <span className="flex min-w-0 items-center gap-1.5">
                             <FileText className="size-3 shrink-0 text-brand" aria-hidden="true" />
@@ -144,7 +144,7 @@ function PengajuanDetail({ terpilih, onPutuskan }) {
                 <div className="mt-3 grid gap-1.5 sm:grid-cols-2">
                     <Button
                         size="sm"
-                        className="h-8 text-[0.62rem]"
+                        className="h-8 text-[0.8125rem]"
                         onClick={() => onPutuskan(terpilih.id, 'diverifikasi')}
                     >
                         <Check aria-hidden="true" />
@@ -153,7 +153,7 @@ function PengajuanDetail({ terpilih, onPutuskan }) {
                     <Button
                         size="sm"
                         variant="outline"
-                        className="h-8 text-[0.62rem]"
+                        className="h-8 text-[0.8125rem]"
                         onClick={() => onPutuskan(terpilih.id, 'ditolak')}
                     >
                         <X aria-hidden="true" />

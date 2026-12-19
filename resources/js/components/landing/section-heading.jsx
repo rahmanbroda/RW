@@ -11,7 +11,7 @@ function SectionHeading({ eyebrow, title, description, align = 'left', className
             )}
         >
             {eyebrow ? (
-                <Badge variant="soft" className="px-3 py-1 text-[0.7rem] tracking-wide uppercase">
+                <Badge variant="soft" className="px-3 py-1 text-[0.875rem] tracking-wide uppercase">
                     {eyebrow}
                 </Badge>
             ) : null}

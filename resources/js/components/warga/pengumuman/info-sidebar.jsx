@@ -11,7 +11,7 @@ function InfoSidebar() {
                     <MessageCircle className="size-4 text-brand" aria-hidden="true" />
                     Preferensi notifikasi
                 </p>
-                <p className="mt-1 text-[0.65rem] leading-relaxed text-muted-foreground">
+                <p className="mt-1 text-[0.8125rem] leading-relaxed text-muted-foreground">
                     Pengumuman penting dikirim ringkas ke WhatsApp {warga.phone}. Atur jenis pesan yang ingin diterima
                     dari menu Profil.
                 </p>
@@ -24,14 +24,14 @@ function InfoSidebar() {
                     ].map((item) => (
                         <div
                             key={item.label}
-                            className="flex items-center justify-between gap-2 rounded-xl border bg-background/60 px-3 py-2 text-[0.65rem]"
+                            className="flex items-center justify-between gap-2 rounded-xl border bg-background/60 px-3 py-2 text-[0.8125rem]"
                         >
                             <span className="font-semibold">{item.label}</span>
                             <Badge
                                 className={
                                     item.active
-                                        ? 'border-transparent bg-emerald-100 text-[0.55rem] text-emerald-700'
-                                        : 'border-transparent bg-muted text-[0.55rem] text-muted-foreground'
+                                        ? 'border-transparent bg-emerald-100 text-[0.75rem] text-emerald-700'
+                                        : 'border-transparent bg-muted text-[0.75rem] text-muted-foreground'
                                 }
                             >
                                 {item.active ? 'Aktif' : 'Nonaktif'}
@@ -48,7 +48,7 @@ function InfoSidebar() {
                         <li key={contact.label}>
                             <a
                                 href={`tel:${contact.phone.replace(/[^0-9+]/g, '')}`}
-                                className="flex items-center justify-between gap-2 rounded-xl bg-white/80 px-3 py-2 text-[0.65rem] transition-colors hover:bg-white"
+                                className="flex items-center justify-between gap-2 rounded-xl bg-white/80 px-3 py-2 text-[0.8125rem] transition-colors hover:bg-white"
                             >
                                 <span>
                                     <span className="block font-bold text-red-950">{contact.label}</span>

@@ -168,7 +168,7 @@ function AnnouncementSection() {
                             <div className="min-w-0">
                                 <div className="flex flex-wrap items-center gap-2">
                                     <Badge className={urgencyClass[item.urgency]}>{urgencyLabel[item.urgency]}</Badge>
-                                    <span className="flex items-center gap-1 text-[0.68rem] text-muted-foreground">
+                                    <span className="flex items-center gap-1 text-[0.875rem] text-muted-foreground">
                                         <Clock className="size-3" aria-hidden="true" />
                                         {item.time}
                                     </span>

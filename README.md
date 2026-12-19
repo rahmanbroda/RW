@@ -5,7 +5,7 @@ Prototipe aplikasi manajemen terpadu RW & RT sesuai `prd.md`:
 - **Landing page publik** (Modul 1) — sudah ada sejak awal.
 - **Portal Warga** — prototipe dasbor dan 9 halaman layanan warga (Modul 2–6).
 - **Portal Pengurus RT** — dasbor dan 9 halaman kerja admin RT (Modul 2–6, sisi verifikasi & pengelolaan).
-- **Portal Pengurus RW** — dasbor dan 10 halaman konsolidasi lintas RT (master RT, demografi multi-RT, pengesahan surat, iuran kolektif, kas RW, bansos, kegiatan, pengumuman, aduan).
+- **Portal Pengurus RW** — dasbor dan 10 halaman konsolidasi lintas RT (master RT, demografi multi-RT, pengesahan surat, iuran kolektif, kas RW, bansos, kegiatan, pengumuman, aduan, pengaturan) — total 11 rute.
 
 Dibangun dengan **Laravel 11 + Inertia.js + React 19 + shadcn-style UI + Tailwind CSS v4 + vite-plugin-pwa**.
 

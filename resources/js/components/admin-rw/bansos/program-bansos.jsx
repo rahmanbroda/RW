@@ -17,11 +17,11 @@ function ProgramBansos() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Kuota &amp; alokasi program</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         {bansosRwRingkas.totalUsulan} usulan dari 8 RT · {bansosRwRingkas.totalKuota} kuota tersedia
                     </p>
                 </div>
-                <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                     <Download aria-hidden="true" />
                     Ekspor rekap
                 </Button>
@@ -35,15 +35,15 @@ function ProgramBansos() {
                         <div key={program.id} className="rounded-2xl border bg-background/60 p-3">
                             <div className="flex items-start justify-between gap-2">
                                 <div>
-                                    <p className="text-[0.72rem] font-extrabold">{program.label}</p>
-                                    <p className="text-[0.58rem] text-muted-foreground">{program.full}</p>
+                                    <p className="text-[0.875rem] font-extrabold">{program.label}</p>
+                                    <p className="text-[0.75rem] text-muted-foreground">{program.full}</p>
                                 </div>
-                                <Badge className={cn('border-transparent text-[0.55rem]', tone.badge)}>
+                                <Badge className={cn('border-transparent text-[0.75rem]', tone.badge)}>
                                     kuota {program.kuota}
                                 </Badge>
                             </div>
 
-                            <dl className="mt-2 space-y-1 text-[0.6rem]">
+                            <dl className="mt-2 space-y-1 text-[0.8125rem]">
                                 <div className="flex items-center justify-between gap-2">
                                     <dt className="text-muted-foreground">Usulan RT</dt>
                                     <dd className="font-bold tabular-nums">{program.usulanRt} KK</dd>
@@ -70,7 +70,7 @@ function ProgramBansos() {
                                     style={{ width: `${percent(program.distribusi, program.kuota)}%` }}
                                 />
                             </div>
-                            <p className="mt-1 text-[0.55rem] text-muted-foreground">
+                            <p className="mt-1 text-[0.75rem] text-muted-foreground">
                                 {program.periode} · {program.sumber}
                             </p>
                         </div>
@@ -97,14 +97,14 @@ function PeringatanPanel() {
                                   : 'border-violet-200 bg-violet-50',
                         )}
                     >
-                        <p className="flex items-center justify-between gap-2 text-[0.68rem] font-extrabold">
+                        <p className="flex items-center justify-between gap-2 text-[0.875rem] font-extrabold">
                             <span className="flex items-center gap-1.5">
                                 <AlertTriangle className="size-3.5" aria-hidden="true" />
                                 {item.label}
                             </span>
                             <span className="tabular-nums">{item.value}</span>
                         </p>
-                        <p className="mt-0.5 text-[0.58rem] opacity-80">{item.detail}</p>
+                        <p className="mt-0.5 text-[0.75rem] opacity-80">{item.detail}</p>
                     </li>
                 ))}
             </ul>
@@ -114,7 +114,7 @@ function PeringatanPanel() {
                 usulan berbeda.
             </InfoNote>
 
-            <Button size="sm" variant="outline" className="mt-3 h-8 w-full text-[0.62rem]">
+            <Button size="sm" variant="outline" className="mt-3 h-8 w-full text-[0.8125rem]">
                 Buka pemeriksaan duplikat
             </Button>
         </SectionCard>

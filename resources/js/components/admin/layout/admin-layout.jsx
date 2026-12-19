@@ -51,7 +51,7 @@ function AdminLayout({ children, title, subtitle, contentClassName }) {
                 <main className={cn('flex-1 px-3 pt-4 pb-24 sm:px-5 lg:px-8 lg:pb-10', contentClassName)}>
                     {children}
                 </main>
-                <footer className="hidden px-8 pb-6 text-[0.65rem] text-muted-foreground lg:block">
+                <footer className="hidden px-8 pb-6 text-[0.8125rem] text-muted-foreground lg:block">
                     Prototipe antarmuka pengurus RT — data bersifat ilustratif dan tidak terhubung ke backend.
                 </footer>
             </div>

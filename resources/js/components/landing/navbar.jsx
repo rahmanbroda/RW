@@ -59,7 +59,7 @@ function Navbar({ rw }) {
                         <span className="block truncate text-sm font-extrabold tracking-tight sm:text-base">
                             {rw.name}
                         </span>
-                        <span className="block truncate text-[0.7rem] font-medium text-muted-foreground">
+                        <span className="block truncate text-[0.875rem] font-medium text-muted-foreground">
                             {rw.kelurahan} · {rw.kecamatan}
                         </span>
                     </span>

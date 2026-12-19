@@ -31,11 +31,11 @@ function KandidatBansos() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Kandidat penerima RT-03</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Penilaian berdasarkan indikator kelayakan yang terdokumentasi
                     </p>
                 </div>
-                <Button size="sm" className="h-8 text-[0.62rem]">
+                <Button size="sm" className="h-8 text-[0.8125rem]">
                     <Plus aria-hidden="true" />
                     Usulkan KK
                 </Button>
@@ -47,11 +47,11 @@ function KandidatBansos() {
                         key={item.id}
                         size="sm"
                         variant={filter === item.id ? 'default' : 'outline'}
-                        className="h-7 px-2.5 text-[0.62rem]"
+                        className="h-7 px-2.5 text-[0.8125rem]"
                         onClick={() => setFilter(item.id)}
                     >
                         {item.label}
-                        <span className="font-mono text-[0.56rem] opacity-70">
+                        <span className="font-mono text-[0.75rem] opacity-70">
                             {item.id === 'semua' ? rows.length : rows.filter((row) => row.status === item.id).length}
                         </span>
                     </Button>
@@ -70,21 +70,21 @@ function KandidatBansos() {
                         >
                             <div className="flex flex-wrap items-start justify-between gap-2">
                                 <div className="min-w-0">
-                                    <p className="flex items-center gap-1.5 text-[0.75rem] font-extrabold">
+                                    <p className="flex items-center gap-1.5 text-[0.875rem] font-extrabold">
                                         <span className="truncate">{item.nama}</span>
-                                        <Badge variant="secondary" className="font-mono text-[0.52rem]">
+                                        <Badge variant="secondary" className="font-mono text-[0.75rem]">
                                             {item.kk}
                                         </Badge>
                                     </p>
-                                    <p className="truncate text-[0.6rem] text-muted-foreground">
+                                    <p className="truncate text-[0.8125rem] text-muted-foreground">
                                         {item.gang} · {item.tanggungan} tanggungan · {item.pekerjaan}
                                     </p>
                                 </div>
                                 <div className="flex shrink-0 flex-wrap items-center gap-1.5">
-                                    <Badge variant="soft" className="text-[0.55rem]">
+                                    <Badge variant="soft" className="text-[0.75rem]">
                                         Skor {item.skor}
                                     </Badge>
-                                    <Badge className="border-transparent bg-violet-100 text-[0.55rem] text-violet-700">
+                                    <Badge className="border-transparent bg-violet-100 text-[0.75rem] text-violet-700">
                                         {item.program}
                                     </Badge>
                                     <AdminStatusPill status={item.status} />
@@ -95,20 +95,20 @@ function KandidatBansos() {
                                 {item.indikator.map((indikator) => (
                                     <span
                                         key={indikator}
-                                        className="rounded-full bg-muted px-1.5 py-px text-[0.53rem] font-semibold text-muted-foreground"
+                                        className="rounded-full bg-muted px-1.5 py-0.5 text-[0.75rem] font-semibold text-muted-foreground"
                                     >
                                         {indikator}
                                     </span>
                                 ))}
                             </div>
 
-                            <p className="mt-1.5 text-[0.6rem] text-muted-foreground">{item.catatan}</p>
+                            <p className="mt-1.5 text-[0.8125rem] text-muted-foreground">{item.catatan}</p>
 
                             {item.status === 'menunggu' ? (
                                 <div className="mt-2 flex flex-wrap gap-1.5">
                                     <Button
                                         size="sm"
-                                        className="h-7 px-2.5 text-[0.6rem]"
+                                        className="h-7 px-2.5 text-[0.8125rem]"
                                         onClick={() => putuskan(item.id, 'disetujui')}
                                     >
                                         <Check aria-hidden="true" />
@@ -117,7 +117,7 @@ function KandidatBansos() {
                                     <Button
                                         size="sm"
                                         variant="outline"
-                                        className="h-7 px-2.5 text-[0.6rem]"
+                                        className="h-7 px-2.5 text-[0.8125rem]"
                                         onClick={() => putuskan(item.id, 'ditolak')}
                                     >
                                         <X aria-hidden="true" />

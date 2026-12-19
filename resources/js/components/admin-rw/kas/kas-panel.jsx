@@ -13,7 +13,7 @@ function KasTren() {
             title="Arus kas RW 6 bulan"
             description="Pemasukan vs pengeluaran kas RW"
             action={
-                <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                     <Download aria-hidden="true" />
                     Ekspor PDF
                 </Button>
@@ -34,11 +34,11 @@ function KasTren() {
                                 title={`Keluar ${formatCompactRupiah(item.outflow)}`}
                             />
                         </div>
-                        <span className="text-[0.6rem] font-semibold text-muted-foreground">{item.month}</span>
+                        <span className="text-[0.8125rem] font-semibold text-muted-foreground">{item.month}</span>
                     </div>
                 ))}
             </div>
-            <div className="mt-3 flex flex-wrap items-center gap-3 text-[0.58rem] text-muted-foreground">
+            <div className="mt-3 flex flex-wrap items-center gap-3 text-[0.75rem] text-muted-foreground">
                 <span className="flex items-center gap-1.5">
                     <span className="size-2 rounded-sm bg-emerald-500" aria-hidden="true" />
                     Pemasukan
@@ -56,11 +56,11 @@ function KasRingkasPanel() {
     return (
         <SectionCard title="Saldo kas RW" description="Posisi per 18 Desember 2026">
             <div className="rounded-2xl bg-gradient-to-br from-teal-900 to-emerald-900 p-3 text-white">
-                <p className="text-[0.6rem] font-semibold text-emerald-50/80">Saldo kas RW 05</p>
+                <p className="text-[0.8125rem] font-semibold text-emerald-50/80">Saldo kas RW 05</p>
                 <p className="mt-0.5 font-display text-xl font-extrabold tabular-nums">
                     {formatRupiah(kasRwRingkas.saldo)}
                 </p>
-                <div className="mt-2 flex flex-wrap gap-3 text-[0.58rem]">
+                <div className="mt-2 flex flex-wrap gap-3 text-[0.75rem]">
                     <span className="flex items-center gap-1">
                         <TrendingUp className="size-3" aria-hidden="true" />
                         Masuk {formatCompactRupiah(kasRwRingkas.masukBulanIni)}
@@ -72,7 +72,7 @@ function KasRingkasPanel() {
                 </div>
             </div>
 
-            <ul className="mt-3 space-y-1.5 text-[0.65rem]">
+            <ul className="mt-3 space-y-1.5 text-[0.8125rem]">
                 <li className="flex items-center justify-between gap-2">
                     <span className="text-muted-foreground">Setoran dari 8 RT</span>
                     <span className="font-semibold tabular-nums">{formatCompactRupiah(kasRwRingkas.setoranDariRt)}</span>
@@ -84,11 +84,11 @@ function KasRingkasPanel() {
             </ul>
 
             <div className="mt-3 flex items-center justify-between gap-2 rounded-xl border bg-background/60 px-3 py-2">
-                <span className="flex items-center gap-1.5 text-[0.62rem] font-semibold">
+                <span className="flex items-center gap-1.5 text-[0.8125rem] font-semibold">
                     <Wallet className="size-3.5 text-brand" aria-hidden="true" />
                     Rekening kas RW
                 </span>
-                <Badge variant="secondary" className="text-[0.55rem]">
+                <Badge variant="secondary" className="text-[0.75rem]">
                     BRI 0205 0100 2345 301
                 </Badge>
             </div>
@@ -128,7 +128,7 @@ function KasPerRt() {
             <ul className="space-y-2">
                 {kasRwPerRt.map((rt) => (
                     <li key={rt.rt} className="rounded-xl border bg-background/60 px-2.5 py-1.5">
-                        <div className="flex items-center justify-between gap-2 text-[0.64rem]">
+                        <div className="flex items-center justify-between gap-2 text-[0.8125rem]">
                             <span className="font-bold">{rt.rt}</span>
                             <span className="text-muted-foreground tabular-nums">
                                 saldo {formatCompactRupiah(rt.saldo)}

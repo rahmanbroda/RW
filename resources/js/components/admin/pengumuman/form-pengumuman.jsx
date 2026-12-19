@@ -40,10 +40,10 @@ function FormPengumuman({ onKirim }) {
     return (
         <form onSubmit={kirim} className="rounded-3xl border bg-card p-5 shadow-xs">
             <p className="text-sm font-extrabold">Siarkan pengumuman</p>
-            <p className="text-[0.68rem] text-muted-foreground">Admin RT hanya dapat mengirim ke warga RT-03</p>
+            <p className="text-[0.875rem] text-muted-foreground">Admin RT hanya dapat mengirim ke warga RT-03</p>
 
             <div className="mt-3 space-y-1.5">
-                <span className="text-[0.58rem] font-bold tracking-wide text-muted-foreground uppercase">Urgensi</span>
+                <span className="text-[0.75rem] font-bold tracking-wide text-muted-foreground uppercase">Urgensi</span>
                 <div className="grid gap-1.5 sm:grid-cols-3">
                     {urgencyOptions.map((item) => (
                         <button
@@ -58,8 +58,8 @@ function FormPengumuman({ onKirim }) {
                                     : 'bg-background/60',
                             )}
                         >
-                            <span className="block text-[0.65rem] font-extrabold">{item.label}</span>
-                            <span className="block text-[0.55rem] opacity-75">{item.hint}</span>
+                            <span className="block text-[0.8125rem] font-extrabold">{item.label}</span>
+                            <span className="block text-[0.75rem] opacity-75">{item.hint}</span>
                         </button>
                     ))}
                 </div>
@@ -67,7 +67,7 @@ function FormPengumuman({ onKirim }) {
 
             <div className="mt-3 space-y-2">
                 <label className="block">
-                    <span className="text-[0.58rem] font-bold tracking-wide text-muted-foreground uppercase">
+                    <span className="text-[0.75rem] font-bold tracking-wide text-muted-foreground uppercase">
                         Target penerima
                     </span>
                     <select
@@ -82,7 +82,7 @@ function FormPengumuman({ onKirim }) {
                 </label>
 
                 <label className="block">
-                    <span className="text-[0.58rem] font-bold tracking-wide text-muted-foreground uppercase">Judul</span>
+                    <span className="text-[0.75rem] font-bold tracking-wide text-muted-foreground uppercase">Judul</span>
                     <input
                         value={judul}
                         onChange={(event) => setJudul(event.target.value)}
@@ -92,7 +92,7 @@ function FormPengumuman({ onKirim }) {
                 </label>
 
                 <label className="block">
-                    <span className="text-[0.58rem] font-bold tracking-wide text-muted-foreground uppercase">
+                    <span className="text-[0.75rem] font-bold tracking-wide text-muted-foreground uppercase">
                         Isi pengumuman
                     </span>
                     <textarea
@@ -104,7 +104,7 @@ function FormPengumuman({ onKirim }) {
                     />
                 </label>
 
-                <label className="flex items-center gap-2 rounded-xl border bg-background/60 px-3 py-2 text-[0.65rem]">
+                <label className="flex items-center gap-2 rounded-xl border bg-background/60 px-3 py-2 text-[0.8125rem]">
                     <input
                         type="checkbox"
                         checked={wa}

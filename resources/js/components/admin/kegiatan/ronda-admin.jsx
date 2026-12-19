@@ -12,7 +12,7 @@ function RondaAdmin() {
                 title="Regu ronda per wilayah"
                 description={`Minggu ${rondaAdmin.week} · koordinator ${rondaAdmin.coordinator}`}
                 action={
-                    <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                    <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                         <RefreshCw aria-hidden="true" />
                         Rotasi regu
                     </Button>
@@ -22,10 +22,10 @@ function RondaAdmin() {
                     {rondaAdmin.groups.map((group) => (
                         <li key={group.gang} className="rounded-2xl border bg-background/60 p-3">
                             <div className="flex flex-wrap items-center justify-between gap-2">
-                                <p className="text-[0.72rem] font-extrabold">{group.gang}</p>
+                                <p className="text-[0.875rem] font-extrabold">{group.gang}</p>
                                 <AdminStatusPill status={group.status} />
                             </div>
-                            <p className="text-[0.6rem] text-muted-foreground">
+                            <p className="text-[0.8125rem] text-muted-foreground">
                                 {group.jadwal} · {group.anggota}/{group.total} anggota terjadwal
                             </p>
                         </li>
@@ -42,7 +42,7 @@ function RondaAdmin() {
                 title="Jadwal ronda mingguan"
                 description="Pengingat otomatis H-1 pukul 19.00 WIB"
                 action={
-                    <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                    <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                         <Download aria-hidden="true" />
                         Ekspor jadwal
                     </Button>
@@ -69,13 +69,13 @@ function RondaAdmin() {
                                     <Moon className="size-4" aria-hidden="true" />
                                 </span>
                                 <div className="min-w-0 flex-1">
-                                    <p className="text-[0.7rem] font-bold">
+                                    <p className="text-[0.875rem] font-bold">
                                         {day.hari} · {day.tanggal}
                                     </p>
-                                    <p className="truncate text-[0.58rem] text-muted-foreground">
+                                    <p className="truncate text-[0.75rem] text-muted-foreground">
                                         {day.anggota.join(', ')}
                                     </p>
-                                    <p className="text-[0.56rem] text-muted-foreground">Cadangan: {day.backup}</p>
+                                    <p className="text-[0.75rem] text-muted-foreground">Cadangan: {day.backup}</p>
                                 </div>
                                 <AdminStatusPill status={day.status === 'selesai' ? 'selesai' : day.status === 'malam ini' ? 'menunggu' : 'selesai'} />
                             </li>
@@ -83,18 +83,18 @@ function RondaAdmin() {
                     })}
                 </ul>
 
-                <Button variant="outline" size="sm" className="mt-3 h-8 w-full text-[0.62rem]">
+                <Button variant="outline" size="sm" className="mt-3 h-8 w-full text-[0.8125rem]">
                     <BellRing aria-hidden="true" />
                     Kirim pengingat H-1 ke semua regu
                 </Button>
             </SectionCard>
 
             <section className="rounded-3xl border border-sky-200 bg-sky-50 p-4">
-                <p className="flex items-center gap-1.5 text-[0.72rem] font-extrabold text-sky-900">
+                <p className="flex items-center gap-1.5 text-[0.875rem] font-extrabold text-sky-900">
                     <Moon className="size-3.5" aria-hidden="true" />
                     Siskamling RT-03
                 </p>
-                <p className="mt-1 text-[0.62rem] leading-relaxed text-sky-900/85">
+                <p className="mt-1 text-[0.8125rem] leading-relaxed text-sky-900/85">
                     Ronda dimulai pukul 22.00 WIB dengan 3 orang per malam. Warga yang berhalangan wajib mencarikan
                     pengganti dan memberi tahu koordinator keamanan.
                 </p>

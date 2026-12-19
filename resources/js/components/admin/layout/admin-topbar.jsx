@@ -34,7 +34,7 @@ function AdminTopbar({ title, subtitle, onOpenMenu }) {
                 <div className="min-w-0 flex-1">
                     <nav
                         aria-label="Breadcrumb"
-                        className="flex items-center gap-1 text-[0.68rem] font-semibold text-muted-foreground"
+                        className="flex items-center gap-1 text-[0.875rem] font-semibold text-muted-foreground"
                     >
                         <Link href="/admin" className="hover:text-foreground">
                             Pengurus {adminPengurus.rt}
@@ -43,7 +43,7 @@ function AdminTopbar({ title, subtitle, onOpenMenu }) {
                         <span className="truncate text-brand">{active?.label ?? title}</span>
                     </nav>
                     <h1 className="truncate text-base leading-tight font-extrabold sm:text-lg">{title}</h1>
-                    {subtitle ? <p className="truncate text-[0.68rem] text-muted-foreground">{subtitle}</p> : null}
+                    {subtitle ? <p className="truncate text-[0.875rem] text-muted-foreground">{subtitle}</p> : null}
                 </div>
 
                 <label className="relative hidden xl:block">
@@ -73,7 +73,7 @@ function AdminTopbar({ title, subtitle, onOpenMenu }) {
                     >
                         <Bell className="size-5" />
                         {unread > 0 ? (
-                            <span className="absolute top-1.5 right-1.5 grid size-4 place-items-center rounded-full bg-destructive text-[0.55rem] font-extrabold text-white">
+                            <span className="absolute top-1.5 right-1.5 grid size-4 place-items-center rounded-full bg-destructive text-[0.75rem] font-extrabold text-white">
                                 {unread}
                             </span>
                         ) : null}
@@ -87,7 +87,7 @@ function AdminTopbar({ title, subtitle, onOpenMenu }) {
                     </span>
                     <div className="hidden leading-tight md:block">
                         <p className="max-w-32 truncate text-xs font-extrabold">{adminPengurus.name}</p>
-                        <p className="text-[0.62rem] text-muted-foreground">
+                        <p className="text-[0.8125rem] text-muted-foreground">
                             {adminPengurus.role} · {adminPengurus.rt}
                         </p>
                     </div>
@@ -119,7 +119,7 @@ function AdminNotificationPanel({ onClose }) {
                     <p className="text-xs font-extrabold">Antrean pengurus</p>
                     <button
                         type="button"
-                        className="text-[0.65rem] font-semibold text-brand hover:underline"
+                        className="text-[0.8125rem] font-semibold text-brand hover:underline"
                         onClick={onClose}
                     >
                         Tutup
@@ -144,21 +144,21 @@ function AdminNotificationPanel({ onClose }) {
                                     <span className="flex items-center gap-1.5">
                                         <span
                                             className={cn(
-                                                'rounded-full px-1.5 py-px text-[0.52rem] font-extrabold uppercase',
+                                                'rounded-full px-1.5 py-0.5 text-[0.75rem] font-extrabold uppercase',
                                                 notifTone[item.type] ?? 'bg-muted text-muted-foreground',
                                             )}
                                         >
                                             {item.type}
                                         </span>
-                                        <span className="flex items-center gap-1 text-[0.58rem] text-muted-foreground">
+                                        <span className="flex items-center gap-1 text-[0.75rem] text-muted-foreground">
                                             <Clock className="size-2.5" aria-hidden="true" />
                                             {item.time}
                                         </span>
                                     </span>
-                                    <span className="mt-0.5 block truncate text-[0.72rem] font-bold">
+                                    <span className="mt-0.5 block truncate text-[0.875rem] font-bold">
                                         {item.title}
                                     </span>
-                                    <span className="block truncate text-[0.62rem] text-muted-foreground">
+                                    <span className="block truncate text-[0.8125rem] text-muted-foreground">
                                         {item.detail}
                                     </span>
                                 </span>
@@ -166,7 +166,7 @@ function AdminNotificationPanel({ onClose }) {
                         </li>
                     ))}
                 </ul>
-                <div className="border-t bg-muted/40 px-4 py-2.5 text-[0.65rem] text-muted-foreground">
+                <div className="border-t bg-muted/40 px-4 py-2.5 text-[0.8125rem] text-muted-foreground">
                     Ringkasan antrean juga dikirim ke WhatsApp {adminPengurus.phone}.
                 </div>
             </div>

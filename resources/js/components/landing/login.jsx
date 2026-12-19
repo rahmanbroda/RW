@@ -94,7 +94,7 @@ function LoginCard() {
                             </label>
                             <button
                                 type="button"
-                                className="text-[0.68rem] font-semibold text-brand underline-offset-2 hover:underline"
+                                className="text-[0.875rem] font-semibold text-brand underline-offset-2 hover:underline"
                                 onClick={() =>
                                     setFeedback({
                                         type: 'info',
@@ -145,14 +145,14 @@ function LoginCard() {
                     {feedback ? (
                         <p
                             role="status"
-                            className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-[0.68rem] leading-relaxed text-amber-900"
+                            className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-[0.875rem] leading-relaxed text-amber-900"
                         >
                             {feedback.message}
                         </p>
                     ) : null}
                 </form>
 
-                <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 rounded-xl bg-muted/60 px-3 py-2 text-[0.65rem] text-muted-foreground">
+                <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 rounded-xl bg-muted/60 px-3 py-2 text-[0.8125rem] text-muted-foreground">
                     <span className="font-semibold text-foreground/70">Akun demo:</span>
                     {demoAccounts.map((account) => (
                         <span key={account.role}>
@@ -164,8 +164,8 @@ function LoginCard() {
                 <div className="mt-5 grid grid-cols-2 gap-2">
                     <Button variant="outline" size="sm" className="justify-start gap-2 px-3" asChild>
                         <a href="/admin">
-                            <span className="grid size-6 place-items-center rounded-lg bg-emerald-100 text-[0.6rem] font-extrabold text-emerald-700">RT</span>
-                            <span className="text-left text-[0.7rem] leading-tight font-semibold">
+                            <span className="grid size-6 place-items-center rounded-lg bg-emerald-100 text-[0.8125rem] font-extrabold text-emerald-700">RT</span>
+                            <span className="text-left text-[0.875rem] leading-tight font-semibold">
                                 Pengurus RT
                                 <span className="block font-normal text-muted-foreground">Verifikasi warga</span>
                             </span>
@@ -173,8 +173,8 @@ function LoginCard() {
                     </Button>
                     <Button variant="outline" size="sm" className="justify-start gap-2 px-3" asChild>
                         <a href="/admin-rw">
-                            <span className="grid size-6 place-items-center rounded-lg bg-amber-100 text-[0.6rem] font-extrabold text-amber-700">RW</span>
-                            <span className="text-left text-[0.7rem] leading-tight font-semibold">
+                            <span className="grid size-6 place-items-center rounded-lg bg-amber-100 text-[0.8125rem] font-extrabold text-amber-700">RW</span>
+                            <span className="text-left text-[0.875rem] leading-tight font-semibold">
                                 Pengurus RW
                                 <span className="block font-normal text-muted-foreground">Konsolidasi data</span>
                             </span>
@@ -182,12 +182,12 @@ function LoginCard() {
                     </Button>
                 </div>
 
-                <p className="mt-4 text-center text-[0.65rem] leading-relaxed text-muted-foreground">
+                <p className="mt-4 text-center text-[0.8125rem] leading-relaxed text-muted-foreground">
                     Prototipe: klik <span className="font-semibold text-foreground/80">Masuk ke Portal</span> dengan
                     kredensial apa pun untuk membuka demo dasbor warga.
                 </p>
 
-                <p className="mt-4 flex items-center justify-center gap-1.5 text-[0.65rem] text-muted-foreground">
+                <p className="mt-4 flex items-center justify-center gap-1.5 text-[0.8125rem] text-muted-foreground">
                     <ShieldCheck className="size-3" aria-hidden="true" />
                     Data dilindungi UU PDP · TLS 1.3 · Enkripsi at rest
                 </p>
@@ -204,7 +204,7 @@ function LoginSection() {
             <div aria-hidden="true" className="absolute inset-y-0 right-0 -z-10 w-1/2 bg-grid-soft opacity-30 [mask-image:linear-gradient(to_left,black,transparent)]" />
             <div className="container-page grid gap-10 lg:grid-cols-[1fr_420px] lg:items-start lg:gap-16">
                 <div>
-                    <Badge variant="soft" className="px-3 py-1 text-[0.7rem] tracking-wide uppercase">
+                    <Badge variant="soft" className="px-3 py-1 text-[0.875rem] tracking-wide uppercase">
                         Gerbang Masuk
                     </Badge>
                     <h2 className="mt-4 text-2xl font-bold sm:text-3xl lg:text-[2rem]">

@@ -38,11 +38,11 @@ function UsulanPerRt() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Rekap usulan per RT</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Sesuaikan usulan RT dengan kuota program yang ditetapkan RW
                     </p>
                 </div>
-                <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                     <Download aria-hidden="true" />
                     Ekspor
                 </Button>
@@ -54,7 +54,7 @@ function UsulanPerRt() {
                         key={item.id}
                         size="sm"
                         variant={filter === item.id ? 'default' : 'outline'}
-                        className="h-7 px-2.5 text-[0.62rem]"
+                        className="h-7 px-2.5 text-[0.8125rem]"
                         onClick={() => setFilter(item.id)}
                     >
                         {item.label}
@@ -71,11 +71,11 @@ function UsulanPerRt() {
                             <li key={rt.rt} className="py-2.5">
                                 <div className="flex flex-wrap items-center gap-2">
                                     <RtTag>{rt.rt}</RtTag>
-                                    <span className="text-[0.62rem] text-muted-foreground">
+                                    <span className="text-[0.8125rem] text-muted-foreground">
                                         {rt.disetujui}/{rt.usulan} usulan disetujui
                                     </span>
                                     {selisih > 0 ? (
-                                        <Badge className="border-transparent bg-amber-100 text-[0.52rem] text-amber-800">
+                                        <Badge className="border-transparent bg-amber-100 text-[0.75rem] text-amber-800">
                                             −{selisih} di luar kuota
                                         </Badge>
                                     ) : (
@@ -85,13 +85,13 @@ function UsulanPerRt() {
                                         <div className="ml-auto flex gap-1.5">
                                             <Button
                                                 size="sm"
-                                                className="h-6 px-2 text-[0.56rem]"
+                                                className="h-6 px-2 text-[0.75rem]"
                                                 onClick={() => setujuiSemua(rt.rt)}
                                             >
                                                 <Check aria-hidden="true" />
                                                 Setujui semua
                                             </Button>
-                                            <Button size="sm" variant="outline" className="h-6 px-2 text-[0.56rem]">
+                                            <Button size="sm" variant="outline" className="h-6 px-2 text-[0.75rem]">
                                                 <X aria-hidden="true" />
                                                 Tinjau
                                             </Button>
@@ -107,7 +107,7 @@ function UsulanPerRt() {
                                         style={{ width: `${percent(rt.disetujui, rt.usulan)}%` }}
                                     />
                                 </div>
-                                <div className="mt-1 flex flex-wrap items-center gap-x-2 text-[0.58rem] text-muted-foreground">
+                                <div className="mt-1 flex flex-wrap items-center gap-x-2 text-[0.75rem] text-muted-foreground">
                                     <span className="font-semibold text-foreground/70">{rt.alokasi}</span>
                                     <span>· {rt.catatan}</span>
                                 </div>

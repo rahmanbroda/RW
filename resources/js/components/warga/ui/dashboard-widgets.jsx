@@ -17,10 +17,10 @@ function StatTile({ icon: Icon, label, value, hint, tone = 'brand', className })
                 <span className={cn('grid size-9 shrink-0 place-items-center rounded-xl', toneStyles[tone])}>
                     <Icon className="size-4" aria-hidden="true" />
                 </span>
-                {hint ? <Badge variant="secondary" className="text-[0.6rem]">{hint}</Badge> : null}
+                {hint ? <Badge variant="secondary" className="text-[0.8125rem]">{hint}</Badge> : null}
             </div>
             <p className="mt-3 font-display text-xl font-extrabold tracking-tight tabular-nums">{value}</p>
-            <p className="mt-0.5 text-[0.7rem] leading-snug text-muted-foreground">{label}</p>
+            <p className="mt-0.5 text-[0.875rem] leading-snug text-muted-foreground">{label}</p>
         </div>
     );
 }
@@ -30,7 +30,7 @@ function PageHeader({ eyebrow, title, description, action, children }) {
         <div className="flex flex-col gap-4 rounded-3xl border bg-card p-5 shadow-xs sm:flex-row sm:items-center sm:justify-between sm:p-6">
             <div className="min-w-0">
                 {eyebrow ? (
-                    <Badge variant="soft" className="mb-2 px-2.5 py-0.5 text-[0.62rem] tracking-wide uppercase">
+                    <Badge variant="soft" className="mb-2 px-2.5 py-0.5 text-[0.8125rem] tracking-wide uppercase">
                         {eyebrow}
                     </Badge>
                 ) : null}
@@ -89,7 +89,7 @@ function StatusBadge({ status, className }) {
     const config = statusConfig[status] ?? { label: status, className: 'bg-muted text-muted-foreground' };
 
     return (
-        <Badge className={cn('border-transparent text-[0.62rem] font-bold', config.className, className)}>
+        <Badge className={cn('border-transparent text-[0.8125rem] font-bold', config.className, className)}>
             {config.label}
         </Badge>
     );

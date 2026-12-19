@@ -15,7 +15,7 @@ function AdminRwSidebar({ onNavigate }) {
                 </span>
                 <div className="min-w-0 leading-tight">
                     <p className="truncate text-sm font-extrabold tracking-tight">SIWARGA</p>
-                    <p className="truncate text-[0.68rem] font-medium text-muted-foreground">Ruang Pengurus RW</p>
+                    <p className="truncate text-[0.875rem] font-medium text-muted-foreground">Ruang Pengurus RW</p>
                 </div>
             </div>
 
@@ -25,7 +25,7 @@ function AdminRwSidebar({ onNavigate }) {
                 </span>
                 <div className="min-w-0">
                     <p className="truncate text-xs font-extrabold">{adminRwPengurus.name}</p>
-                    <p className="truncate text-[0.65rem] text-muted-foreground">
+                    <p className="truncate text-[0.8125rem] text-muted-foreground">
                         {adminRwPengurus.role} · {adminRwPengurus.rw}
                     </p>
                 </div>
@@ -34,7 +34,7 @@ function AdminRwSidebar({ onNavigate }) {
             <nav aria-label="Navigasi portal pengurus RW" className="flex-1 overflow-y-auto px-3 pb-4">
                 {adminRwNavGroups.map((group) => (
                     <div key={group.label} className="mb-5">
-                        <p className="px-2.5 pb-1.5 text-[0.62rem] font-bold tracking-wider text-muted-foreground uppercase">
+                        <p className="px-2.5 pb-1.5 text-[0.8125rem] font-bold tracking-wider text-muted-foreground uppercase">
                             {group.label}
                         </p>
                         <ul className="space-y-0.5">
@@ -68,18 +68,18 @@ function AdminRwSidebar({ onNavigate }) {
 
             <div className="mx-4 mb-4 space-y-2">
                 <div className="rounded-2xl border bg-background/70 p-3">
-                    <p className="flex items-center gap-1.5 text-[0.7rem] font-extrabold">
+                    <p className="flex items-center gap-1.5 text-[0.875rem] font-extrabold">
                         <LifeBuoy className="size-3.5 text-brand" aria-hidden="true" />
                         Pendamping RT
                     </p>
-                    <p className="mt-1 text-[0.65rem] leading-relaxed text-muted-foreground">
+                    <p className="mt-1 text-[0.8125rem] leading-relaxed text-muted-foreground">
                         Koordinasikan pengurus RT melalui grup WhatsApp 8 Ketua RT.
                     </p>
                     <a
                         href="https://wa.me/6281320001102"
                         target="_blank"
                         rel="noreferrer"
-                        className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-2.5 py-1 text-[0.65rem] font-bold text-brand"
+                        className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-2.5 py-1 text-[0.8125rem] font-bold text-brand"
                     >
                         <PhoneCall className="size-3" aria-hidden="true" />
                         0813-2000-1102
@@ -87,7 +87,7 @@ function AdminRwSidebar({ onNavigate }) {
                 </div>
                 <Link
                     href="/admin"
-                    className="flex items-center justify-between rounded-xl px-2.5 py-2 text-[0.7rem] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+                    className="flex items-center justify-between rounded-xl px-2.5 py-2 text-[0.875rem] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
                 >
                     Masuk ruang pengurus RT
                     <ArrowUpRight className="size-3.5" aria-hidden="true" />

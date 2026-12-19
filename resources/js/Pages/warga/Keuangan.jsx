@@ -63,11 +63,11 @@ function Keuangan() {
                             <ShieldCheck className="size-4" aria-hidden="true" />
                             Hak audit warga
                         </p>
-                        <p className="mt-1.5 text-[0.68rem] leading-relaxed text-emerald-800/85">
+                        <p className="mt-1.5 text-[0.875rem] leading-relaxed text-emerald-800/85">
                             Setiap warga berhak meminta klarifikasi atas transaksi kas. Buku kas disahkan dalam rapat
                             pleno RW setiap awal bulan.
                         </p>
-                        <ul className="mt-3 space-y-1.5 text-[0.65rem] text-emerald-900">
+                        <ul className="mt-3 space-y-1.5 text-[0.8125rem] text-emerald-900">
                             {[
                                 'Nota/struk wajib diunggah pengurus',
                                 'Saldo real-time, bukan laporan akhir bulan',

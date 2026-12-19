@@ -135,7 +135,7 @@ function Hero() {
             <div className="overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-teal-800 to-emerald-950 text-white">
               <div className="flex items-center justify-between px-5 pt-5">
                 <div>
-                  <p className="text-[0.7rem] font-semibold tracking-wider text-emerald-200/80 uppercase">
+                  <p className="text-[0.875rem] font-semibold tracking-wider text-emerald-200/80 uppercase">
                     Kas Lingkungan
                   </p>
                   <p className="mt-1 text-2xl font-extrabold tracking-tight">
@@ -151,11 +151,11 @@ function Hero() {
 
               <div className="mt-4 grid grid-cols-2 gap-2 px-5">
                 <div className="rounded-xl bg-white/10 px-3 py-2.5 backdrop-blur">
-                  <p className="text-[0.65rem] text-emerald-100/70">Pemasukan Des</p>
+                  <p className="text-[0.8125rem] text-emerald-100/70">Pemasukan Des</p>
                   <p className="text-sm font-bold">{formatCompactRupiah(transparency.rwInflow)}</p>
                 </div>
                 <div className="rounded-xl bg-white/10 px-3 py-2.5 backdrop-blur">
-                  <p className="text-[0.65rem] text-emerald-100/70">Pengeluaran Des</p>
+                  <p className="text-[0.8125rem] text-emerald-100/70">Pengeluaran Des</p>
                   <p className="text-sm font-bold">{formatCompactRupiah(transparency.rwOutflow)}</p>
                 </div>
               </div>
@@ -171,13 +171,13 @@ function Hero() {
                     style={{ width: `${paidPercent}%` }}
                   />
                 </div>
-                <p className="mt-1.5 text-[0.68rem] text-muted-foreground">
+                <p className="mt-1.5 text-[0.875rem] text-muted-foreground">
                   {formatNumber(transparency.paidHouseholds)} dari{' '}
                   {formatNumber(transparency.totalHouseholds)} KK sudah membayar
                 </p>
 
                 <div className="mt-4 space-y-2">
-                  <p className="text-[0.68rem] font-bold tracking-wide text-muted-foreground uppercase">
+                  <p className="text-[0.875rem] font-bold tracking-wide text-muted-foreground uppercase">
                     Pengumuman terbaru
                   </p>
                   {announcements.slice(0, 2).map((item) => (
@@ -188,7 +188,7 @@ function Hero() {
                       <span className={`mt-1.5 size-1.5 shrink-0 rounded-full ${urgencyDot[item.urgency]}`} />
                       <div className="min-w-0">
                         <p className="line-clamp-1 text-xs font-semibold">{item.title}</p>
-                        <p className="mt-0.5 text-[0.65rem] text-muted-foreground">{item.time}</p>
+                        <p className="mt-0.5 text-[0.8125rem] text-muted-foreground">{item.time}</p>
                       </div>
                     </div>
                   ))}
@@ -204,9 +204,9 @@ function Hero() {
               </span>
               <div>
                 <p className="text-xs font-bold">Surat domisili disetujui</p>
-                <p className="text-[0.68rem] text-muted-foreground">RT 03 → RW · 6 jam</p>
+                <p className="text-[0.875rem] text-muted-foreground">RT 03 → RW · 6 jam</p>
               </div>
-              <Badge variant="soft" className="ml-1 text-[0.62rem]">
+              <Badge variant="soft" className="ml-1 text-[0.8125rem]">
                 TTD
               </Badge>
             </div>
@@ -215,7 +215,7 @@ function Hero() {
           <div className="absolute -top-4 -right-2 hidden sm:block lg:-right-5">
             <div className="flex items-center gap-2 rounded-full border border-border/70 bg-white/95 px-3.5 py-2 shadow-lg shadow-teal-900/10 backdrop-blur">
               <BellRing className="size-3.5 text-amber-600" aria-hidden="true" />
-              <span className="text-[0.7rem] font-bold">Tagihan Desember terkirim via WhatsApp</span>
+              <span className="text-[0.875rem] font-bold">Tagihan Desember terkirim via WhatsApp</span>
             </div>
           </div>
         </div>

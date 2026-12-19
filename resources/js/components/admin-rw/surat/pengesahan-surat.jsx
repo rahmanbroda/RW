@@ -59,11 +59,11 @@ function PengesahanSurat() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Antrean pengesahan surat</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Sudah diverifikasi RT, menunggu nomor &amp; tanda tangan RW
                     </p>
                 </div>
-                <Badge variant="secondary" className="text-[0.6rem]">
+                <Badge variant="secondary" className="text-[0.8125rem]">
                     {rows.filter((item) => item.status === 'menunggu_rw').length} menunggu
                 </Badge>
             </div>
@@ -74,11 +74,11 @@ function PengesahanSurat() {
                         key={item.id}
                         size="sm"
                         variant={tab === item.id ? 'default' : 'outline'}
-                        className="h-8 px-2.5 text-[0.62rem]"
+                        className="h-8 px-2.5 text-[0.8125rem]"
                         onClick={() => setTab(item.id)}
                     >
                         {item.label}
-                        <span className="font-mono text-[0.58rem] opacity-70">
+                        <span className="font-mono text-[0.75rem] opacity-70">
                             {rows.filter((row) => row.status === item.id).length}
                         </span>
                     </Button>
@@ -103,20 +103,20 @@ function PengesahanSurat() {
                                     >
                                         <div className="flex items-center justify-between gap-2">
                                             <span className="flex min-w-0 items-center gap-1.5">
-                                                <span className="truncate text-[0.7rem] font-extrabold">
+                                                <span className="truncate text-[0.875rem] font-extrabold">
                                                     {item.title}
                                                 </span>
-                                                <Badge variant="secondary" className="font-mono text-[0.5rem]">
+                                                <Badge variant="secondary" className="font-mono text-[0.75rem]">
                                                     {item.code}
                                                 </Badge>
                                             </span>
                                             <RwStatusPill status={item.status} />
                                         </div>
-                                        <p className="flex items-center gap-1.5 truncate text-[0.62rem] text-muted-foreground">
+                                        <p className="flex items-center gap-1.5 truncate text-[0.8125rem] text-muted-foreground">
                                             <RtTag>{item.rt}</RtTag>
                                             <span className="truncate">{item.pemohon}</span>
                                         </p>
-                                        <p className="truncate text-[0.58rem] text-muted-foreground">
+                                        <p className="truncate text-[0.75rem] text-muted-foreground">
                                             {item.id} · {item.diteruskanRt}
                                         </p>
                                     </button>

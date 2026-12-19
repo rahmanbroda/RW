@@ -27,15 +27,15 @@ function KartuPembayaran() {
                         <Clock className="size-6" aria-hidden="true" />
                     </span>
                     <p className="text-sm font-extrabold text-sky-900">Bukti pembayaran terkirim</p>
-                    <p className="text-[0.68rem] text-sky-800">
+                    <p className="text-[0.875rem] text-sky-800">
                         {formatRupiah(tagihanSaatIni.total)} · {tagihanSaatIni.periode}
                     </p>
-                    <Badge className="border-transparent bg-white font-mono text-[0.6rem] text-sky-800">
+                    <Badge className="border-transparent bg-white font-mono text-[0.8125rem] text-sky-800">
                         Menunggu verifikasi
                     </Badge>
                 </div>
 
-                <dl className="mt-3 space-y-1.5 rounded-2xl border bg-background/60 p-3 text-[0.65rem]">
+                <dl className="mt-3 space-y-1.5 rounded-2xl border bg-background/60 p-3 text-[0.8125rem]">
                     {[
                         ['Bukti', bukti],
                         ['Rekening tujuan', `${tagihanSaatIni.rekening.bank} ${tagihanSaatIni.rekening.nomor}`],
@@ -49,9 +49,9 @@ function KartuPembayaran() {
                     ))}
                 </dl>
 
-                <p className="mt-2 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-[0.62rem] leading-relaxed text-amber-900">
-                    Bendahara {warga.rt} memverifikasi bukti maksimal 1×24 jam. Kuitansi digital terbit otomatis setelah
-                    pembayaran diverifikasi.
+                <p className="mt-2 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-[0.8125rem] leading-relaxed text-amber-900">
+                    Bendahara {warga.rt} memverifikasi bukti maksimal 1×24 jam. Kuitansi digital otomatis menyusul pada
+                    Fase 2; sementara ini pengurus menerbitkan kuitansi manual saat pembayaran diverifikasi.
                 </p>
 
                 <div className="mt-3 grid gap-2 sm:grid-cols-2">
@@ -65,7 +65,7 @@ function KartuPembayaran() {
                         </a>
                     </Button>
                 </div>
-                <p className="mt-2 text-center text-[0.6rem] text-muted-foreground">
+                <p className="mt-2 text-center text-[0.8125rem] text-muted-foreground">
                     Status verifikasi juga dikirim ke WhatsApp {warga.phone}.
                 </p>
             </section>
@@ -77,23 +77,23 @@ function KartuPembayaran() {
             <div className="flex flex-wrap items-start justify-between gap-2">
                 <div>
                     <p className="text-sm font-extrabold">Tagihan {tagihanSaatIni.periode}</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Jatuh tempo {tagihanSaatIni.jatuhTempo} · {warga.rt}
                     </p>
                 </div>
-                <Badge className="border-transparent bg-amber-100 text-[0.62rem] text-amber-800">Belum dibayar</Badge>
+                <Badge className="border-transparent bg-amber-100 text-[0.8125rem] text-amber-800">Belum dibayar</Badge>
             </div>
 
             <p className="mt-4 font-display text-3xl font-extrabold tracking-tight tabular-nums">
                 {formatRupiah(tagihanSaatIni.total)}
             </p>
 
-            <ul className="mt-3 space-y-1.5 rounded-2xl border bg-background/60 p-3 text-[0.7rem]">
+            <ul className="mt-3 space-y-1.5 rounded-2xl border bg-background/60 p-3 text-[0.875rem]">
                 {tagihanSaatIni.rincian.map((item) => (
                     <li key={item.label} className="flex items-center justify-between gap-2">
                         <span className="text-muted-foreground">
                             {item.label}
-                            <span className="ml-1 rounded bg-muted px-1 py-px text-[0.52rem] font-bold">
+                            <span className="ml-1 rounded bg-muted px-1 py-0.5 text-[0.75rem] font-bold">
                                 {item.scope}
                             </span>
                         </span>
@@ -118,7 +118,7 @@ function KartuPembayaran() {
                 )}
             </Button>
 
-            <p className="mt-2 text-center text-[0.6rem] text-muted-foreground">
+            <p className="mt-2 text-center text-[0.8125rem] text-muted-foreground">
                 Pembayaran diverifikasi manual oleh Bendahara {warga.rt}.
             </p>
         </section>

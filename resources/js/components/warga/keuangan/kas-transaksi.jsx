@@ -13,7 +13,7 @@ function KasTransaksi() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Buku kas {kasSummary.rt.code}</p>
-                    <p className="text-[0.68rem] text-muted-foreground">Mutasi Desember 2026 · dapat diaudit warga</p>
+                    <p className="text-[0.875rem] text-muted-foreground">Mutasi Desember 2026 · dapat diaudit warga</p>
                 </div>
                 <div className="flex gap-1.5" role="group" aria-label="Filter mutasi kas">
                     {[
@@ -25,7 +25,7 @@ function KasTransaksi() {
                             key={item.id}
                             size="sm"
                             variant={filter === item.id ? 'default' : 'outline'}
-                            className="h-7 px-2.5 text-[0.65rem]"
+                            className="h-7 px-2.5 text-[0.8125rem]"
                             onClick={() => setFilter(item.id)}
                         >
                             {item.label}
@@ -53,14 +53,14 @@ function KasTransaksi() {
                                 )}
                             </span>
                             <div className="min-w-0 flex-1">
-                                <p className="truncate text-[0.72rem] font-bold">{item.description}</p>
-                                <p className="truncate text-[0.6rem] text-muted-foreground">
+                                <p className="truncate text-[0.875rem] font-bold">{item.description}</p>
+                                <p className="truncate text-[0.8125rem] text-muted-foreground">
                                     {item.date} · {item.category} · {item.ref}
                                 </p>
                             </div>
                             <span
                                 className={cn(
-                                    'shrink-0 text-[0.72rem] font-extrabold tabular-nums',
+                                    'shrink-0 text-[0.875rem] font-extrabold tabular-nums',
                                     masuk ? 'text-emerald-700' : 'text-amber-700',
                                 )}
                             >
@@ -74,7 +74,7 @@ function KasTransaksi() {
 
             <div className="mt-3 flex items-start gap-2 rounded-xl border border-sky-200 bg-sky-50 p-2.5">
                 <Info className="mt-0.5 size-3.5 shrink-0 text-sky-700" aria-hidden="true" />
-                <p className="text-[0.62rem] leading-relaxed text-sky-900">
+                <p className="text-[0.8125rem] leading-relaxed text-sky-900">
                     Setiap transaksi wajib dilengkapi kategori dan foto nota. Warga dapat meminta klarifikasi melalui
                     menu Aduan.
                 </p>

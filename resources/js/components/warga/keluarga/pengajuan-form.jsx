@@ -18,7 +18,7 @@ function PengajuanForm() {
     return (
         <section className="rounded-3xl border bg-card p-5 shadow-xs">
             <p className="text-sm font-extrabold">Ajukan pembaruan data</p>
-            <p className="mt-0.5 text-[0.68rem] text-muted-foreground">
+            <p className="mt-0.5 text-[0.875rem] text-muted-foreground">
                 Perubahan aktif setelah diverifikasi Ketua {warga.rt}.
             </p>
 
@@ -30,7 +30,7 @@ function PengajuanForm() {
                 }}
             >
                 <div className="space-y-1">
-                    <label htmlFor="jenis-pembaruan" className="text-[0.65rem] font-bold text-foreground/80">
+                    <label htmlFor="jenis-pembaruan" className="text-[0.8125rem] font-bold text-foreground/80">
                         Jenis pembaruan
                     </label>
                     <select
@@ -45,7 +45,7 @@ function PengajuanForm() {
                 </div>
 
                 <div className="space-y-1">
-                    <label htmlFor="anggota-pembaruan" className="text-[0.65rem] font-bold text-foreground/80">
+                    <label htmlFor="anggota-pembaruan" className="text-[0.8125rem] font-bold text-foreground/80">
                         Anggota keluarga
                     </label>
                     <select
@@ -59,7 +59,7 @@ function PengajuanForm() {
                 </div>
 
                 <div className="space-y-1">
-                    <label htmlFor="catatan-pembaruan" className="text-[0.65rem] font-bold text-foreground/80">
+                    <label htmlFor="catatan-pembaruan" className="text-[0.8125rem] font-bold text-foreground/80">
                         Keterangan perubahan
                     </label>
                     <textarea
@@ -70,7 +70,7 @@ function PengajuanForm() {
                     />
                 </div>
 
-                <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-dashed bg-background/60 px-3 py-2.5 text-[0.65rem] text-muted-foreground">
+                <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-dashed bg-background/60 px-3 py-2.5 text-[0.8125rem] text-muted-foreground">
                     <Upload className="size-3.5 shrink-0" aria-hidden="true" />
                     Unggah foto KTP / KK (JPG, PNG, maks. 2 MB)
                     <input type="file" className="sr-only" accept="image/*,.pdf" />
@@ -84,7 +84,7 @@ function PengajuanForm() {
                 {submitted ? (
                     <p
                         role="status"
-                        className="rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-[0.65rem] leading-relaxed text-emerald-900"
+                        className="rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-[0.8125rem] leading-relaxed text-emerald-900"
                     >
                         Prototipe: pengajuan dicatat secara lokal. Pada sistem nyata, pengajuan masuk ke antrean
                         verifikasi {warga.rt}.

@@ -60,8 +60,9 @@ export const suratRwAntrean = [
         sla: 'Selesai',
         status: 'selesai',
         lampiran: ['ktp.pdf', 'foto-usaha.jpg'],
-        nomorRw: '0128/SKU/RW05/XI/2026',
-        catatan: 'Disahkan 29 Nov 2026, ditandatangani manual oleh Ketua RW.',
+        nomorRw: null,
+        nomorRt: '0128/SKU/RT06/XI/2026',
+        catatan: 'Cukup RT — diterbitkan & ditandatangani manual Ketua RT-06. RW hanya menerima rekap.',
     },
     {
         id: 'SP-2026-0117',
@@ -76,8 +77,9 @@ export const suratRwAntrean = [
         sla: 'Selesai',
         status: 'selesai',
         lampiran: ['surat-keterangan-medis.pdf'],
-        nomorRw: '0117/SKM/RW05/XI/2026',
-        catatan: 'Disahkan 2 Nov 2026 pukul 10.20.',
+        nomorRw: null,
+        nomorRt: '0117/SKM/RT01/XI/2026',
+        catatan: 'Cukup RT — diterbitkan & ditandatangani manual Ketua RT-01.',
     },
     {
         id: 'SP-2026-0166',

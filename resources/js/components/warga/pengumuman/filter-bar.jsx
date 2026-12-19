@@ -48,7 +48,7 @@ function FilterBar({ filter, setFilter, scope, setScope }) {
                         key={item.id}
                         size="sm"
                         variant={filter === item.id ? 'default' : 'outline'}
-                        className="h-7 px-3 text-[0.65rem]"
+                        className="h-7 px-3 text-[0.8125rem]"
                         onClick={() => setFilter(item.id)}
                     >
                         {item.label}
@@ -61,7 +61,7 @@ function FilterBar({ filter, setFilter, scope, setScope }) {
                         key={item.id}
                         size="sm"
                         variant={scope === item.id ? 'secondary' : 'ghost'}
-                        className="h-7 px-2.5 text-[0.65rem]"
+                        className="h-7 px-2.5 text-[0.8125rem]"
                         onClick={() => setScope(item.id)}
                     >
                         {item.label}
@@ -83,16 +83,16 @@ function PengumumanItem({ item, open, onToggle }) {
                 </span>
                 <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-1.5">
-                        <Badge className={cn('border-transparent text-[0.55rem]', config.badge)}>{config.label}</Badge>
-                        <Badge variant="secondary" className="text-[0.55rem]">
+                        <Badge className={cn('border-transparent text-[0.75rem]', config.badge)}>{config.label}</Badge>
+                        <Badge variant="secondary" className="text-[0.75rem]">
                             {item.scope}
                         </Badge>
                         {!item.read ? (
-                            <span className="rounded-full bg-brand px-1.5 py-px text-[0.5rem] font-extrabold text-brand-foreground">
+                            <span className="rounded-full bg-brand px-1.5 py-0.5 text-[0.75rem] font-extrabold text-brand-foreground">
                                 Baru
                             </span>
                         ) : null}
-                        <span className="ml-auto flex items-center gap-1 text-[0.6rem] text-muted-foreground">
+                        <span className="ml-auto flex items-center gap-1 text-[0.8125rem] text-muted-foreground">
                             <Clock className="size-2.5" aria-hidden="true" />
                             {item.time}
                         </span>
@@ -103,17 +103,17 @@ function PengumumanItem({ item, open, onToggle }) {
                         aria-expanded={open}
                         className="mt-1 block w-full text-left"
                     >
-                        <span className="text-[0.78rem] leading-snug font-extrabold">{item.title}</span>
+                        <span className="text-[0.875rem] leading-snug font-extrabold">{item.title}</span>
                     </button>
                     <p
                         className={cn(
-                            'mt-1 text-[0.65rem] leading-relaxed text-muted-foreground',
+                            'mt-1 text-[0.8125rem] leading-relaxed text-muted-foreground',
                             !open && 'line-clamp-2',
                         )}
                     >
                         {item.body}
                     </p>
-                    <p className="mt-1.5 text-[0.58rem] font-semibold text-muted-foreground/80">
+                    <p className="mt-1.5 text-[0.75rem] font-semibold text-muted-foreground/80">
                         Dikirim oleh {item.sender}
                     </p>
                 </div>

@@ -6,10 +6,10 @@ function LangkahLampiran({ surat, lampiran, setLampiran, submitting, canSubmit, 
     return (
         <form className="mt-4 space-y-3" onSubmit={onSubmit}>
             <div className="rounded-xl border border-dashed bg-background/60 p-3">
-                <p className="text-[0.62rem] font-bold">Dokumen yang diminta</p>
+                <p className="text-[0.8125rem] font-bold">Dokumen yang diminta</p>
                 <ul className="mt-1.5 space-y-1">
                     {surat.documents.map((doc) => (
-                        <li key={doc} className="flex items-center gap-1.5 text-[0.62rem] text-muted-foreground">
+                        <li key={doc} className="flex items-center gap-1.5 text-[0.8125rem] text-muted-foreground">
                             <CheckCircle2
                                 className={cn(
                                     'size-3 shrink-0',
@@ -23,7 +23,7 @@ function LangkahLampiran({ surat, lampiran, setLampiran, submitting, canSubmit, 
                 </ul>
             </div>
 
-            <label className="flex cursor-pointer flex-col items-center gap-1.5 rounded-xl border border-dashed bg-background/60 px-3 py-5 text-center text-[0.65rem] text-muted-foreground transition-colors hover:border-brand/50 hover:bg-brand-soft/30">
+            <label className="flex cursor-pointer flex-col items-center gap-1.5 rounded-xl border border-dashed bg-background/60 px-3 py-5 text-center text-[0.8125rem] text-muted-foreground transition-colors hover:border-brand/50 hover:bg-brand-soft/30">
                 <Upload className="size-5 text-brand" aria-hidden="true" />
                 <span className="font-bold text-foreground">Unggah dokumen pendukung</span>
                 <span>JPG, PNG, atau PDF · maks. 2 MB per file</span>
@@ -44,7 +44,7 @@ function LangkahLampiran({ surat, lampiran, setLampiran, submitting, canSubmit, 
                     {lampiran.map((name) => (
                         <li
                             key={name}
-                            className="flex items-center justify-between gap-2 rounded-lg bg-muted/60 px-2.5 py-1.5 text-[0.62rem]"
+                            className="flex items-center justify-between gap-2 rounded-lg bg-muted/60 px-2.5 py-1.5 text-[0.8125rem]"
                         >
                             <span className="truncate font-semibold">{name}</span>
                             <button

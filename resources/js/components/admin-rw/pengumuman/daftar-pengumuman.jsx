@@ -28,9 +28,9 @@ function DaftarPengumumanRw({ tambahan = [] }) {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Riwayat siaran RW</p>
-                    <p className="text-[0.68rem] text-muted-foreground">Urut dari yang terbaru</p>
+                    <p className="text-[0.875rem] text-muted-foreground">Urut dari yang terbaru</p>
                 </div>
-                <Badge variant="secondary" className="text-[0.6rem]">
+                <Badge variant="secondary" className="text-[0.8125rem]">
                     {rows.length} pengumuman
                 </Badge>
             </div>
@@ -41,7 +41,7 @@ function DaftarPengumumanRw({ tambahan = [] }) {
                         key={item.id}
                         size="sm"
                         variant={filter === item.id ? 'default' : 'outline'}
-                        className="h-7 px-2.5 text-[0.62rem]"
+                        className="h-7 px-2.5 text-[0.8125rem]"
                         onClick={() => setFilter(item.id)}
                     >
                         {item.label}
@@ -65,16 +65,16 @@ function DaftarPengumumanRw({ tambahan = [] }) {
                                 <UrgencyPill urgency={item.urgency} />
                                 <TargetScopeTag scope={item.targetScope} />
                                 <RwStatusPill status={item.status} />
-                                <span className="flex items-center gap-1 text-[0.58rem] text-muted-foreground">
+                                <span className="flex items-center gap-1 text-[0.75rem] text-muted-foreground">
                                     <Clock className="size-2.5" aria-hidden="true" />
                                     {item.publishedAt}
                                 </span>
                             </div>
-                            <p className="mt-1 text-[0.74rem] leading-snug font-extrabold">{item.title}</p>
-                            <p className="mt-0.5 line-clamp-2 text-[0.62rem] leading-relaxed text-muted-foreground">
+                            <p className="mt-1 text-[0.875rem] leading-snug font-extrabold">{item.title}</p>
+                            <p className="mt-0.5 line-clamp-2 text-[0.8125rem] leading-relaxed text-muted-foreground">
                                 {item.body}
                             </p>
-                            <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.58rem] text-muted-foreground">
+                            <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.75rem] text-muted-foreground">
                                 <span>Target: {item.target}</span>
                                 <span>Pengirim: {item.sender}</span>
                                 {item.status === 'terkirim' ? (
@@ -85,17 +85,17 @@ function DaftarPengumumanRw({ tambahan = [] }) {
                             </div>
                             <div className="mt-2 flex flex-wrap items-center gap-1.5">
                                 {item.channel.map((channel) => (
-                                    <Badge key={channel} variant="outline" className="text-[0.52rem]">
+                                    <Badge key={channel} variant="outline" className="text-[0.75rem]">
                                         {channel}
                                     </Badge>
                                 ))}
                                 {item.status === 'draft' ? (
-                                    <Button size="sm" className="ml-auto h-6 px-2 text-[0.56rem]">
+                                    <Button size="sm" className="ml-auto h-6 px-2 text-[0.75rem]">
                                         <Megaphone aria-hidden="true" />
                                         Terbitkan
                                     </Button>
                                 ) : (
-                                    <Button size="sm" variant="ghost" className="ml-auto h-6 px-2 text-[0.56rem]">
+                                    <Button size="sm" variant="ghost" className="ml-auto h-6 px-2 text-[0.75rem]">
                                         <Eye aria-hidden="true" />
                                         Statistik per RT
                                     </Button>

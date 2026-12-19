@@ -11,7 +11,7 @@ function DemografiPanel() {
         <div className="space-y-4">
             <section className="rounded-3xl border bg-card p-5 shadow-xs">
                 <p className="text-sm font-extrabold">Komposisi demografi</p>
-                <p className="text-[0.68rem] text-muted-foreground">Data agregat RT-03 · Desember 2026</p>
+                <p className="text-[0.875rem] text-muted-foreground">Data agregat RT-03 · Desember 2026</p>
 
                 <div className="mt-3 flex h-3 overflow-hidden rounded-full bg-muted">
                     {demografi.gender.map((item) => (
@@ -23,7 +23,7 @@ function DemografiPanel() {
                         />
                     ))}
                 </div>
-                <div className="mt-1.5 flex justify-between text-[0.6rem] text-muted-foreground">
+                <div className="mt-1.5 flex justify-between text-[0.8125rem] text-muted-foreground">
                     {demografi.gender.map((item) => (
                         <span key={item.label}>
                             <span className="font-bold text-foreground">{item.value}</span> {item.label}
@@ -65,23 +65,23 @@ function DemografiPanel() {
 
                 <div className="mt-3 grid grid-cols-3 gap-2 border-t pt-3 text-center">
                     <div>
-                        <p className="flex items-center justify-center gap-1 text-[0.58rem] text-muted-foreground">
+                        <p className="flex items-center justify-center gap-1 text-[0.75rem] text-muted-foreground">
                             <Building2 className="size-3" aria-hidden="true" />
                             Tetap
                         </p>
-                        <p className="text-[0.78rem] font-extrabold tabular-nums">
+                        <p className="text-[0.875rem] font-extrabold tabular-nums">
                             {demografi.tinggal[0]?.value ?? 0}
                         </p>
                     </div>
                     <div>
-                        <p className="text-[0.58rem] text-muted-foreground">Kontrak</p>
-                        <p className="text-[0.78rem] font-extrabold tabular-nums">
+                        <p className="text-[0.75rem] text-muted-foreground">Kontrak</p>
+                        <p className="text-[0.875rem] font-extrabold tabular-nums">
                             {demografi.tinggal[1]?.value ?? 0}
                         </p>
                     </div>
                     <div>
-                        <p className="text-[0.58rem] text-muted-foreground">Kos</p>
-                        <p className="text-[0.78rem] font-extrabold tabular-nums">
+                        <p className="text-[0.75rem] text-muted-foreground">Kos</p>
+                        <p className="text-[0.875rem] font-extrabold tabular-nums">
                             {demografi.tinggal[2]?.value ?? 0}
                         </p>
                     </div>
@@ -89,11 +89,11 @@ function DemografiPanel() {
             </section>
 
             <section className="rounded-3xl border border-amber-200 bg-amber-50 p-4">
-                <p className="flex items-center gap-1.5 text-[0.72rem] font-extrabold text-amber-900">
+                <p className="flex items-center gap-1.5 text-[0.875rem] font-extrabold text-amber-900">
                     <Users className="size-3.5" aria-hidden="true" />
                     Kelompok prioritas
                 </p>
-                <p className="mt-1 text-[0.62rem] leading-relaxed text-amber-900/85">
+                <p className="mt-1 text-[0.8125rem] leading-relaxed text-amber-900/85">
                     {kependudukanRingkas.lansia} lansia dan {kependudukanRingkas.balita} balita terdata sebagai
                     kelompok prioritas program kesehatan & bansos. Data dipakai lintas modul Posyandu dan usulan bansos.
                 </p>

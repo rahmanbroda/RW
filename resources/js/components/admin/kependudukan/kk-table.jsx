@@ -42,11 +42,11 @@ function KKTable({ selectedId, onSelect }) {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Daftar kartu keluarga</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         NIK dan nomor KK ditampilkan tersamar sesuai UU PDP
                     </p>
                 </div>
-                <Badge variant="secondary" className="text-[0.6rem]">
+                <Badge variant="secondary" className="text-[0.8125rem]">
                     {rows.length} dari {kkList.length} KK
                 </Badge>
             </div>
@@ -72,7 +72,7 @@ function KKTable({ selectedId, onSelect }) {
                             key={item.id}
                             size="sm"
                             variant={filter === item.id ? 'default' : 'outline'}
-                            className="h-8 px-2.5 text-[0.62rem]"
+                            className="h-8 px-2.5 text-[0.8125rem]"
                             onClick={() => setFilter(item.id)}
                         >
                             {item.label}
@@ -86,7 +86,7 @@ function KKTable({ selectedId, onSelect }) {
                 <div className="mt-3 -mx-1 overflow-x-auto">
                     <table className="w-full min-w-[34rem] border-separate border-spacing-y-1 px-1 text-left">
                         <thead>
-                            <tr className="text-[0.58rem] font-bold tracking-wide text-muted-foreground uppercase">
+                            <tr className="text-[0.75rem] font-bold tracking-wide text-muted-foreground uppercase">
                                 <th className="px-2 pb-1">Kepala keluarga</th>
                                 <th className="px-2 pb-1">Anggota</th>
                                 <th className="px-2 pb-1">Tinggal</th>
@@ -105,19 +105,19 @@ function KKTable({ selectedId, onSelect }) {
                                     onClick={() => onSelect(kk.id)}
                                 >
                                     <td className="rounded-l-xl px-2 py-2">
-                                        <p className="text-[0.72rem] font-bold">{kk.head}</p>
-                                        <p className="font-mono text-[0.58rem] text-muted-foreground">
+                                        <p className="text-[0.875rem] font-bold">{kk.head}</p>
+                                        <p className="font-mono text-[0.75rem] text-muted-foreground">
                                             {kk.id} · KK {maskNik(kk.number.replace(/\s/g, ''))}
                                         </p>
                                     </td>
-                                    <td className="px-2 py-2 text-[0.68rem] font-semibold tabular-nums">
+                                    <td className="px-2 py-2 text-[0.875rem] font-semibold tabular-nums">
                                         {kk.members} jiwa
                                     </td>
                                     <td className="px-2 py-2">
                                         <Badge
                                             variant="secondary"
                                             className={cn(
-                                                'text-[0.55rem]',
+                                                'text-[0.75rem]',
                                                 kk.tinggal === 'Tetap'
                                                     ? 'bg-teal-100 text-teal-800'
                                                     : 'bg-amber-100 text-amber-800',
@@ -131,11 +131,11 @@ function KKTable({ selectedId, onSelect }) {
                                     </td>
                                     <td className="rounded-r-xl px-2 py-2">
                                         {kk.bansos ? (
-                                            <Badge className="border-transparent bg-violet-100 text-[0.55rem] text-violet-700">
+                                            <Badge className="border-transparent bg-violet-100 text-[0.75rem] text-violet-700">
                                                 {kk.bansos}
                                             </Badge>
                                         ) : (
-                                            <span className="text-[0.6rem] text-muted-foreground">—</span>
+                                            <span className="text-[0.8125rem] text-muted-foreground">—</span>
                                         )}
                                     </td>
                                 </tr>

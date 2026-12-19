@@ -28,11 +28,11 @@ function JenisIuranPanel() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Jenis iuran aktif</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Total tagihan bulanan {formatRupiah(totalWajib)} per KK
                     </p>
                 </div>
-                <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                     <Plus aria-hidden="true" />
                     Jenis baru
                 </Button>
@@ -42,21 +42,21 @@ function JenisIuranPanel() {
                 {rows.map((item) => (
                     <li key={item.id} className="flex items-start gap-2.5 rounded-2xl border bg-background/60 p-3">
                         <div className="min-w-0 flex-1">
-                            <p className="flex flex-wrap items-center gap-1.5 text-[0.7rem] font-extrabold">
+                            <p className="flex flex-wrap items-center gap-1.5 text-[0.875rem] font-extrabold">
                                 <span className="truncate">{item.label}</span>
-                                <Badge className={cn('border-transparent text-[0.5rem]', typeTone[item.type])}>
+                                <Badge className={cn('border-transparent text-[0.75rem]', typeTone[item.type])}>
                                     {item.type}
                                 </Badge>
                             </p>
-                            <p className="truncate text-[0.6rem] text-muted-foreground">{item.description}</p>
-                            <p className="text-[0.65rem] font-bold tabular-nums">
+                            <p className="truncate text-[0.8125rem] text-muted-foreground">{item.description}</p>
+                            <p className="text-[0.8125rem] font-bold tabular-nums">
                                 {item.amount ? `${formatRupiah(item.amount)} / bulan` : 'Nominal fleksibel'}
                             </p>
                         </div>
                         <Button
                             size="sm"
                             variant={item.active ? 'brand' : 'outline'}
-                            className="h-7 shrink-0 px-2.5 text-[0.58rem]"
+                            className="h-7 shrink-0 px-2.5 text-[0.75rem]"
                             aria-pressed={item.active}
                             onClick={() => toggle(item.id)}
                         >

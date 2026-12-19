@@ -39,7 +39,7 @@ function Dashboard() {
                     <PengumumanAdminWidget />
                     <section className="rounded-3xl border border-emerald-200 bg-emerald-50 p-5 lg:col-span-2">
                         <p className="text-sm font-extrabold text-emerald-900">Prinsip kerja pengurus RT</p>
-                        <ul className="mt-2 grid gap-1.5 text-[0.65rem] text-emerald-900/85 sm:grid-cols-2">
+                        <ul className="mt-2 grid gap-1.5 text-[0.8125rem] text-emerald-900/85 sm:grid-cols-2">
                             {[
                                 'Setiap keputusan tercatat dengan jejak waktu dan pelaku.',
                                 'Data warga hanya dapat diakses pengurus RT-03.',

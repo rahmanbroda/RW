@@ -21,7 +21,7 @@ function TrenSetoran() {
             title="Realisasi setoran RT"
             description="6 bulan terakhir · agregat 8 RT"
             action={
-                <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                     <Download aria-hidden="true" />
                     Ekspor
                 </Button>
@@ -33,7 +33,7 @@ function TrenSetoran() {
 
                     return (
                         <div key={item.month} className="flex min-w-0 flex-1 flex-col items-center gap-1">
-                            <span className="text-[0.55rem] font-bold text-muted-foreground tabular-nums">
+                            <span className="text-[0.75rem] font-bold text-muted-foreground tabular-nums">
                                 {realized}%
                             </span>
                             <div className="relative flex h-28 w-full items-end justify-center gap-0.5 rounded-lg bg-muted/40 p-0.5">
@@ -52,13 +52,13 @@ function TrenSetoran() {
                                     title={`Terkumpul ${formatCompactRupiah(item.collected)}`}
                                 />
                             </div>
-                            <span className="text-[0.6rem] font-semibold text-muted-foreground">{item.month}</span>
+                            <span className="text-[0.8125rem] font-semibold text-muted-foreground">{item.month}</span>
                         </div>
                     );
                 })}
             </div>
 
-            <div className="mt-3 flex flex-wrap items-center gap-3 text-[0.58rem] text-muted-foreground">
+            <div className="mt-3 flex flex-wrap items-center gap-3 text-[0.75rem] text-muted-foreground">
                 <span className="flex items-center gap-1.5">
                     <span className="size-2 rounded-sm bg-border" aria-hidden="true" />
                     Target
@@ -89,7 +89,7 @@ function KonfigurasiIuranRw() {
             title="Konfigurasi iuran kolektif RW"
             description={`Total ${formatRupiah(totalAktif)} / KK / bulan ditagihkan ke kas RT`}
             action={
-                <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                     <Settings2 aria-hidden="true" />
                     Ubah
                 </Button>
@@ -99,18 +99,18 @@ function KonfigurasiIuranRw() {
                 {rows.map((item) => (
                     <li key={item.id} className="flex items-start gap-2.5 rounded-2xl border bg-background/60 p-3">
                         <div className="min-w-0 flex-1">
-                            <p className="flex flex-wrap items-center gap-1.5 text-[0.7rem] font-extrabold">
+                            <p className="flex flex-wrap items-center gap-1.5 text-[0.875rem] font-extrabold">
                                 <span className="truncate">{item.label}</span>
-                                <Badge className={cn('border-transparent text-[0.5rem]', toneMap[item.tone])}>
+                                <Badge className={cn('border-transparent text-[0.75rem]', toneMap[item.tone])}>
                                     {formatRupiah(item.amount)} {item.per}
                                 </Badge>
                             </p>
-                            <p className="truncate text-[0.6rem] text-muted-foreground">{item.description}</p>
+                            <p className="truncate text-[0.8125rem] text-muted-foreground">{item.description}</p>
                         </div>
                         <Button
                             size="sm"
                             variant={item.active ? 'brand' : 'outline'}
-                            className="h-7 shrink-0 px-2.5 text-[0.58rem]"
+                            className="h-7 shrink-0 px-2.5 text-[0.75rem]"
                             aria-pressed={item.active}
                             onClick={() => toggle(item.id)}
                         >
@@ -121,7 +121,7 @@ function KonfigurasiIuranRw() {
                 ))}
             </ul>
 
-            <div className="mt-3 grid gap-1.5 rounded-xl border bg-background/60 p-2.5 text-[0.6rem] sm:grid-cols-2">
+            <div className="mt-3 grid gap-1.5 rounded-xl border bg-background/60 p-2.5 text-[0.8125rem] sm:grid-cols-2">
                 <p className="flex items-center justify-between gap-2">
                     <span className="text-muted-foreground">Jadwal tagih</span>
                     <span className="font-semibold">{konfigurasiIuranRw.tanggalTagih}</span>
@@ -159,8 +159,8 @@ function RingkasanSetoran() {
                     ['Total diterima', formatCompactRupiah(iuranRwRingkas.totalDiterima)],
                 ].map(([label, value]) => (
                     <div key={label} className="rounded-xl border bg-background/60 p-2.5">
-                        <p className="text-[0.56rem] text-muted-foreground">{label}</p>
-                        <p className="text-[0.74rem] font-extrabold tabular-nums">{value}</p>
+                        <p className="text-[0.75rem] text-muted-foreground">{label}</p>
+                        <p className="text-[0.875rem] font-extrabold tabular-nums">{value}</p>
                     </div>
                 ))}
             </div>

@@ -70,14 +70,14 @@ function PopulationBars() {
         <div className="space-y-2.5">
             {populationByRt.map((item) => (
                 <div key={item.code} className="grid grid-cols-[3rem_1fr_3.5rem] items-center gap-2">
-                    <span className="text-[0.7rem] font-bold text-muted-foreground">{item.label}</span>
+                    <span className="text-[0.875rem] font-bold text-muted-foreground">{item.label}</span>
                     <div className="h-2.5 overflow-hidden rounded-full bg-muted">
                         <div
                             className="h-full rounded-full bg-gradient-to-r from-teal-600 to-emerald-400"
                             style={{ width: `${(item.population / max) * 100}%` }}
                         />
                     </div>
-                    <span className="text-right text-[0.7rem] font-bold tabular-nums">{formatNumber(item.population)}</span>
+                    <span className="text-right text-[0.875rem] font-bold tabular-nums">{formatNumber(item.population)}</span>
                 </div>
             ))}
         </div>
@@ -94,7 +94,7 @@ function StatTile({ icon: Icon, label, value, hint, tone }) {
                 {hint}
             </div>
             <p className="mt-3 font-display text-xl font-extrabold tracking-tight tabular-nums">{value}</p>
-            <p className="text-[0.7rem] text-muted-foreground">{label}</p>
+            <p className="text-[0.875rem] text-muted-foreground">{label}</p>
         </div>
     );
 }
@@ -120,28 +120,28 @@ function TransparencySection() {
                         icon={Wallet}
                         label="Saldo kas RW"
                         value={formatCompactRupiah(transparency.rwCash)}
-                        hint={<Badge variant="soft" className="text-[0.6rem]">Des 2026</Badge>}
+                        hint={<Badge variant="soft" className="text-[0.8125rem]">Des 2026</Badge>}
                         tone="bg-brand-soft text-brand"
                     />
                     <StatTile
                         icon={ArrowUpRight}
                         label="Pemasukan bulan ini"
                         value={formatCompactRupiah(transparency.rwInflow)}
-                        hint={<span className="text-[0.65rem] font-bold text-emerald-600">+8,2%</span>}
+                        hint={<span className="text-[0.8125rem] font-bold text-emerald-600">+8,2%</span>}
                         tone="bg-emerald-100 text-emerald-700"
                     />
                     <StatTile
                         icon={ArrowDownRight}
                         label="Pengeluaran bulan ini"
                         value={formatCompactRupiah(transparency.rwOutflow)}
-                        hint={<span className="text-[0.65rem] font-bold text-amber-600">3 program</span>}
+                        hint={<span className="text-[0.8125rem] font-bold text-amber-600">3 program</span>}
                         tone="bg-amber-100 text-amber-700"
                     />
                     <StatTile
                         icon={ShieldCheck}
                         label="KK iuran lunas"
                         value={`${Math.round((transparency.paidHouseholds / transparency.totalHouseholds) * 100)}%`}
-                        hint={<span className="text-[0.65rem] font-bold text-muted-foreground">Des 2026</span>}
+                        hint={<span className="text-[0.8125rem] font-bold text-muted-foreground">Des 2026</span>}
                         tone="bg-sky-100 text-sky-700"
                     />
                 </div>
@@ -162,7 +162,7 @@ function TransparencySection() {
                                 </div>
 
                                 <TabsContent value="tren" className="mt-4">
-                                    <div className="mb-2 flex items-center gap-4 text-[0.68rem] font-semibold text-muted-foreground">
+                                    <div className="mb-2 flex items-center gap-4 text-[0.875rem] font-semibold text-muted-foreground">
                                         <span className="flex items-center gap-1.5">
                                             <span className="h-0.5 w-4 rounded bg-teal-700" /> Pemasukan
                                         </span>
@@ -210,7 +210,7 @@ function TransparencySection() {
                                         >
                                             <div className="min-w-0">
                                                 <p className="text-xs font-bold">{rt.code}</p>
-                                                <p className="text-[0.65rem] text-muted-foreground">
+                                                <p className="text-[0.8125rem] text-muted-foreground">
                                                     {rt.paid}/{rt.total} KK bayar
                                                 </p>
                                             </div>

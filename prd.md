@@ -52,7 +52,7 @@ Sistem menggunakan isolasi data berbasis tingkat wilayah (**RBAC - Role-Based Ac
 | Publik | `/` | Pengunjung tanpa login | Profil RW, berita, transparansi agregat, kontak darurat, gerbang masuk |
 | Warga | `/warga/*` | Kepala/anggota keluarga | 10 halaman: dasbor, keluarga, surat, iuran, kas, kegiatan, pengumuman, aduan, bansos, profil |
 | Pengurus RT | `/admin/*` | Admin RT (terisolasi 1 RT) | 10 halaman: dasbor, kependudukan, surat, iuran, kas, bansos, kegiatan, pengumuman, aduan, pengaturan |
-| Pengurus RW | `/admin-rw/*` | Admin RW (konsolidasi seluruh RT) | 10 halaman: dasbor, master RT, demografi multi-RT, pengesahan surat, iuran kolektif, kas RW, bansos, kegiatan, pengumuman, aduan, pengaturan |
+| Pengurus RW | `/admin-rw/*` | Admin RW (konsolidasi seluruh RT) | 11 halaman: dasbor, master RT, demografi multi-RT, pengesahan surat, iuran kolektif, kas RW, bansos, kegiatan, pengumuman, aduan, pengaturan |
 
 Ketiga portal berbagi satu basis data dengan isolasi berbasis kode RT (`rt_code`). Portal Pengurus RW wajib menampilkan penanda RT pada setiap baris data yang berasal dari RT tertentu.
 
@@ -191,6 +191,7 @@ Kanal komunikasi resmi satu pintu untuk menggantikan informasi yang sering tengg
 #### 4.2 Kinerja & Aksesibilitas
 
 * Antarmuka responsif (*Mobile-First Web App / PWA*) sehingga ringan diakses melalui peramban ponsel tanpa wajib mengunduh aplikasi berukuran besar, sangat ramah bagi pengurus atau warga lanjut usia (ukuran huruf jelas, alur maksimal 3 klik).
+* **Skala tipografi baku:** minimum 12 px untuk metadata, 13 px untuk teks sekunder, dan 14 px untuk teks isi. Ukuran di bawah 12 px tidak diizinkan pada seluruh portal.
 
 #### 4.3 Ekspor & Pencadangan Data
 
@@ -205,7 +206,7 @@ Versi saat ini adalah **prototipe antarmuka (Fase 0)**:
 * Belum ada autentikasi dan RBAC yang ditegakkan *server-side*. Isolasi data ditampilkan secara struktural (penanda RT/RW pada setiap baris, matriks akses), bukan pembatasan kueri.
 * Aksi verifikasi, pengesahan, pembayaran, ekspor, dan unggah berkas disimulasikan di sisi klien.
 * Belum ada *payment gateway*, WhatsApp Gateway, generator PDF, maupun arsip pindaian nyata.
-* Ketentuan ukuran huruf minimum 14 px untuk teks isi dan 12 px untuk metadata **belum terpenuhi** pada prototipe dan menjadi kriteria QA Fase 1.
+* Ketentuan ukuran huruf minimum **sudah dipenuhi**: seluruh portal memakai tiga tingkat tetap — metadata **12 px** (`text-[0.75rem]`), teks sekunder **13 px** (`text-[0.8125rem]`), dan teks isi **14 px** (`text-[0.875rem]`). Tidak ada lagi ukuran di bawah 12 px.
 
 
 
@@ -213,7 +214,7 @@ Versi saat ini adalah **prototipe antarmuka (Fase 0)**:
 
 ## 5. Peta Jalan Pengembangan (Phasing)
 
-0. **Fase 0 (Prototipe - selesai):** Landing page publik, portal warga (10 halaman), portal pengurus RT (10 halaman), dan portal pengurus RW (10 halaman) — seluruhnya memakai data statis.
+0. **Fase 0 (Prototipe - selesai):** Landing page publik, portal warga (10 halaman), portal pengurus RT (10 halaman), dan portal pengurus RW (11 halaman) — seluruhnya memakai data statis.
 1. **Fase 1 (MVP - Bulan 1–2):** Basis data + autentikasi NIK/Email & kata sandi, RBAC per `rt_code`, landing page dinamis, manajemen master data multi-RT, pendataan KK/warga, serta alur surat pengantar berjenjang dengan penerbitan dokumen siap cetak dan arsip pindaian bertanda tangan.
 2. **Fase 2 (Bulan 3):** Modul iuran warga, buku kas RT/RW, transparansi keuangan, kuitansi digital, ekspor Excel/PDF, integrasi notifikasi WhatsApp Gateway, serta OTP WhatsApp sebagai alternatif login.
 3. **Fase 3 (Bulan 4):** Modul pendataan & distribusi bansos, kalender kegiatan/ronda, kotak aspirasi warga, dan (opsional) *payment gateway* QRIS/Virtual Account.

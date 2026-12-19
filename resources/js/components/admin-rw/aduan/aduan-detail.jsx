@@ -8,8 +8,8 @@ function AduanRwDetail({ aduan, onUbahStatus }) {
         return (
             <div className="grid place-items-center rounded-3xl border border-dashed bg-card p-6 text-center">
                 <MessageCircle className="size-6 text-muted-foreground" aria-hidden="true" />
-                <p className="mt-2 text-[0.72rem] font-extrabold">Belum ada aduan dipilih</p>
-                <p className="mt-0.5 text-[0.62rem] text-muted-foreground">
+                <p className="mt-2 text-[0.875rem] font-extrabold">Belum ada aduan dipilih</p>
+                <p className="mt-0.5 text-[0.8125rem] text-muted-foreground">
                     Pilih salah satu laporan pada daftar untuk melihat tindak lanjut.
                 </p>
             </div>
@@ -20,11 +20,11 @@ function AduanRwDetail({ aduan, onUbahStatus }) {
         <section className="rounded-3xl border bg-card p-5 shadow-xs">
             <div className="flex items-start justify-between gap-2">
                 <div className="min-w-0">
-                    <p className="flex items-center gap-1.5 text-[0.8rem] font-extrabold">
+                    <p className="flex items-center gap-1.5 text-[0.875rem] font-extrabold">
                         <RtTag>{aduan.asal}</RtTag>
                         <span className="truncate">{aduan.title}</span>
                     </p>
-                    <p className="truncate text-[0.6rem] text-muted-foreground">
+                    <p className="truncate text-[0.8125rem] text-muted-foreground">
                         {aduan.id} · {aduan.category}
                     </p>
                 </div>
@@ -32,8 +32,8 @@ function AduanRwDetail({ aduan, onUbahStatus }) {
             </div>
 
             <div className="mt-3 rounded-2xl border bg-background/60 p-3">
-                <p className="text-[0.65rem] leading-relaxed text-muted-foreground">{aduan.description}</p>
-                <ul className="mt-2 space-y-1 text-[0.6rem]">
+                <p className="text-[0.8125rem] leading-relaxed text-muted-foreground">{aduan.description}</p>
+                <ul className="mt-2 space-y-1 text-[0.8125rem]">
                     <li className="flex items-center justify-between gap-2">
                         <span className="flex items-center gap-1 text-muted-foreground">
                             <UserRound className="size-3" aria-hidden="true" />
@@ -61,7 +61,7 @@ function AduanRwDetail({ aduan, onUbahStatus }) {
                 </ul>
             </div>
 
-            <p className="mt-3 text-[0.58rem] font-bold tracking-wide text-muted-foreground uppercase">
+            <p className="mt-3 text-[0.75rem] font-bold tracking-wide text-muted-foreground uppercase">
                 Riwayat tindak lanjut
             </p>
             <Timeline className="mt-1.5" steps={aduan.timeline} />
@@ -69,7 +69,7 @@ function AduanRwDetail({ aduan, onUbahStatus }) {
             <div className="mt-3 grid gap-1.5 sm:grid-cols-2">
                 <Button
                     size="sm"
-                    className="h-8 text-[0.62rem]"
+                    className="h-8 text-[0.8125rem]"
                     onClick={() => {
                         if (aduan.status === 'baru') {
                             onUbahStatus(aduan.id, 'diproses', 'verifikasi', 'Seksi Pembangunan RW');
@@ -86,7 +86,7 @@ function AduanRwDetail({ aduan, onUbahStatus }) {
                           ? 'Tandai selesai'
                           : 'Buka kembali'}
                 </Button>
-                <Button size="sm" variant="outline" className="h-8 text-[0.62rem]">
+                <Button size="sm" variant="outline" className="h-8 text-[0.8125rem]">
                     <X aria-hidden="true" />
                     Limpahkan ke RT asal
                 </Button>

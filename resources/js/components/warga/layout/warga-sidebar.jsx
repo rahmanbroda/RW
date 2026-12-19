@@ -15,7 +15,7 @@ function WargaSidebar({ onNavigate }) {
                 </span>
                 <div className="min-w-0 leading-tight">
                     <p className="truncate text-sm font-extrabold tracking-tight">SIWARGA</p>
-                    <p className="truncate text-[0.68rem] font-medium text-muted-foreground">
+                    <p className="truncate text-[0.875rem] font-medium text-muted-foreground">
                         {warga.rwName} · {warga.rt}
                     </p>
                 </div>
@@ -27,7 +27,7 @@ function WargaSidebar({ onNavigate }) {
                 </span>
                 <div className="min-w-0">
                     <p className="truncate text-xs font-extrabold">{warga.name}</p>
-                    <p className="truncate text-[0.65rem] text-muted-foreground">
+                    <p className="truncate text-[0.8125rem] text-muted-foreground">
                         Warga · KK {warga.kk.slice(-4)}
                     </p>
                 </div>
@@ -36,7 +36,7 @@ function WargaSidebar({ onNavigate }) {
             <nav aria-label="Navigasi portal warga" className="flex-1 overflow-y-auto px-3 pb-4">
                 {wargaNavGroups.map((group) => (
                     <div key={group.label} className="mb-5">
-                        <p className="px-2.5 pb-1.5 text-[0.62rem] font-bold tracking-wider text-muted-foreground uppercase">
+                        <p className="px-2.5 pb-1.5 text-[0.8125rem] font-bold tracking-wider text-muted-foreground uppercase">
                             {group.label}
                         </p>
                         <ul className="space-y-0.5">
@@ -70,16 +70,16 @@ function WargaSidebar({ onNavigate }) {
 
             <div className="mx-4 mb-4 space-y-2">
                 <div className="rounded-2xl border bg-background/70 p-3">
-                    <p className="flex items-center gap-1.5 text-[0.7rem] font-extrabold">
+                    <p className="flex items-center gap-1.5 text-[0.875rem] font-extrabold">
                         <LifeBuoy className="size-3.5 text-brand" aria-hidden="true" />
                         Butuh bantuan?
                     </p>
-                    <p className="mt-1 text-[0.65rem] leading-relaxed text-muted-foreground">
+                    <p className="mt-1 text-[0.8125rem] leading-relaxed text-muted-foreground">
                         Hubungi Sekretariat RW pada Senin–Sabtu, 08.00–16.00 WIB.
                     </p>
                     <a
                         href="tel:081320001102"
-                        className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-2.5 py-1 text-[0.65rem] font-bold text-brand"
+                        className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-2.5 py-1 text-[0.8125rem] font-bold text-brand"
                     >
                         <PhoneCall className="size-3" aria-hidden="true" />
                         0813-2000-1102
@@ -87,7 +87,7 @@ function WargaSidebar({ onNavigate }) {
                 </div>
                 <Link
                     href="/"
-                    className="flex items-center justify-between rounded-xl px-2.5 py-2 text-[0.7rem] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+                    className="flex items-center justify-between rounded-xl px-2.5 py-2 text-[0.875rem] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
                 >
                     Kembali ke portal publik
                     <ArrowUpRight className="size-3.5" aria-hidden="true" />

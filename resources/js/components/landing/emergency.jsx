@@ -46,13 +46,13 @@ function ContactCard({ contact }) {
                 <span className={`grid size-10 shrink-0 place-items-center rounded-xl ${tones[contact.tone]}`}>
                     <EmergencyGlyph type={contact.icon} className="size-5" />
                 </span>
-                <Badge variant="outline" className="text-[0.6rem] text-muted-foreground">
+                <Badge variant="outline" className="text-[0.8125rem] text-muted-foreground">
                     {contact.hours}
                 </Badge>
             </div>
             <div>
                 <p className="text-sm font-extrabold">{contact.label}</p>
-                <p className="text-[0.68rem] text-muted-foreground">{contact.person}</p>
+                <p className="text-[0.875rem] text-muted-foreground">{contact.person}</p>
             </div>
             <div className="mt-auto flex flex-wrap gap-1.5">
                 <Button size="sm" className="h-8 gap-1.5 px-3 text-xs" asChild>

@@ -52,9 +52,9 @@ function AduanBoard() {
                 <div className="flex flex-wrap items-start justify-between gap-3">
                     <div>
                         <p className="text-sm font-extrabold">Kotak aduan warga</p>
-                        <p className="text-[0.68rem] text-muted-foreground">Laporan fasilitas & ketertiban RT-03</p>
+                        <p className="text-[0.875rem] text-muted-foreground">Laporan fasilitas & ketertiban RT-03</p>
                     </div>
-                    <Badge variant="secondary" className="text-[0.6rem]">
+                    <Badge variant="secondary" className="text-[0.8125rem]">
                         {filtered.length} laporan
                     </Badge>
                 </div>
@@ -65,11 +65,11 @@ function AduanBoard() {
                             key={item.id}
                             size="sm"
                             variant={filter === item.id ? 'default' : 'outline'}
-                            className="h-7 px-2.5 text-[0.62rem]"
+                            className="h-7 px-2.5 text-[0.8125rem]"
                             onClick={() => setFilter(item.id)}
                         >
                             {item.label}
-                            <span className="font-mono text-[0.56rem] opacity-70">
+                            <span className="font-mono text-[0.75rem] opacity-70">
                                 {item.id === 'semua' ? rows.length : rows.filter((row) => row.status === item.id).length}
                             </span>
                         </Button>
@@ -91,14 +91,14 @@ function AduanBoard() {
                                     )}
                                 >
                                     <div className="flex items-center justify-between gap-2">
-                                        <span className="truncate text-[0.7rem] font-extrabold">{item.title}</span>
+                                        <span className="truncate text-[0.875rem] font-extrabold">{item.title}</span>
                                         <AdminStatusPill status={item.status} />
                                     </div>
-                                    <p className="flex items-center gap-1 truncate text-[0.6rem] text-muted-foreground">
+                                    <p className="flex items-center gap-1 truncate text-[0.8125rem] text-muted-foreground">
                                         <MapPin className="size-2.5 shrink-0" aria-hidden="true" />
                                         {item.location}
                                     </p>
-                                    <p className="flex items-center gap-1.5 text-[0.58rem] text-muted-foreground">
+                                    <p className="flex items-center gap-1.5 text-[0.75rem] text-muted-foreground">
                                         <UserRound className="size-2.5" aria-hidden="true" />
                                         {item.reporter} · {item.reportedAt} {item.time}
                                         <AdminStatusPill status={item.priority} className="ml-auto" />

@@ -8,7 +8,7 @@ function KasPerRt() {
     return (
         <section className="rounded-3xl border bg-card p-5 shadow-xs">
             <p className="text-sm font-extrabold">Saldo kas seluruh RT</p>
-            <p className="text-[0.68rem] text-muted-foreground">Pembukuan terisolasi per RT</p>
+            <p className="text-[0.875rem] text-muted-foreground">Pembukuan terisolasi per RT</p>
 
             <ul className="mt-3 space-y-2.5">
                 {kasSummary.rtCash.map((rt) => {
@@ -17,11 +17,11 @@ function KasPerRt() {
 
                     return (
                         <li key={rt.code}>
-                            <div className="flex items-center justify-between gap-2 text-[0.68rem]">
+                            <div className="flex items-center justify-between gap-2 text-[0.875rem]">
                                 <span className={cn('flex items-center gap-1.5 font-bold', mine && 'text-brand')}>
                                     {rt.code}
                                     {mine ? (
-                                        <Badge variant="soft" className="px-1.5 py-px text-[0.5rem]">
+                                        <Badge variant="soft" className="px-1.5 py-0.5 text-[0.75rem]">
                                             Anda
                                         </Badge>
                                     ) : null}
@@ -40,7 +40,7 @@ function KasPerRt() {
                                         style={{ width: `${(rt.balance / max) * 100}%` }}
                                     />
                                 </div>
-                                <span className="w-20 text-right text-[0.58rem] text-muted-foreground">
+                                <span className="w-20 text-right text-[0.75rem] text-muted-foreground">
                                     {paidPercent}% bayar
                                 </span>
                             </div>

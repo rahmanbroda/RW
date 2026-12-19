@@ -18,11 +18,11 @@ function TagihanBelumBayar() {
             <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                     <p className="text-sm font-extrabold">Tagihan belum dibayar</p>
-                    <p className="text-[0.68rem] text-muted-foreground">
+                    <p className="text-[0.875rem] text-muted-foreground">
                         Jatuh tempo 31 Desember 2026 · pengingat otomatis H-3
                     </p>
                 </div>
-                <Badge className="border-transparent bg-amber-100 text-[0.6rem] text-amber-800">
+                <Badge className="border-transparent bg-amber-100 text-[0.8125rem] text-amber-800">
                     {rows.length} KK
                 </Badge>
             </div>
@@ -47,15 +47,15 @@ function TagihanBelumBayar() {
                     {rows.map((item) => (
                         <li key={item.id} className="flex flex-wrap items-center gap-2 py-2.5">
                             <div className="min-w-0 flex-1">
-                                <p className="truncate text-[0.72rem] font-bold">{item.nama}</p>
-                                <p className="truncate text-[0.6rem] text-muted-foreground">
+                                <p className="truncate text-[0.875rem] font-bold">{item.nama}</p>
+                                <p className="truncate text-[0.8125rem] text-muted-foreground">
                                     {item.kk} · jatuh tempo {item.jatuhTempo}
                                 </p>
                             </div>
-                            <span className="shrink-0 text-[0.7rem] font-extrabold tabular-nums">
+                            <span className="shrink-0 text-[0.875rem] font-extrabold tabular-nums">
                                 {formatRupiah(item.amount)}
                             </span>
-                            <Button asChild size="sm" variant="outline" className="h-7 px-2.5 text-[0.6rem]">
+                            <Button asChild size="sm" variant="outline" className="h-7 px-2.5 text-[0.8125rem]">
                                 <a
                                     href={`https://wa.me/${item.kontak}?text=Halo%20${encodeURIComponent(
                                         item.nama,
@@ -81,11 +81,11 @@ function TagihanBelumBayar() {
             )}
 
             <div className="mt-3 grid gap-1.5 sm:grid-cols-2">
-                <Button variant="outline" size="sm" className="h-8 text-[0.62rem]">
+                <Button variant="outline" size="sm" className="h-8 text-[0.8125rem]">
                     <MessageCircle aria-hidden="true" />
                     Kirim pengingat massal
                 </Button>
-                <Button variant="outline" size="sm" className="h-8 text-[0.62rem]">
+                <Button variant="outline" size="sm" className="h-8 text-[0.8125rem]">
                     <Download aria-hidden="true" />
                     Ekspor daftar tunggakan
                 </Button>

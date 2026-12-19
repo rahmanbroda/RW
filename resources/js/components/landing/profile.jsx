@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import {
     Building2,
     Minus,
@@ -32,7 +32,7 @@ function RTCard({ rt }) {
                 <span className="min-w-0 flex-1">
                     <span className="flex items-center gap-2">
                         <span className="text-sm font-extrabold">{rt.name}</span>
-                        <Badge variant="secondary" className="text-[0.62rem]">
+                        <Badge variant="secondary" className="text-[0.8125rem]">
                             {rt.families} KK
                         </Badge>
                     </span>
